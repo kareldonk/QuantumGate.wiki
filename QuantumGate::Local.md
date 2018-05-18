@@ -1,25 +1,25 @@
-# QuantumGate::Local
+## Member Functions
 
-## Local::Startup
+### Local::Startup
 
 Use this function to start the QuantumGate local instance.
 
-### Signature
+#### Signature
 
 ```cpp
 const Result Startup(const StartupParameters& params);
 ```
 
-### Parameters
+#### Parameters
 
 | Name | Description |
 | --- | --- |
 | `params` | List all *new or modified* files |
 
-### Return values
+#### Return values
 
 Result
 
 ***
 
-## Local::Shutdown
+### Local::Shutdown
