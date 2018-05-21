@@ -46,5 +46,7 @@ int main()
     {
         // Failed
     }
+
+    return 0;
 }
 ```
