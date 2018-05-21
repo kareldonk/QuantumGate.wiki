@@ -14,11 +14,11 @@ const Result Startup(const StartupParameters& params) noexcept;
 
 ### Return values
 
-Returns a `Quantumgate::Result` object equal to one of the following `ResultCode`s:
+Returns a `Quantumgate::Result` object equal to one of the following `QuantumGate::ResultCode`s:
 
-- `ResultCode::Succeeded`
-- `ResultCode::Failed`
-- `ResultCode::FailedInvalidArgument`
+- `QuantumGate::ResultCode::Succeeded`
+- `QuantumGate::ResultCode::Failed`
+- `QuantumGate::ResultCode::FailedInvalidArgument`
 
 ### Example
 
@@ -32,11 +32,11 @@ params.ListenerPorts = { 9000 };
 QuantumGate::Local qg;
 if (qg.Startup(params) == QuantumGate::ResultCode::Succeeded)
 {
-   // Success
+    // Success
 }
 else 
 {
-   // Failed
+    // Failed
 }
 ```
 
