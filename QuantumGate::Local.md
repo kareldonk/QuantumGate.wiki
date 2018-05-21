@@ -12,7 +12,7 @@
 | [`Startup`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Startup) | Starts the instance of QuantumGate. |
 | `Shutdown` | Shuts down the instance of QuantumGate. |
 |`IsRunning` | |
-
+|**Security**|
 |`EnableListeners` | |
 |`DisableListeners` | |
 |`AreListenersEnabled` | |
