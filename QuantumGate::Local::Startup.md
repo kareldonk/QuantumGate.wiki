@@ -32,6 +32,7 @@ int main()
 {
     QuantumGate::StartupParameters params;
     params.UUID.Set(L"5a378a95-f00e-d9a0-532f-8d3a036117bf");
+    params.RequireAuthentication = false;
     params.EnableListeners = true;
     params.EnableExtenders = true;
     params.ListenerPorts = { 9000 };
