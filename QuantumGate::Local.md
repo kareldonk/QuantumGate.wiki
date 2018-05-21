@@ -5,17 +5,16 @@
 | Name | Description |
 | --- | --- |
 | Constructor | Constructs a `QuantumGate::Local` object. |
-|`GetVersion` | |
-|`GetProtocolVersion` | |
-|`GetLocalUUID` | |
-|`GetEnvironment` | |
+|`GetVersion` | Gets the QuantumGate module version. |
+|`GetProtocolVersion` | Gets the QuantumGate protocol version. |
+|`GetLocalUUID` | Gets the UUID of the local node. |
+|`GetEnvironment` | Gets details about the local environment. |
 | [`Startup`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Startup) | Starts the instance of QuantumGate. |
 | `Shutdown` | Shuts down the instance of QuantumGate. |
-|`IsRunning` | |
-| --- | --- |
-|`EnableListeners` | |
-|`DisableListeners` | |
-|`AreListenersEnabled` | |
+|`IsRunning` | Returns whether the instance is running. |
+|`EnableListeners` | Enables and starts the listeners for the instance. |
+|`DisableListeners` | Shuts down and disables the listeners for the instance. |
+|`AreListenersEnabled` | Returns whether the listeners are enabled for the instance. |
 |`EnableExtenders` | |
 |`DisableExtenders` | |
 |`AreExtendersEnabled` | |
