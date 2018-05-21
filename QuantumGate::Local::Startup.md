@@ -19,9 +19,9 @@ Returns a `Quantumgate::Result` object equal to one of the following `QuantumGat
 - `QuantumGate::ResultCode::Succeeded`
 - `QuantumGate::ResultCode::Failed`
 - `QuantumGate::ResultCode::FailedInvalidArgument`
-- `QuantumGate::ResultCode::FailedListenerManager`
-- `QuantumGate::ResultCode::FailedPeerManager`
-- `QuantumGate::ResultCode::FailedExtenderManager`
+- `QuantumGate::ResultCode::FailedListenerManagerStartup`
+- `QuantumGate::ResultCode::FailedPeerManagerStartup`
+- `QuantumGate::ResultCode::FailedExtenderManagerStartup`
 
 ### Example
 
