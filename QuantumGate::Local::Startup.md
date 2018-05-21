@@ -27,20 +27,20 @@ Returns a `Quantumgate::Result` object equal to one of the following `QuantumGat
 
 int main()
 {
-QuantumGate::StartupParameters params;
-params.UUID.Set(L"5a378a95-f00e-d9a0-532f-8d3a036117bf");
-params.EnableListeners = true;
-params.EnableExtenders = true;
-params.ListenerPorts = { 9000 };
+    QuantumGate::StartupParameters params;
+    params.UUID.Set(L"5a378a95-f00e-d9a0-532f-8d3a036117bf");
+    params.EnableListeners = true;
+    params.EnableExtenders = true;
+    params.ListenerPorts = { 9000 };
 
-QuantumGate::Local qg;
-if (qg.Startup(params) == QuantumGate::ResultCode::Succeeded)
-{
-    // Success
-}
-else 
-{
-    // Failed
-}
+    QuantumGate::Local qg;
+    if (qg.Startup(params) == QuantumGate::ResultCode::Succeeded)
+    {
+        // Success
+    }
+    else 
+    {
+        // Failed
+    }
 }
 ```
