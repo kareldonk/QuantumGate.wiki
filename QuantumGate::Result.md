@@ -1,4 +1,4 @@
-Many functions in the QuantumGate API return a `QuantumGate::Result` object which is currently a typedef for `std::error_code`. As such, it can be used just like `std::error_code` would.
+Many functions in the QuantumGate API return a `QuantumGate::Result` object which is currently a typedef for [`std::error_code`](https://en.cppreference.com/w/cpp/error/error_code). As such, it can be used just like `std::error_code` would.
 
 The `QuantumGate::Result` object can contain one of a few `QuantumGate::ResultCode`s, depending on the function being used. Refer to the documentation of the function in question for more details on its return values.
 
