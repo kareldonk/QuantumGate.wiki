@@ -15,23 +15,23 @@
 |`EnableListeners` | Enables and starts the listeners for the instance. |
 |`DisableListeners` | Shuts down and disables the listeners for the instance. |
 |`AreListenersEnabled` | Returns whether the listeners are enabled for the instance. |
-|`EnableExtenders` | |
-|`DisableExtenders` | |
-|`AreExtendersEnabled` | |
-|`EnableRelays` | |
-|`DisableRelays` | |
-|`AreRelaysEnabled` | |
-|`AddExtender` | |
-|`RemoveExtender` | |
-|`AddExtenderModule` | |
-|`RemoveExtenderModule` | |
-|`HasExtender` | |
-|`GetExtender` | |
-|`ConnectTo` | |
-|`DisconnectFrom` | |
-|`QueryPeers` | |
-|`GetPeerDetails` | |
-|`GetAccessManager` | |
-|`SetSecurityLevel` | |
-|`GetSecurityLevel` | |
-|`GetSecurityParameters` | |
+|`EnableExtenders` | Enables and starts the extenders for the instance. |
+|`DisableExtenders` | Shuts down an disables the extenders for the instance. |
+|`AreExtendersEnabled` | Returns whether extenders are enabled for the instance. |
+|`EnableRelays` | Enables relayed connections for the instance. |
+|`DisableRelays` | Disables relayed connections for the instance. |
+|`AreRelaysEnabled` | Returns whether relayed connections are enabled for the instance. |
+|`AddExtender` | Adds an extender to the instance. |
+|`RemoveExtender` | Removes an extender from the instance. |
+|`AddExtenderModule` | Adds an extender module to the instance with all its extenders. |
+|`RemoveExtenderModule` | Removes an extender module from the instance with all its extenders. |
+|`HasExtender` | Returns whether the instance has a specific extender. |
+|`GetExtender` | Returns a reference to an extender in the instance. |
+|`ConnectTo` | Connects to a peer on the network. |
+|`DisconnectFrom` | Disconnects from a peer on the network. |
+|`QueryPeers` | Returns a list of peers for the instance based on custom criteria. |
+|`GetPeerDetails` | Returns details for a specific peer for the instance. |
+|`GetAccessManager` | Returns a reference to the AccessManager for the instance. |
+|`SetSecurityLevel` | Sets the security level for the instance. |
+|`GetSecurityLevel` | Returns the current security level for the instance. |
+|`GetSecurityParameters` | Returns the current security parameters for the instance. |
