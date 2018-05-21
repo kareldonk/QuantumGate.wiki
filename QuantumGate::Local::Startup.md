@@ -14,7 +14,7 @@ const Result Startup(const StartupParameters& params) noexcept;
 
 ### Return values
 
-Returns a `Quantumgate::Result` object equal to one of the following `QuantumGate::ResultCode`s:
+Returns a ['QuantumGate::Result'](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object equal to one of the following `QuantumGate::ResultCode`s:
 
 - `QuantumGate::ResultCode::Succeeded`
 - `QuantumGate::ResultCode::Failed`
