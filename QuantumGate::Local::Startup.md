@@ -32,11 +32,11 @@ params.ListenerPorts = { 9000 };
 QuantumGate::Local qg;
 if (qg.Startup(params) == QuantumGate::ResultCode::Succeeded)
 {
-// Success
+   // Success
 }
 else 
 {
-// Failed
+   // Failed
 }
 ```
 
