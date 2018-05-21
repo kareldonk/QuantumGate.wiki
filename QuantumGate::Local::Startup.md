@@ -23,6 +23,10 @@ Returns a `Quantumgate::Result` object equal to one of the following `QuantumGat
 ### Example
 
 ```cpp
+#include "QuantumGate.h"
+
+int main()
+{
 QuantumGate::StartupParameters params;
 params.UUID.Set(L"5a378a95-f00e-d9a0-532f-8d3a036117bf");
 params.EnableListeners = true;
@@ -38,6 +42,5 @@ else
 {
     // Failed
 }
+}
 ```
-
-
