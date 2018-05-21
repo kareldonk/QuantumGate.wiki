@@ -10,7 +10,7 @@
 |`GetLocalUUID` | Gets the UUID of the local node. |
 |`GetEnvironment` | Gets details about the local environment. |
 | [`Startup`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Startup) | Starts the instance of QuantumGate. |
-| `Shutdown` | Shuts down the instance of QuantumGate. |
+| [`Shutdown`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Shutdown) | Shuts down the instance of QuantumGate. |
 |`IsRunning` | Returns whether the instance is running. |
 |`EnableListeners` | Enables and starts the listeners for the instance. |
 |`DisableListeners` | Shuts down and disables the listeners for the instance. |
