@@ -21,6 +21,7 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 - `QuantumGate::ResultCode::FailedInvalidArgument`
 - `QuantumGate::ResultCode::FailedListenerManagerStartup`
 - `QuantumGate::ResultCode::FailedPeerManagerStartup`
+- `QuantumGate::ResultCode::FailedRelayManagerStartup`
 - `QuantumGate::ResultCode::FailedExtenderManagerStartup`
 
 ### Example
