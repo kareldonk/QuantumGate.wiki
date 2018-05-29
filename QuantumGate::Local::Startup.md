@@ -23,6 +23,7 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 - `QuantumGate::ResultCode::FailedPeerManagerStartup`
 - `QuantumGate::ResultCode::FailedRelayManagerStartup`
 - `QuantumGate::ResultCode::FailedExtenderManagerStartup`
+- `QuantumGate::ResultCode::FailedKeyGenerationManagerStartup`
 
 ### Example
 
