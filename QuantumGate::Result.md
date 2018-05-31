@@ -4,13 +4,19 @@ The `QuantumGate::Result` object can contain one of a few `QuantumGate::ResultCo
 
 ### Helper functions
 
-There's one helper function to assist with using this type:
+There are helper functions to assist with using this type:
 
 ```cpp
 ResultCode QuantumGate::GetResultCode(const Result& result) noexcept;
 ```
 
 Use this function to convert a `QuantumGate::Result` into a `QuantumGate::ResultCode`.
+
+```cpp
+String QuantumGate::GetResultString(const Result& result) noexcept;
+```
+
+Use this function to get a description of the value in the `result`.
 
 ### Example
 
