@@ -46,11 +46,11 @@ enum class AsymmetricAlgorithm : UInt16
 | --- | --- |
 | `Unknown` | Unspecified or unknown. |
 | `ECDH_PRIME256V1` | Elliptic Curve Diffie Hellman key exchange based on the [Prime 256V1 curve](https://en.wikipedia.org/wiki/SHA-2). |
-| `ECDH_SECP521R1` | The 512-bit version of the [SHA-2](https://en.wikipedia.org/wiki/SHA-2) algorithm. |
-| `ECDH_X25519` | The 256-bit version of the [BLAKE2](https://en.wikipedia.org/wiki/BLAKE_(hash_function)) algorithm. |
-| `ECDH_X448` | The 512-bit version of the [BLAKE2b](https://en.wikipedia.org/wiki/BLAKE_(hash_function)) algorithm. |
-| `KEM_NTRUPRIME` | The 256-bit version of the [BLAKE2](https://en.wikipedia.org/wiki/BLAKE_(hash_function)) algorithm. |
-| `KEM_MCELIECE` | The 512-bit version of the [BLAKE2b](https://en.wikipedia.org/wiki/BLAKE_(hash_function)) algorithm. |
+| `ECDH_SECP521R1` | Elliptic Curve Diffie Hellman key exchange based on the [SecP521R1 curve](https://en.wikipedia.org/wiki/SHA-2). |
+| `ECDH_X25519` | Elliptic Curve Diffie Hellman key exchange based on [Curve25519](https://en.wikipedia.org/wiki/SHA-2). |
+| `ECDH_X448` | Elliptic Curve Diffie Hellman key exchange based on [Curve448](https://en.wikipedia.org/wiki/SHA-2). |
+| `KEM_NTRUPRIME` | Key Encapsulation Mechanism key exchange based on the [NTRU Prime](https://ntruprime.cr.yp.to/) post-quantum algorithm. |
+| `KEM_CLASSIC_MCELIECE` | Key Encapsulation Mechanism key exchange based on the [Classic McEliece](https://classic.mceliece.org/) post-quantum algorithm. |
 
 ## Symmetric algorithms
 
