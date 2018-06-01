@@ -28,7 +28,7 @@ struct StartupParameters
 | `SupportedAlgorithms` | The supported algorithms. |
 | `RequireAuthentication` | Whether authentication is required for connecting peers. Defaults to `true`. |
 | `EnableListeners` | Whether to enable listening for incoming connections on startup. Defaults to `false`. |
-| `ListenerPorts` | Which ports to listen on. |
+| `ListenerPorts` | Which port(s) to listen on. Defaults to `999`. |
 | `NATTraversal` | Whether NAT traversal is enabled. Defaults to `false`. |
 | `EnableRelays` | Whether to enable relays on startup.  Defaults to `false`. |
 | `EnableExtenders` | Whether to enable extenders on startup. Defaults to `false`. |
