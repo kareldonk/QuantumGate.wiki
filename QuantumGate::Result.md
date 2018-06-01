@@ -36,8 +36,9 @@ int main()
     }
     else 
     {
-        std::wcout << L"Startup failed with code " << QuantumGate::GetResultCode(result) <<
-             L" : " << QuantumGate::GetResultString(result);
+        std::wcout << L"Startup failed with code " <<
+            QuantumGate::GetResultCode(result) << L" : " <<
+            QuantumGate::GetResultString(result);
     }
 
     return 0;
