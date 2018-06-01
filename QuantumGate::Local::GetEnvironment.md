@@ -1,4 +1,4 @@
-Gets a `QuantumGate::LocalEnvironment` object containing details about the local environment.
+Gets a [`QuantumGate::LocalEnvironment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::LocalEnvironment) object containing details about the local environment.
 
 ### Signature
 
@@ -8,4 +8,4 @@ const LocalEnvironment GetEnvironment() const noexcept;
 
 ### Return values
 
-Returns a `QuantumGate::LocalEnvironment` object.
+Returns a [`QuantumGate::LocalEnvironment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::LocalEnvironment) object.
