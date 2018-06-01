@@ -15,7 +15,7 @@ enum class HashingAlgorithm : UInt16
 };
 ```
 
-### Members
+### Values
 
 | Name | Description |
 | --- | --- |
@@ -42,6 +42,8 @@ enum class AsymmetricAlgorithm : UInt16
 };
 ```
 
+### Values
+
 | Name | Description |
 | --- | --- |
 | `Unknown` | Unspecified or unknown. |
@@ -64,6 +66,9 @@ enum class SymmetricAlgorithm : UInt16
     CHACHA20_POLY1305 = 20
 };
 ```
+
+### Values
+
 | Name | Description |
 | --- | --- |
 | `Unknown` | Unspecified or unknown. |
@@ -82,6 +87,8 @@ enum class CompressionAlgorithm : UInt16
     ZSTANDARD = 20
 };
 ```
+
+### Values
 
 | Name | Description |
 | --- | --- |
