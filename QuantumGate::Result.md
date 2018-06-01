@@ -32,11 +32,12 @@ int main()
     const auto result = qg.Startup(params);
     if (result == QuantumGate::ResultCode::Succeeded)
     {
-        // Success
+        std::wcout << L"Startup successful\r\n";
     }
     else 
     {
-        // Failed
+        std::wcout << L"Startup failed with code " << QuantumGate::GetResultCode(result) <<
+             L" : " << QuantumGate::GetResultString(result);
     }
 
     return 0;
