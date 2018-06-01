@@ -5,12 +5,12 @@
 | Name | Description |
 | --- | --- |
 | Constructor | Constructs a `QuantumGate::Local` object. |
-|[`GetVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetVersion) | Gets the QuantumGate module version. |
-|[`GetVersionString`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetVersionString) | Gets the QuantumGate module version in string format. |
-|[`GetProtocolVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetProtocolVersion) | Gets the QuantumGate protocol version. |
-|[`GetProtocolVersionString`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetProtocolVersionString) | Gets the QuantumGate protocol version in string format. |
-|`GetLocalUUID` | Gets the UUID of the local node. |
-|`GetEnvironment` | Gets details about the local environment. |
+| [`GetVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetVersion) | Gets the QuantumGate module version. |
+| [`GetVersionString`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetVersionString) | Gets the QuantumGate module version in string format. |
+| [`GetProtocolVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetProtocolVersion) | Gets the QuantumGate protocol version. |
+| [`GetProtocolVersionString`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetProtocolVersionString) | Gets the QuantumGate protocol version in string format. |
+| [`GetLocalUUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetLocalUUID) | Gets the peer UUID of the local node. |
+| [`GetEnvironment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetEnvironment) | Gets details about the local environment. |
 | [`Startup`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Startup) | Starts the instance of QuantumGate. |
 | [`Shutdown`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Shutdown) | Shuts down the instance of QuantumGate. |
 |`IsRunning` | Returns whether the instance is running. |
