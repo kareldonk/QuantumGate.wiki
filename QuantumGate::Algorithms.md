@@ -27,21 +27,21 @@ struct Algorithms
 
 ```cpp
 
-   QuantumGate::Algorithms algs;
-   algs.HashingAlgorithms = {
-      QuantumGate::HashingAlgorithm::BLAKE2B512
-   };
-   algs.PrimaryAsymmetricAlgorithms = {
-      QuantumGate::AsymmetricAlgorithm::ECDH_X25519
-      QuantumGate::AsymmetricAlgorithm::ECDH_X448
-   };
-   algs.SecondaryAsymmetricAlgorithms = {
-      QuantumGate::AsymmetricAlgorithm::KEM_NTRUPRIME
-   };
-   algs.SymmetricAlgorithms = {
-      QuantumGate::SymmetricAlgorithm::CHACHA20_POLY1305
-   };
-   algs.CompressionAlgorithms = {
-      QuantumGate::CompressionAlgorithm::ZSTANDARD
-   };
+QuantumGate::Algorithms algs;
+algs.HashingAlgorithms = {
+   QuantumGate::HashingAlgorithm::BLAKE2B512
+};
+algs.PrimaryAsymmetricAlgorithms = {
+   QuantumGate::AsymmetricAlgorithm::ECDH_X25519
+   QuantumGate::AsymmetricAlgorithm::ECDH_X448
+};
+algs.SecondaryAsymmetricAlgorithms = {
+   QuantumGate::AsymmetricAlgorithm::KEM_NTRUPRIME
+};
+algs.SymmetricAlgorithms = {
+   QuantumGate::SymmetricAlgorithm::CHACHA20_POLY1305
+};
+algs.CompressionAlgorithms = {
+   QuantumGate::CompressionAlgorithm::ZSTANDARD
+};
 ```
