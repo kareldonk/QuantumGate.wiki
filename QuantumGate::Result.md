@@ -21,7 +21,8 @@ Use this function to get a description of the value in the `result`.
 ### Example
 
 ```cpp
-#include "QuantumGate.h"
+#include <iostream>
+#include <QuantumGate.h>
 
 int main()
 {
@@ -38,7 +39,7 @@ int main()
     {
         std::wcout << L"Startup failed with code " <<
             QuantumGate::GetResultCode(result) << L" : " <<
-            QuantumGate::GetResultString(result);
+            QuantumGate::GetResultString(result) << L"\r\n";
     }
 
     return 0;
