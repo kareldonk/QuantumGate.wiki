@@ -1,0 +1,9 @@
+`QuantumGate::LocalEnvironment` is a class that allows you to retrieve details about the local environment. An instance of this class can be retrieved via the [`QuantumGate::Local::GetEnvironment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetEnvironment) member function.
+
+### Member functions
+
+| Name | Description |
+| --- | --- |
+|[`GetHostname`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetVersion) | Gets the host name of the system. |
+|[`GetHostname`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetVersionString) | Gets the username that the QuantumGate local instance is running under. |
+|[`GetEthernetInterfaces`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetProtocolVersion) | Gets details about the ethernet interfaces on the system, including their IP- and MAC addresses. |
