@@ -25,6 +25,10 @@ enum class HashingAlgorithm : UInt16
 | `BLAKE2S256` | The 256-bit version of the [BLAKE2](https://en.wikipedia.org/wiki/BLAKE_(hash_function)) algorithm. |
 | `BLAKE2B512` | The 512-bit version of the [BLAKE2b](https://en.wikipedia.org/wiki/BLAKE_(hash_function)) algorithm. |
 
+## Asymmetric algorithms
+
+Asymmetric algorithms can be specified using the `QuantumGate::AsymmetricAlgorithm` `enum` definition.
+
 ```cpp
 enum class AsymmetricAlgorithm : UInt16
 {
@@ -33,10 +37,24 @@ enum class AsymmetricAlgorithm : UInt16
     ECDH_SECP521R1 = 20,
     ECDH_X25519 = 30,
     ECDH_X448 = 40,
-    KEM_MCELIECE = 50,
-    KEM_NTRUPRIME = 60
+    KEM_NTRUPRIME = 1000,
+    KEM_MCELIECE = 1100
 };
 ```
+
+| Name | Description |
+| --- | --- |
+| `Unknown` | Unspecified or unknown. |
+| `ECDH_256V1` | The 256-bit version of the [SHA-2](https://en.wikipedia.org/wiki/SHA-2) algorithm. |
+| `ECDH_SECP521R1` | The 512-bit version of the [SHA-2](https://en.wikipedia.org/wiki/SHA-2) algorithm. |
+| `ECDH_X25519` | The 256-bit version of the [BLAKE2](https://en.wikipedia.org/wiki/BLAKE_(hash_function)) algorithm. |
+| `ECDH_X448` | The 512-bit version of the [BLAKE2b](https://en.wikipedia.org/wiki/BLAKE_(hash_function)) algorithm. |
+| `KEM_NTRUPRIME` | The 256-bit version of the [BLAKE2](https://en.wikipedia.org/wiki/BLAKE_(hash_function)) algorithm. |
+| `KEM_MCELIECE` | The 512-bit version of the [BLAKE2b](https://en.wikipedia.org/wiki/BLAKE_(hash_function)) algorithm. |
+
+## Symmetric algorithms
+
+Symmetric algorithms can be specified using the `QuantumGate::SymmetricAlgorithm` `enum` definition.
 
 ```cpp
 enum class SymmetricAlgorithm : UInt16
@@ -46,6 +64,10 @@ enum class SymmetricAlgorithm : UInt16
     CHACHA20_POLY1305 = 20
 };
 ```
+
+## Compression algorithms
+
+Compression algorithms can be specified using the `QuantumGate::CompressionAlgorithm` `enum` definition.
 
 ```cpp
 enum class CompressionAlgorithm : UInt16
