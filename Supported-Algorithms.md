@@ -33,7 +33,7 @@ Asymmetric algorithms can be specified using the `QuantumGate::AsymmetricAlgorit
 enum class AsymmetricAlgorithm : UInt16
 {
     Unknown = 0,
-    ECDH_256V1 = 10,
+    ECDH_PRIME256V1 = 10,
     ECDH_SECP521R1 = 20,
     ECDH_X25519 = 30,
     ECDH_X448 = 40,
@@ -45,7 +45,7 @@ enum class AsymmetricAlgorithm : UInt16
 | Name | Description |
 | --- | --- |
 | `Unknown` | Unspecified or unknown. |
-| `ECDH_256V1` | The 256-bit version of the [SHA-2](https://en.wikipedia.org/wiki/SHA-2) algorithm. |
+| `ECDH_PRIME256V1` | Elliptic Curve Diffie Hellman key exchange based on the [Prime 256V1 curve](https://en.wikipedia.org/wiki/SHA-2). |
 | `ECDH_SECP521R1` | The 512-bit version of the [SHA-2](https://en.wikipedia.org/wiki/SHA-2) algorithm. |
 | `ECDH_X25519` | The 256-bit version of the [BLAKE2](https://en.wikipedia.org/wiki/BLAKE_(hash_function)) algorithm. |
 | `ECDH_X448` | The 512-bit version of the [BLAKE2b](https://en.wikipedia.org/wiki/BLAKE_(hash_function)) algorithm. |
