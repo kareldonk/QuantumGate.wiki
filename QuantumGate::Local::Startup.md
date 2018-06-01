@@ -10,7 +10,7 @@ const Result Startup(const StartupParameters& params) noexcept;
 
 | Name | Description |
 | --- | --- |
-| `params` | Startup parameters. See `StartupParameters` for details. |
+| `params` | Startup parameters. See [`StartupParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::StartupParameters) for details. |
 
 ### Return values
 
