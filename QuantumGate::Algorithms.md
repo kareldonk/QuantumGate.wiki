@@ -13,7 +13,7 @@ struct Algorithms
 };
 ```
 
-### Members
+### Member variables
 
 | Name | Description |
 | --- | --- |
