@@ -13,10 +13,10 @@
 | [`GetEnvironment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetEnvironment) | Gets details about the local environment. |
 | [`Startup`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Startup) | Starts the instance of QuantumGate. |
 | [`Shutdown`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Shutdown) | Shuts down the instance of QuantumGate. |
-|`IsRunning` | Returns whether the instance is running. |
-|`EnableListeners` | Enables and starts the listeners for the instance. |
-|`DisableListeners` | Shuts down and disables the listeners for the instance. |
-|`AreListenersEnabled` | Returns whether the listeners are enabled for the instance. |
+| [`IsRunning`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::IsRunning) | Returns whether the instance is running. |
+| [`EnableListeners`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::EnableListeners) | Enables and starts the listeners for the instance. |
+| [`DisableListeners`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::DisableListeners) | Shuts down and disables the listeners for the instance. |
+| [`AreListenersEnabled`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::AreListenersEnabled) | Returns whether the listeners are enabled for the instance. |
 |`EnableExtenders` | Enables and starts the extenders for the instance. |
 |`DisableExtenders` | Shuts down an disables the extenders for the instance. |
 |`AreExtendersEnabled` | Returns whether extenders are enabled for the instance. |
