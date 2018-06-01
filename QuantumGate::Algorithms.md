@@ -18,8 +18,8 @@ struct Algorithms
 | Name | Description |
 | --- | --- |
 | `HashingAlgorithms` | A collection of hashing algorithms. |
-| `PrimaryAsymmetricAlgorithms` | A collection of asymmetric algorithms used during the primary key exchange phase of the handhake. |
-| `SecondaryAsymmetricAlgorithms` | A collection of asymmetric algorithms used during the secondary key exchange phase of the handshake. |
+| `PrimaryAsymmetricAlgorithms` | A collection of asymmetric algorithms used during the primary key exchange phase of the connection handhake. |
+| `SecondaryAsymmetricAlgorithms` | A collection of asymmetric algorithms used during the secondary key exchange phase of the connection handshake. |
 | `SymmetricAlgorithms` | A collection of symmetric algorithms. |
 | `CompressionAlgorithms` | A collection of compression algorithms. |
 
