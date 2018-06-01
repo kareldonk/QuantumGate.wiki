@@ -1,4 +1,4 @@
-Enables and starts the listeners for the instance.
+Enables and starts the listeners for the instance. When the listeners are enabled the QuantumGate instance is able to listen for and accept incoming connections from peers.
 
 ### Signature
 
