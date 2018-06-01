@@ -5,5 +5,5 @@
 | Name | Description |
 | --- | --- |
 |[`GetHostname`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetVersion) | Gets the host name of the system. |
-|[`GetHostname`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetVersionString) | Gets the username that the QuantumGate local instance is running under. |
+|[`GetUsername`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetVersionString) | Gets the username that the QuantumGate local instance is running under. |
 |[`GetEthernetInterfaces`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetProtocolVersion) | Gets details about the ethernet interfaces on the system, including their IP- and MAC addresses. |
