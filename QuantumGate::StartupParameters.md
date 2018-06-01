@@ -18,7 +18,7 @@ struct StartupParameters
 };
 ```
 
-### Members
+### Member variables
 
 | Name | Description |
 | --- | --- |
