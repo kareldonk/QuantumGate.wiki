@@ -39,8 +39,8 @@
 | [`RemoveExtender`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::RemoveExtender) | Removes an extender from the instance. |
 | [`AddExtenderModule`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::AddExtenderModule) | Adds an extender module to the instance with all its extenders. |
 | [`RemoveExtenderModule`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::RemoveExtenderModule) | Removes an extender module from the instance with all its extenders. |
-|`HasExtender` | Returns whether the instance has a specific extender. |
-|`GetExtender` | Returns a reference to an extender in the instance. |
+| [`HasExtender`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::HasExtender) | Returns whether the instance has a specific extender. |
+| [`GetExtender`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetExtender) | Returns a pointer to an extender in the instance. |
 
 #### Peers
 
