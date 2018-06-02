@@ -2,6 +2,8 @@
 
 ### Member functions
 
+#### General
+
 | Name | Description |
 | --- | --- |
 | Constructor | Constructs a `QuantumGate::Local` object. |
@@ -11,6 +13,11 @@
 | [`GetProtocolVersionString`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetProtocolVersionString) | Gets the QuantumGate protocol version in string format. |
 | [`GetLocalUUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetLocalUUID) | Gets the peer UUID of the local node. |
 | [`GetEnvironment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetEnvironment) | Gets details about the local environment. |
+
+#### Control
+
+| Name | Description |
+| --- | --- |
 | [`Startup`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Startup) | Starts the instance of QuantumGate. |
 | [`Shutdown`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Shutdown) | Shuts down the instance of QuantumGate. |
 | [`IsRunning`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::IsRunning) | Returns whether the instance is running. |
@@ -23,16 +30,31 @@
 | [`EnableRelays`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::EnableRelays) | Enables relayed connections for the instance. |
 | [`DisableRelays`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::DisableRelays) | Disables relayed connections for the instance. |
 | [`AreRelaysEnabled`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::AreRelaysEnabled) | Returns whether relayed connections are enabled for the instance. |
+
+#### Extenders
+
+| Name | Description |
+| --- | --- |
 |`AddExtender` | Adds an extender to the instance. |
 |`RemoveExtender` | Removes an extender from the instance. |
 |`AddExtenderModule` | Adds an extender module to the instance with all its extenders. |
 |`RemoveExtenderModule` | Removes an extender module from the instance with all its extenders. |
 |`HasExtender` | Returns whether the instance has a specific extender. |
 |`GetExtender` | Returns a reference to an extender in the instance. |
+
+#### Peers
+
+| Name | Description |
+| --- | --- |
 |`ConnectTo` | Connects to a peer on the network. |
 |`DisconnectFrom` | Disconnects from a peer on the network. |
-|`QueryPeers` | Returns a list of peers for the instance based on custom criteria. |
-|`GetPeerDetails` | Returns details for a specific peer for the instance. |
+|`QueryPeers` | Returns a collection of peers on the instance based on custom criteria. |
+|`GetPeerDetails` | Returns details for a specific peer on the instance. |
+
+#### Access and Security
+
+| Name | Description |
+| --- | --- |
 |`GetAccessManager` | Returns a reference to the AccessManager for the instance. |
 |`SetSecurityLevel` | Sets the security level for the instance. |
 |`GetSecurityLevel` | Returns the current security level for the instance. |
