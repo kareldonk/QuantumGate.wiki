@@ -46,7 +46,7 @@
 
 | Name | Description |
 | --- | --- |
-|`ConnectTo` | Connects to a peer on the network. |
+| [`ConnectTo`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::ConnectTo) | Connects to a peer on the network. |
 |`DisconnectFrom` | Disconnects from a peer on the network. |
 |`QueryPeers` | Returns a collection of peers on the instance based on custom criteria. |
 |`GetPeerDetails` | Returns details for a specific peer on the instance. |
