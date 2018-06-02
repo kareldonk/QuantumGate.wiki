@@ -12,7 +12,7 @@ const std::pair<Result, PeerLUID> ConnectTo(const IPEndPoint& endpoint,
 | Name | Description |
 | --- | --- |
 | `endpoint` | A `QuantumGate::IPEndPoint` object containing the endpoint to connect to. See [`QuantumGate::IPEndPoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPEndPoint) for more details. |
-| `connect_func` | A `QuantumGate::ConnectCallback` object containing the function to call when the connection was successful. This function doesn't get called when an existing connection is re-used. See [QuantumGate Callbacks](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Callbacks) for more details. |
+| `connect_func` | A `QuantumGate::ConnectCallback` object containing the function to call when the connection was successful or unsuccessful. This function doesn't get called when an existing connection is re-used. See [QuantumGate Callbacks](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Callbacks) for more details. |
 | `disconnect_func ` | A `QuantumGate::DisconnectCallback` object containing the function to call when the connection closes after having been established. This function doesn't get called when an existing connection is re-used. See [QuantumGate Callbacks](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Callbacks) for more details. |
 
 ### Return values
