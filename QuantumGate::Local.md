@@ -35,10 +35,10 @@
 
 | Name | Description |
 | --- | --- |
-|`AddExtender` | Adds an extender to the instance. |
-|`RemoveExtender` | Removes an extender from the instance. |
-|`AddExtenderModule` | Adds an extender module to the instance with all its extenders. |
-|`RemoveExtenderModule` | Removes an extender module from the instance with all its extenders. |
+| [`AddExtender`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::AddExtender) | Adds an extender to the instance. |
+| [`RemoveExtender`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::RemoveExtender) | Removes an extender from the instance. |
+| [`AddExtenderModule`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::AddExtenderModule) | Adds an extender module to the instance with all its extenders. |
+| [`RemoveExtenderModule`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::RemoveExtenderModule) | Removes an extender module from the instance with all its extenders. |
 |`HasExtender` | Returns whether the instance has a specific extender. |
 |`GetExtender` | Returns a reference to an extender in the instance. |
 
