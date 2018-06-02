@@ -20,9 +20,9 @@
 | [`EnableExtenders`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::EnableExtenders) | Enables and starts the extenders for the instance. |
 | [`DisableExtenders`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::DisableExtenders) | Shuts down and disables the extenders for the instance. |
 | [`AreExtendersEnabled`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::AreExtendersEnabled) | Returns whether extenders are enabled for the instance. |
-|`EnableRelays` | Enables relayed connections for the instance. |
-|`DisableRelays` | Disables relayed connections for the instance. |
-|`AreRelaysEnabled` | Returns whether relayed connections are enabled for the instance. |
+| [`EnableRelays`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::EnableRelays) | Enables relayed connections for the instance. |
+| [`DisableRelays`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::DisableRelays) | Disables relayed connections for the instance. |
+| [`AreRelaysEnabled`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::AreRelaysEnabled) | Returns whether relayed connections are enabled for the instance. |
 |`AddExtender` | Adds an extender to the instance. |
 |`RemoveExtender` | Removes an extender from the instance. |
 |`AddExtenderModule` | Adds an extender module to the instance with all its extenders. |
