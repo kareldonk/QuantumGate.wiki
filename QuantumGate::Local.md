@@ -17,9 +17,9 @@
 | [`EnableListeners`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::EnableListeners) | Enables and starts the listeners for the instance. |
 | [`DisableListeners`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::DisableListeners) | Shuts down and disables the listeners for the instance. |
 | [`AreListenersEnabled`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::AreListenersEnabled) | Returns whether the listeners are enabled for the instance. |
-|`EnableExtenders` | Enables and starts the extenders for the instance. |
-|`DisableExtenders` | Shuts down an disables the extenders for the instance. |
-|`AreExtendersEnabled` | Returns whether extenders are enabled for the instance. |
+| [`EnableExtenders`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::EnableExtenders) | Enables and starts the extenders for the instance. |
+| [`DisableExtenders`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::DisableExtenders) | Shuts down and disables the extenders for the instance. |
+| [`AreExtendersEnabled`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::AreExtendersEnabled) | Returns whether extenders are enabled for the instance. |
 |`EnableRelays` | Enables relayed connections for the instance. |
 |`DisableRelays` | Disables relayed connections for the instance. |
 |`AreRelaysEnabled` | Returns whether relayed connections are enabled for the instance. |
