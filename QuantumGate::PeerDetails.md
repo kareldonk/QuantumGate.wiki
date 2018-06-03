@@ -33,8 +33,8 @@ struct PeerDetails
 | `LocalIPEndpoint` | The local endpoint of the peer. |
 | `PeerIPEndpoint` | The remote endpoint of the peer. |
 | `PeerProtocolVersion` | The QuantumGate protocol version of the peer. |
-| `LocalSessionID` | The local session ID. |
-| `PeerSessionID` | The peer session ID. |
+| `LocalSessionID` | The local session ID. This is a cryptographic ID which is unique for every connection. |
+| `PeerSessionID` | The peer session ID. This is a cryptographic ID which is unique for every connection. |
 | `ConnectedTime` | The number of milliseconds that the peer has been connected. |
 | `BytesReceived` | The number of bytes received from the peer. |
 | `BytesSent` | The number of bytes sent to the peer. |
