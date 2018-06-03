@@ -22,5 +22,5 @@ Returns a `std::pair` object containing a [`QuantumGate::Result`](https://github
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. |
 | `QuantumGate::ResultCode::FailedNotRunning` | The operation failed because the instance isn't running. |
-| `QuantumGate::ResultCode::PeerNotReady` | The operation failed because the peer wasn't yet ready (it may still be connecting). |
+| `QuantumGate::ResultCode::PeerNotReady` | The operation failed because the peer wasn't yet ready (it may still be connecting or was disconnected). |
 | `QuantumGate::ResultCode::PeerNotFound` | The operation failed because the peer wasn't found. |
