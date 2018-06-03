@@ -3,7 +3,8 @@ Initiates disconnection from a peer on the network. The optional `DisconnectCall
 ### Signature
 
 ```cpp
-const Result DisconnectFrom(const PeerLUID pluid, DisconnectCallback&& function = nullptr) noexcept;
+const Result DisconnectFrom(const PeerLUID pluid,
+                            DisconnectCallback&& function = nullptr) noexcept;
 ```
 
 ### Parameters
