@@ -11,7 +11,7 @@
 | [`GetVersionString`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetVersionString) | Gets the QuantumGate module version in string format. |
 | [`GetProtocolVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetProtocolVersion) | Gets the QuantumGate protocol version. |
 | [`GetProtocolVersionString`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetProtocolVersionString) | Gets the QuantumGate protocol version in string format. |
-| [`GetLocalUUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetLocalUUID) | Gets the peer UUID of the local node. |
+| [`GetUUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetLocalUUID) | Gets the peer UUID of the local node. |
 | [`GetEnvironment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetEnvironment) | Gets details about the local environment. |
 
 #### Control
