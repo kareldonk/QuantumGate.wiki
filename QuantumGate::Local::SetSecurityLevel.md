@@ -12,7 +12,7 @@ const Result SetSecurityLevel(const SecurityLevel level,
 | Name | Description |
 | --- | --- |
 | `level` | The `QuantumGate::SecurityLevel` to set for the instance. See [QuantumGate Types](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more details. |
-| `params` | The optional `QuantumGate::SecurityParameters` to set for the instance when the `level` parameter is `QuantumGate::SecurityLevel::Custom`. |
+| `params` | The optional [`QuantumGate::SecurityParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::SecurityParameters) to set for the instance when the `level` parameter is `QuantumGate::SecurityLevel::Custom`. |
 
 ### Return values
 
