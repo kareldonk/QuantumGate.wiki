@@ -15,7 +15,7 @@ const std::pair<Result, std::optional<PeerDetails>>
 
 ### Return values
 
-Returns a `std::pair` object containing a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object and optionally (upon successful completion) a `QuantumGate::PeerDetails` object with information about the peer. The `QuantumGate::Result` object can contain one of the following `QuantumGate::ResultCode`s:
+Returns a `std::pair` object containing a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object and optionally (upon successful completion) a [`QuantumGate::PeerDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerDetails) object with information about the peer. The `QuantumGate::Result` object can contain one of the following `QuantumGate::ResultCode`s:
 
 | Value | Description |
 | --- | --- |
