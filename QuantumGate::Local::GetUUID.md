@@ -3,7 +3,7 @@ Gets the peer UUID of the local instance. The peer UUID of an instance can only 
 ### Signature
 
 ```cpp
-const std::pair<Result, std::optional<PeerUUID>> GetLocalUUID() const noexcept;
+const std::pair<Result, std::optional<PeerUUID>> GetUUID() const noexcept;
 ```
 
 ### Return values
