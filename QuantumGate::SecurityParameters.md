@@ -50,15 +50,15 @@ struct SecurityParameters
 | Name | Description |
 | --- | --- |
 | `General::UseConditionalAcceptFunction` | Whether to use the conditional accept function before accepting connections. |
-| `General::MaxHandshakeDelay` | The maximum number of milliseconds to delay a handshake. |
-| `General::MaxHandshakeDuration` | The maximum number of seconds a handshake may last after connecting before the peer is disconnected. |
-| `General::IPReputationImprovementInterval` | The period of time after which the reputation of an IP address gets slightly improved. |
+| `General::MaxHandshakeDelay` | The maximum number of milliseconds to delay a handshake. This should be smaller than the handshake duration. |
+| `General::MaxHandshakeDuration` | The maximum number of seconds a handshake may last after connecting before the peer is disconnected. This should be larger than the handshake delay. |
+| `General::IPReputationImprovementInterval` | The period of time in seconds after which the reputation of an IP address gets slightly improved. |
 | `General::IPMaxConnectionAttemptsPerInterval` | The maximum number of allowed connection attempts per interval before the IP address gets blocked. |
-| `General::IPConnectionAttemptsInterval` | The period of time after which the connection attempts are reset to 0 for an IP address. |
+| `General::IPConnectionAttemptsInterval` | The period of time in seconds after which the connection attempts are reset to 0 for an IP address. |
 | `Relay::ConnectTimeout` | The maximum number of seconds to wait for a relay link to be established. |
 | `Relay::GracePeriod` | The number of seconds after a relay is closed to still silently accept messages for that relay link. |
 | `Relay::IPMaxConnectionAttemptsPerInterval` | The maximum number of allowed relay connection attempts per interval before the IP address gets blocked |
-| `Relay::IPConnectionAttemptsInterval` | The period of time after which the relay connection attempts are reset to 0 for an IP address |
+| `Relay::IPConnectionAttemptsInterval` | The period of time in seconds after which the relay connection attempts are reset to 0 for an IP address |
 | `Message::AgeTolerance` | The maximum age of a message in seconds before it's not accepted. |
 | `Message::ExtenderGracePeriod` | The number of seconds after an extender is removed to still silently accept messages for that extender. |
 | `Message::MinRandomDataPrefixSize` | The minimum size in bytes of the random data prefix sent with messages. |
@@ -69,5 +69,5 @@ struct SecurityParameters
 | `Noise::TimeInterval` | Noise time interval in seconds. |
 | `Noise::TimeIntervalMinMessages` | The minimum number of noise messages to send in given time interval. |
 | `Noise::TimeIntervalMaxMessages` | The maximum number of noise messages to send in given time interval. |
-| `Noise::TimeIntervalMinMessageSize` | The minimum size of a noise message. |
-| `Noise::TimeIntervalMaxMessageSize` | The maximum size of noise message. |
+| `Noise::TimeIntervalMinMessageSize` | The minimum size of a noise message in bytes. |
+| `Noise::TimeIntervalMaxMessageSize` | The maximum size of noise message in bytes. |
