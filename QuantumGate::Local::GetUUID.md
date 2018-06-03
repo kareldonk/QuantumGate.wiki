@@ -11,5 +11,5 @@ const std::pair<Result, std::optional<PeerUUID>> GetUUID() const noexcept;
 Returns a `std::pair` with a `QuantumGate::Result` indicating whether the operation was successful and a `std::optional` containing the `QuantumGate::PeerUUID` when successful. The following `Result`s are possible:
 
 - `QuantumGate::ResultCode::Succeeded`
-- `ResultCode::FailedNotRunning`
+- `QuantumGate::ResultCode::FailedNotRunning`
 
