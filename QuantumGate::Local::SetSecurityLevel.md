@@ -1,0 +1,25 @@
+Sets the security level for the instance.
+
+### Signature
+
+```cpp
+const Result SetSecurityLevel(const SecurityLevel level,
+    const std::optional<SecurityParameters>& params = std::nullopt) noexcept;
+```
+
+### Parameters
+
+| Name | Description |
+| --- | --- |
+| `level` | The `QuantumGate::SecurityLevel` to set for the instance. See [QuantumGate Types](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more details. |
+| `params` | The optional `QuantumGate::SecurityParameters` to set for the instance when the `level` parameter is `QuantumGate::SecurityLevel::Custom`. |
+
+### Return values
+
+Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object containing one of the following `QuantumGate::ResultCode`s:
+
+| Value | Description |
+| --- | --- |
+| `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
+| `QuantumGate::ResultCode::Failed` | The operation failed. |
+| `QuantumGate::ResultCode::FailedInvalidArgument` | The operation failed because invalid arguments were passed in for the function. |
