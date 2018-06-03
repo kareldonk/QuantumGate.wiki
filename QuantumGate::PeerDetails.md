@@ -7,8 +7,8 @@ struct PeerDetails
 {
     PeerUUID PeerUUID;
     PeerConnectionType ConnectionType{ PeerConnectionType::Unknown };
-    bool IsRelayed{ false };
     bool IsAuthenticated{ false };
+    bool IsRelayed{ false };
     IPEndPoint LocalIPEndpoint;
     IPEndPoint PeerIPEndpoint;
     std::pair<UInt8, UInt8> PeerProtocolVersion{ 0u, 0u };
@@ -28,8 +28,8 @@ struct PeerDetails
 | --- | --- |
 | `PeerUUID ` | The Universally Unique Identifier of the peer on the QuantumGate network. |
 | `ConnectionType` | The connection type. See [QuantumGate Types](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more information. |
-| `IsRelayed` | Indicates whether the connection to the peer is relayed. |
 | `IsAuthenticated` | Indicates whether the peer is authenticated. |
+| `IsRelayed` | Indicates whether the connection to the peer is relayed. |
 | `LocalIPEndpoint` | The local endpoint of the peer. |
 | `PeerIPEndpoint` | The remote endpoint of the peer. |
 | `PeerProtocolVersion` | The QuantumGate protocol version of the peer. |
