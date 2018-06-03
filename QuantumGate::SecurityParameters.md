@@ -37,10 +37,10 @@ struct SecurityParameters
     {
         bool Enabled{ false };
         std::chrono::seconds TimeInterval{ 0 };
-        SizeT TimeIntervalMinMessages{ 0 };
-        SizeT TimeIntervalMaxMessages{ 0 };
-        SizeT TimeIntervalMinMessageSize{ 0 };
-        SizeT TimeIntervalMaxMessageSize{ 0 };
+        SizeT MinMessagesPerInterval{ 0 };
+        SizeT MaxMessagesPerInterval{ 0 };
+        SizeT MinMessageSize{ 0 };
+        SizeT MaxMessageSize{ 0 };
     } Noise;
 };
 ```
@@ -67,7 +67,7 @@ struct SecurityParameters
 | `Message::MaxInternalRandomDataSize` | The maximum size in bytes of random data sent with each message. |
 | `Noise::Enabled` | Whether sending of noise messages is enabled. |
 | `Noise::TimeInterval` | Noise time interval in seconds. |
-| `Noise::TimeIntervalMinMessages` | The minimum number of noise messages to send in given time interval. |
-| `Noise::TimeIntervalMaxMessages` | The maximum number of noise messages to send in given time interval. |
-| `Noise::TimeIntervalMinMessageSize` | The minimum size of a noise message in bytes. |
-| `Noise::TimeIntervalMaxMessageSize` | The maximum size of noise message in bytes. |
+| `Noise::MinMessagesPerInterval` | The minimum number of noise messages to send in given time interval. |
+| `Noise::MaxMessagesPerInterval` | The maximum number of noise messages to send in given time interval. |
+| `Noise::MinMessageSize` | The minimum size of a noise message in bytes. |
+| `Noise::MaxMessageSize` | The maximum size of noise message in bytes. |
