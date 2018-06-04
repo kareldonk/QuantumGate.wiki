@@ -10,8 +10,8 @@ const Result SendTo(const PeerLUID pluid, Buffer&& buffer, const bool compress =
 
 | Name | Description |
 | --- | --- |
-| `pluid` | A `QuantumGate::PeerLUID` with the Locally Unique Identifier of the connected peer. |
-| `buffer` | A `QuantumGate::Buffer` object containing the data to send. The size of the buffer should not be greater than the value returned by the [`QuantumGate::Extender::GetMaximumSendBufferSize`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetMaximumSendBufferSize) function. |
+| `pluid` | A [`QuantumGate::PeerLUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) with the Locally Unique Identifier of the connected peer. |
+| `buffer` | A [`QuantumGate::Buffer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) object containing the data to send. The size of the buffer should not be greater than the value returned by the [`QuantumGate::Extender::GetMaximumSendBufferSize`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetMaximumSendBufferSize) function. |
 | `compress` | Indicates whether to compress the data in the buffer or not. The default value is `true`. |
 
 ### Return values
