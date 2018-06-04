@@ -10,11 +10,11 @@ All extenders written for QuantumGate should derive from this class. A single in
 
 | Name | Description |
 | --- | --- |
-| Constructor | Constructs a `QuantumGate::Extender` object. |
-| [`GetUUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetVersion) | Gets the UUID of the extender. |
-| [`GetName`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetVersionString) | Gets the name of the extender. |
-| [`GetLocalVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetProtocolVersion) | Gets the QuantumGate module version. |
-| [`GetLocalProtocolVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetProtocolVersionString) | Gets the QuantumGate protocol version. |
+| [`Constructor`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::Extender) | Constructs a `QuantumGate::Extender` object. |
+| [`GetUUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetUUID) | Gets the UUID of the extender. |
+| [`GetName`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetName) | Gets the name of the extender. |
+| [`GetLocalVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetLocalVersion) | Gets the QuantumGate module version of the QuantumGate instance hosting the extender. |
+| [`GetLocalProtocolVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetLocalProtocolVersion) | Gets the QuantumGate protocol version. |
 | [`GetLocalUUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetUUID) | Gets the peer UUID of the local node. |
 | [`IsRunning`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetEnvironment) | Returns whether the extender is running. |
 
