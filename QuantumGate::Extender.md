@@ -26,8 +26,8 @@ All extenders written for QuantumGate should derive from this class. A single in
 | [`DisconnectFrom`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::DisconnectFrom) | Initiates disconnection from a peer on the network. |
 | [`SendTo`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::SendTo) | Sends data to a peer on the network. |
 | [`GetMaximumSendBufferSize`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetMaximumSendBufferSize) | Gets the maximum size of data that can be sent with a single call to the `SendTo` function. |
-| `QueryPeers` | Returns a collection of peers on the instance based on custom criteria. |
-| `GetPeerDetails` | Returns details for a specific peer on the instance. |
+| [`QueryPeers`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::QueryPeers) | Returns a collection of peers on the QuantumGate instance hosting the extender based on custom criteria. |
+| [`GetPeerDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetPeerDetails) | Returns details for a specific peer on the QuantumGate instance hosting the extender. |
 
 
 #### Callbacks
