@@ -3,7 +3,8 @@ Sends data to a peer on the network.
 ### Signature
 
 ```cpp
-const Result SendTo(const PeerLUID pluid, Buffer&& buffer, const bool compress = true) const;
+const Result SendTo(const PeerLUID pluid, Buffer&& buffer,
+                    const bool compress = true) const;
 ```
 
 ### Parameters
