@@ -1,1 +1,42 @@
-cumming sewn.
+`QuantumGate::Extender` is a class that represents a QuantumGate extender. You can view extenders as plugins that work on top of QuantumGate and extend its basic functionality.
+
+While QuantumGate handles the basic tasks like connecting with peers on the network and handling communications, the extenders can provide higher level functionalities such as chat services, file sharing services, crypto-currencies and much more.
+
+All extenders written for QuantumGate should derive from this class. A single instance of QuantumGate can run multiple extenders simultaneously. Extenders can be designed and distributed on their own, or they can be distributed along with other extenders in [QuantumGate Extender Modules](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Extender-Modules).
+
+### Member functions
+
+#### General
+
+| Name | Description |
+| --- | --- |
+| Constructor | Constructs a `QuantumGate::Extender` object. |
+| [`GetUUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetVersion) | Gets the UUID of the extender. |
+| [`GetName`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetVersionString) | Gets the name of the extender. |
+| [`GetLocalVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetProtocolVersion) | Gets the QuantumGate module version. |
+| [`GetLocalProtocolVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetProtocolVersionString) | Gets the QuantumGate protocol version. |
+| [`GetLocalUUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetUUID) | Gets the peer UUID of the local node. |
+| [`IsRunning`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetEnvironment) | Returns whether the extender is running. |
+
+#### Peers
+
+| Name | Description |
+| --- | --- |
+| `ConnectTo` | Initiates a connection to a peer on the network. |
+| `DisconnectFrom` | Initiates disconnection from a peer on the network. |
+| `SendTo` | Sends data to a peer on the network. |
+| `GetMaximumSendBufferSize` | Gets the maximum size of data that can be sent with a single call to the `SendTo` function. |
+| `QueryPeers` | Returns a collection of peers on the instance based on custom criteria. |
+| `GetPeerDetails` | Returns details for a specific peer on the instance. |
+
+
+#### Callbacks
+
+| Name | Description |
+| --- | --- |
+| `SetStartupCallback` | Sets the startup callback function. |
+| `SetPostStartupCallback` | Sets the post-startup callback function. |
+| `SetPreShutdownCallback` | Sets the pre-shutdown callback function. |
+| `SetShutdownCallback` | Sets the shutdown callback function. |
+| `SetPeerEventCallback` | Sets the peer event callback function. |
+| `SetPeerMessageCallback` | Sets the peer message callback function. |
