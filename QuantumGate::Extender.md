@@ -15,8 +15,8 @@ All extenders written for QuantumGate should derive from this class. A single in
 | [`GetName`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetName) | Gets the name of the extender. |
 | [`GetLocalVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetLocalVersion) | Gets the QuantumGate module version of the QuantumGate instance hosting the extender. |
 | [`GetLocalProtocolVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetLocalProtocolVersion) | Gets the QuantumGate protocol version. |
-| [`GetLocalUUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetUUID) | Gets the peer UUID of the local node. |
-| [`IsRunning`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetEnvironment) | Returns whether the extender is running. |
+| [`GetLocalUUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetLocalUUID) | Gets the peer UUID of the local node. |
+| [`IsRunning`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::IsRunning) | Returns whether the extender is running. |
 
 #### Peers
 
