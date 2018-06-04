@@ -34,9 +34,9 @@ All extenders written for QuantumGate should derive from this class. A single in
 
 | Name | Description |
 | --- | --- |
-| `SetStartupCallback` | Sets the startup callback function. |
-| `SetPostStartupCallback` | Sets the post-startup callback function. |
-| `SetPreShutdownCallback` | Sets the pre-shutdown callback function. |
-| `SetShutdownCallback` | Sets the shutdown callback function. |
-| `SetPeerEventCallback` | Sets the peer event callback function. |
-| `SetPeerMessageCallback` | Sets the peer message callback function. |
+| [`SetStartupCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::SetStartupCallback) | Sets the startup callback function. |
+| [`SetPostStartupCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::SetPostStartupCallback) | Sets the post-startup callback function. |
+| [`SetPreShutdownCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::SetPreShutdownCallback) | Sets the pre-shutdown callback function. |
+| [`SetShutdownCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::SetShutdownCallback) | Sets the shutdown callback function. |
+| [`SetPeerEventCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::SetPeerEventCallback) | Sets the peer event callback function. |
+| [`SetPeerMessageCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::SetPeerMessageCallback) | Sets the peer message callback function. |
