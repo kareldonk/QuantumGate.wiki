@@ -1,4 +1,4 @@
-Checks whether or not an IP address is allowed to connect to the instance.
+Checks whether or not an IP address is allowed to connect to the instance. Whether or not an IP address is allowed or not depends on a few things, such as the configured IP Filters and IP Subnet Limits, or the IP reputation.
 
 ### Signature
 
