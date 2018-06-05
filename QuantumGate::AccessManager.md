@@ -24,9 +24,9 @@ QuantumGate::Local::GetAccessManager`](https://github.com/kareldonk/QuantumGate/
 
 | Name | Description |
 | --- | --- |
-| `AddIPSubnetLimit` | Adds an IP subnet limit to the instance. |
-| `RemoveIPSubnetLimit` | Removes an IP subnet limit from the instance. |
-| `GetAllIPSubnetLimits` | Returns a collection of all IP subnet limits on the instance. |
+| [`AddIPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::AddIPSubnetLimit) | Adds an IP subnet limit to the instance. |
+| [`RemoveIPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::RemoveIPSubnetLimit) | Removes an IP subnet limit from the instance. |
+| [`GetAllIPSubnetLimits`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::GetAllIPSubnetLimits) | Returns a collection of all IP subnet limits on the instance. |
 
 #### Peers
 
