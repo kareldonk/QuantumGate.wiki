@@ -9,7 +9,7 @@ QuantumGate::Local::GetAccessManager`](https://github.com/kareldonk/QuantumGate/
 
 | Name | Description |
 | --- | --- |
-| `IsIPAllowed` | Checks whether or not an IP address is allowed to connect to the instance. |
+| [`IsIPAllowed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::IsIPAllowed) | Checks whether or not an IP address is allowed to connect to the instance. |
 
 #### IP Filters
 
