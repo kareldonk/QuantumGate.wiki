@@ -1,0 +1,26 @@
+Checks whether or not an IP address is allowed to connect to the instance.
+
+### Signature
+
+```cpp
+const Result IsIPAllowed(const String& ip, const AccessCheck check) const noexcept;
+```
+```cpp
+const Result IsIPAllowed(const IPAddress& ip, const AccessCheck check) const noexcept;
+```
+
+### Parameters
+
+| Name | Description |
+| --- | --- |
+| `ip` | A [`QuantumGate::String`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) or [`QuantumGate::IPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress) containing the IP address to check for. |
+| `check` | The type of access check to perform. See [`QuantumGate::AccessCheck`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for details. |
+
+### Return values
+
+Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object equal to one of the following `QuantumGate::ResultCode`s:
+
+| Value | Description |
+| --- | --- |
+| `QuantumGate::ResultCode::AddressAllowed` | The address is allowed. |
+| `QuantumGate::ResultCode::AddressBlocked` | The address is not allowed. |
