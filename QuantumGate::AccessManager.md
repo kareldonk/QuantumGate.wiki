@@ -18,7 +18,7 @@ QuantumGate::Local::GetAccessManager`](https://github.com/kareldonk/QuantumGate/
 | [`AddIPFilter`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::AddIPFilter) | Adds an IP filter to the instance. |
 | [`RemoveIPFilter`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::RemoveFilter) | Removes an IP filter from the instance. |
 | [`RemoveAllIPFilters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::RemoveAllIPFilters) | Removes all IP filters from the instance. |
-| `GetAllIPFilters` | Returns a collection of all IP filters on the instance. |
+| [`GetAllIPFilters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::GetAllIPFilters) | Returns a collection of all IP filters on the instance. |
 
 #### IP Subnet Limits
 
