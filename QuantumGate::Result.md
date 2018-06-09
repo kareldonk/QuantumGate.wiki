@@ -2,8 +2,6 @@
 
 ### Member functions
 
-#### General
-
 | Name | Description |
 | --- | --- |
 | [`Constructor`]() | Creates a `QuantumGate::Result` object. |
