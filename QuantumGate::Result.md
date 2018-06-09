@@ -34,12 +34,11 @@ int main()
     const auto result = qg.Startup(params);
     if (result.Succeeded())
     {
-        // Success
+        std::wcout << L"Startup successful";
     }
     else
     {
-        std::wcout << L"Startup failed (" << result.Category() << L" : " << result.Code() <<
-        L" : " << result.Description() << L")";
+        std::wcout << L"Startup failed (" << result << L")";
     }
 
     return 0;
