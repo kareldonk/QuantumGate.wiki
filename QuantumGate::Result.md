@@ -1,22 +1,23 @@
-Many functions in the QuantumGate API return a `QuantumGate::Result` object which is currently a typedef for [`std::error_code`](https://en.cppreference.com/w/cpp/error/error_code). As such, it can be used just like `std::error_code` would.
+`QuantumGate::Result` is a class that represents a return value from a function or operation. Many functions in the QuantumGate API return a `QuantumGate::Result` object containing an error code and optionally a value. The error codes and the value types can differ depending on the function being used. Refer to the documentation of the function in question for more details on its return values.
 
-The `QuantumGate::Result` object can contain one of a few `QuantumGate::ResultCode`s, depending on the function being used. Refer to the documentation of the function in question for more details on its return values.
+### Member functions
 
-### Helper functions
+#### General
 
-There are helper functions to assist with using this type:
-
-```cpp
-ResultCode QuantumGate::GetResultCode(const Result& result) noexcept;
-```
-
-Use this function to convert a `QuantumGate::Result` into a `QuantumGate::ResultCode`.
-
-```cpp
-String QuantumGate::GetResultString(const Result& result) noexcept;
-```
-
-Use this function to get a description of the value in the `result`.
+| Name | Description |
+| --- | --- |
+| [`Constructor`]() | Creates a `QuantumGate::Result` object. |
+| [`Code`]() | Returns the error code. |
+| [`Description`]() | Returns a description of the error code. |
+| [`Category`]() | Returns the error category. |
+| [`HasValue`]() | Returns whether the object holds a value. |
+| [`Value`]() | Returns a reference to the value. |
+| `operator*`, `operator->` | Returns a reference or pointer to the value. |
+| [`Succeeded`]() | Returns whether the operation succeeded or executes a lambda function. |
+| [`Failed`]() | Return whether the operation failed or executes a lambda function. |
+| `operator bool` | Returns whether the operation succeeded. |
+| `operator==`, `operator!=` | Compares the result to a `QuantumGate::ResultCode` or a `std::error_code`. |
+| [`Clear`]() | Clears the error code and value and restores the default. |
 
 ### Example
 
@@ -31,15 +32,14 @@ int main()
 
     QuantumGate::Local qg;
     const auto result = qg.Startup(params);
-    if (result == QuantumGate::ResultCode::Succeeded)
+    if (result.Succeeded())
     {
-        std::wcout << L"Startup successful\r\n";
+        // Success
     }
-    else 
+    else
     {
-        std::wcout << L"Startup failed with code " <<
-            QuantumGate::GetResultCode(result) << L" : " <<
-            QuantumGate::GetResultString(result) << L"\r\n";
+        std::wcout << L"Startup failed (" << result.Category() << L" : " << result.Code() <<
+        L" : " << result.Description() << L")";
     }
 
     return 0;
