@@ -3,8 +3,8 @@ Initiates disconnection from a peer on the network. The optional `DisconnectCall
 ### Signature
 
 ```cpp
-const Result DisconnectFrom(const PeerLUID pluid,
-                            DisconnectCallback&& function = nullptr) noexcept;
+Result<> DisconnectFrom(const PeerLUID pluid,
+                        DisconnectCallback&& function = nullptr) noexcept;
 ```
 
 ### Parameters
@@ -16,11 +16,11 @@ const Result DisconnectFrom(const PeerLUID pluid,
 
 ### Return values
 
-Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object containing one of the following `QuantumGate::ResultCode`s:
+Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object equal to one of the following `QuantumGate::ResultCode`s:
 
 | Value | Description |
 | --- | --- |
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. |
 | `QuantumGate::ResultCode::PeerNotFound` | The operation failed because the peer wasn't found. |
-| `QuantumGate::ResultCode::FailedNotRunning` | The operation failed because the instance isn't running. |
+| `QuantumGate::ResultCode::NotRunning` | The operation failed because the instance isn't running. |
