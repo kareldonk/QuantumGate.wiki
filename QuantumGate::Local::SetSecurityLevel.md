@@ -3,7 +3,7 @@ Sets the security level for the instance.
 ### Signature
 
 ```cpp
-const Result SetSecurityLevel(const SecurityLevel level,
+Result<> SetSecurityLevel(const SecurityLevel level,
     const std::optional<SecurityParameters>& params = std::nullopt) noexcept;
 ```
 
@@ -16,10 +16,10 @@ const Result SetSecurityLevel(const SecurityLevel level,
 
 ### Return values
 
-Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object containing one of the following `QuantumGate::ResultCode`s:
+Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object equal to one of the following `QuantumGate::ResultCode`s:
 
 | Value | Description |
 | --- | --- |
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. |
-| `QuantumGate::ResultCode::FailedInvalidArgument` | The operation failed because invalid arguments were passed in for the function. |
+| `QuantumGate::ResultCode::InvalidArgument` | The operation failed because invalid arguments were passed in for the function. |
