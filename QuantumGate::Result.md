@@ -4,18 +4,18 @@
 
 | Name | Description |
 | --- | --- |
-| [`Constructor`]() | Creates a `QuantumGate::Result` object. |
-| [`Code`]() | Returns the error code. |
-| [`Description`]() | Returns a description of the error code. |
-| [`Category`]() | Returns the error category. |
-| [`HasValue`]() | Returns whether the object holds a value. |
-| [`Value`]() | Returns a reference to the value. |
+| [`Constructor`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Result) | Creates a `QuantumGate::Result` object. |
+| [`Code`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Code) | Returns the error code. |
+| [`Description`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Description) | Returns a description of the error code. |
+| [`Category`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Category) | Returns the error category. |
+| [`HasValue`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::HasValue) | Returns whether the object holds a value. |
+| [`Value`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Value) | Returns a reference to the value. |
 | `operator*`, `operator->` | Returns a reference or pointer to the value. |
-| [`Succeeded`]() | Returns whether the operation succeeded or executes a lambda function. |
-| [`Failed`]() | Return whether the operation failed or executes a lambda function. |
+| [`Succeeded`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Succeeded) | Returns whether the operation succeeded or executes a lambda function. |
+| [`Failed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Failed) | Returns whether the operation failed or executes a lambda function. |
 | `operator bool` | Returns whether the operation succeeded. |
 | `operator==`, `operator!=` | Compares the result to a `QuantumGate::ResultCode` or a `std::error_code`. |
-| [`Clear`]() | Clears the error code and value and restores the default. |
+| [`Clear`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Clear) | Clears the error code and value and restores the default. |
 
 ### Example
 
