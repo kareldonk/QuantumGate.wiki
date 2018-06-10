@@ -1,4 +1,4 @@
-Returns whether the operation failed or executes a lambda function in case the operation failed.
+Returns whether the operation failed or executes a lambda function in case the operation failed depending on the overload used.
 
 ### Signature
 
@@ -9,6 +9,12 @@ constexpr const bool Failed() const noexcept;
 template<typename F>
 void Failed(F&& function) const noexcept;
 ```
+
+### Parameters
+
+| Name | Description |
+| --- | --- |
+| `function` | The function to execute when failed. |
 
 ### Return values
 
