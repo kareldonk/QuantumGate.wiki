@@ -23,6 +23,7 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 | Value | Description |
 | --- | --- |
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
+| `QuantumGate::ResultCode::AddressInvalid` | The operation failed because the IP address is invalid. |
 | `QuantumGate::ResultCode::InvalidArgument` | The operation failed because an invalid argument was passed into the function. |
 
 Upon successful completion the result will contain a `bool` value indicating whether the IP address is allowed (`true`) or not (`false`).
