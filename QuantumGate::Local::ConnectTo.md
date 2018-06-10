@@ -3,14 +3,14 @@ Initiates a connection to a peer on the network. If there was an existing connec
 ### Signature
 
 ```cpp
-const std::pair<Result, std::optional<PeerLUID>>
+Result<std::pair<PeerLUID, bool>>
    ConnectTo(const IPEndPoint& endpoint,
              ConnectCallback&& connect_func = nullptr,
              DisconnectCallback&& disconnect_func = nullptr) noexcept;
 ```
 
 ```cpp
-const std::pair<Result, std::optional<PeerLUID>>
+Result<std::pair<PeerLUID, bool>>
    ConnectTo(const IPEndPoint& endpoint,
              const UInt8 relay_hops,						  
              const std::optional<PeerLUID>& via_peer = std::nullopt,
@@ -30,15 +30,14 @@ const std::pair<Result, std::optional<PeerLUID>>
 
 ### Return values
 
-Returns a `std::pair` containing a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) and a `std::optional` containing a [`QuantumGate::PeerLUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types). The `QuantumGate::PeerLUID` contains the Locally Unique Identifier for the peer upon successful initiation of the connection. The `QuantumGate::Result` object can contain one of the following `QuantumGate::ResultCode`s:
+Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) containing a `std::pair` with a [`QuantumGate::PeerLUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) and a `bool`. The `QuantumGate::PeerLUID` contains the Locally Unique Identifier of the peer upon successful initiation of the connection. The `bool` value indicates whether an existing connection was reused (`true` if so). The `QuantumGate::Result` object will equal one of the following `QuantumGate::ResultCode`s:
 
 | Value | Description |
 | --- | --- |
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
-| `QuantumGate::ResultCode::SucceededAlreadyConnected` | The operation succeeded and an existing connection is being re-used. The `PeerLUID` of the existing connection is returned. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. |
 | `QuantumGate::ResultCode::FailedRetry` | The operation failed but a retry can be successful. |
-| `QuantumGate::ResultCode::FailedNotRunning` | The operation failed because the instance isn't running. |
-| `QuantumGate::ResultCode::FailedNotAllowed` | The operation failed because a connection to the specified endpoint is not allowed by the configured security and access settings. |
-| `QuantumGate::ResultCode::FailedNoPeersForRelay` | The operation failed because there were no connected peers through which to establish a relayed connection. |
+| `QuantumGate::ResultCode::NotRunning` | The operation failed because the instance isn't running. |
+| `QuantumGate::ResultCode::NotAllowed` | The operation failed because a connection to the specified endpoint is not allowed by the configured security and access settings. |
+| `QuantumGate::ResultCode::NoPeersForRelay` | The operation failed because there were no connected peers through which to establish a relayed connection. |
 
