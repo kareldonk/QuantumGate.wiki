@@ -3,15 +3,15 @@ Adds an IP filter to the instance. An IP filter can be used to allow or block a 
 ### Signature
 
 ```cpp
-const std::pair<Result, std::optional<IPFilterID>>
+Result<IPFilterID>
     AddIPFilter(const String& ip_cidr,
                 const IPFilterType type) noexcept;
 
-const std::pair<Result, std::optional<IPFilterID>>
+Result<IPFilterID>
     AddIPFilter(const String& ip, const String& mask,
                 const IPFilterType type) noexcept;
 
-const std::pair<Result, std::optional<IPFilterID>>
+Result<IPFilterID>
     AddIPFilter(const IPAddress& ip, const IPAddress& mask,
                 const IPFilterType type) noexcept;
 ```
@@ -27,14 +27,14 @@ const std::pair<Result, std::optional<IPFilterID>>
 
 ### Return values
 
-Returns a `std::pair` containing a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object equal to one of the following `QuantumGate::ResultCode`s:
+Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object equal to one of the following `QuantumGate::ResultCode`s:
 
 | Value | Description |
 | --- | --- |
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. |
-| `QuantumGate::ResultCode::FailedInvalidArgument` | The operation failed because an invalid argument was passed through. |
+| `QuantumGate::ResultCode::InvalidArgument` | The operation failed because an invalid argument was passed through. |
 | `QuantumGate::ResultCode::AddressInvalid` | The operation failed because the IP address is invalid. |
 | `QuantumGate::ResultCode::AddressMaskInvalid` | The operation failed because the mask is invalid. |
 
-The returned `std::pair` also optionally contains a [`QuantumGate::IPFilterID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) upon successful completion which can be used to later remove the filter.
+The result will contain a [`QuantumGate::IPFilterID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) upon successful completion which can be used to later remove the filter.
