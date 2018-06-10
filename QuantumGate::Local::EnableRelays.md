@@ -3,7 +3,7 @@ Enables relayed connections for the instance. When relayed connections are enabl
 ### Signature
 
 ```cpp
-const Result EnableRelays() noexcept;
+Result<> EnableRelays() noexcept;
 ```
 
 ### Return values
