@@ -18,7 +18,7 @@ Result<> SetStartupCallback(ExtenderStartupCallback&& function) noexcept;
 
 ### Return values
 
-Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object containing one of the following `QuantumGate::ResultCode`s:
+Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object equal to one of the following `QuantumGate::ResultCode`s:
 
 | Value | Description |
 | --- | --- |
