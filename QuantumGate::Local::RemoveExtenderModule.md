@@ -3,7 +3,7 @@ Removes an extender module from the instance with all its extenders. If the inst
 ### Signature
 
 ```cpp
-const Result RemoveExtenderModule(const Path& module_path) noexcept;
+Result<> RemoveExtenderModule(const Path& module_path) noexcept;
 ```
 ### Parameters
 
