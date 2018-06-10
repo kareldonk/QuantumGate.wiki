@@ -3,7 +3,7 @@ Removes an IP filter from the instance.
 ### Signature
 
 ```cpp
-const Result RemoveFilter(const IPFilterID filterid, const IPFilterType type) noexcept;
+Result<> RemoveFilter(const IPFilterID filterid, const IPFilterType type) noexcept;
 ```
 
 ### Parameters
@@ -21,4 +21,4 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 | --- | --- |
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. |
-| `QuantumGate::ResultCode::FailedInvalidArgument` | The operation failed because an invalid argument was passed through. |
+| `QuantumGate::ResultCode::InvalidArgument` | The operation failed because an invalid argument was passed through. |
