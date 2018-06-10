@@ -3,13 +3,12 @@ Gets the QuantumGate protocol version of the QuantumGate instance hosting the ex
 ### Signature
 
 ```cpp
-const std::pair<Result, std::optional<std::pair<UInt, UInt>>>
-    GetLocalProtocolVersion() const noexcept;
+Result<std::pair<UInt, UInt>> GetLocalProtocolVersion() const noexcept;
 ```
 
 ### Return values
 
-Returns a `std:pair` containing a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object and an optional `std::pair` containing the version numbers. The `QuantumGate::Result` can be equal to one of the following `QuantumGate::ResultCode`s:
+Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object containing, upon successful completion, a `std::pair` containing the version numbers. The `QuantumGate::Result` can be equal to one of the following `QuantumGate::ResultCode`s:
 
 | Value | Description |
 | --- | --- |
