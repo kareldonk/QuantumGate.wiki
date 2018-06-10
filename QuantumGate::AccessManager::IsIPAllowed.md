@@ -3,10 +3,10 @@ Checks whether or not an IP address is allowed to connect to the instance. Wheth
 ### Signature
 
 ```cpp
-const Result IsIPAllowed(const String& ip, const AccessCheck check) const noexcept;
+Result<bool> IsIPAllowed(const String& ip, const AccessCheck check) const noexcept;
 ```
 ```cpp
-const Result IsIPAllowed(const IPAddress& ip, const AccessCheck check) const noexcept;
+Result<bool> IsIPAllowed(const IPAddress& ip, const AccessCheck check) const noexcept;
 ```
 
 ### Parameters
@@ -22,5 +22,7 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 
 | Value | Description |
 | --- | --- |
-| `QuantumGate::ResultCode::AddressAllowed` | The address is allowed. |
-| `QuantumGate::ResultCode::AddressBlocked` | The address is not allowed. |
+| `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
+| `QuantumGate::ResultCode::InvalidArgument` | The operation failed because an invalid argument was passed into the function. |
+
+Upon successful completion the result will contain a `bool` value indicating whether the IP address is allowed (`true`) or not (`false`).
