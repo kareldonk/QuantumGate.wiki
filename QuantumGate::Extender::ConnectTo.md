@@ -3,14 +3,14 @@ Initiates a connection to a peer on the network.
 ### Signature
 
 ```cpp
-const std::pair<Result, std::optional<PeerLUID>>
+Result<std::pair<PeerLUID, bool>>
    ConnectTo(const IPEndPoint& endpoint,
              ConnectCallback&& connect_func = nullptr,
              DisconnectCallback&& disconnect_func = nullptr) noexcept;
 ```
 
 ```cpp
-const std::pair<Result, std::optional<PeerLUID>>
+Result<std::pair<PeerLUID, bool>>
    ConnectTo(const IPEndPoint& endpoint,
              const UInt8 relay_hops,						  
              const std::optional<PeerLUID>& via_peer = std::nullopt,
