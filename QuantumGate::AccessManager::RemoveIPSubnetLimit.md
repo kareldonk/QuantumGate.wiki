@@ -3,8 +3,8 @@ Removes an IP subnet limit from the instance.
 ### Signature
 
 ```cpp
-const Result RemoveIPSubnetLimit(const IPAddressFamily af,
-                                 const String& cidr_lbits) noexcept;
+Result<> RemoveIPSubnetLimit(const IPAddressFamily af,
+                             const String& cidr_lbits) noexcept;
 ```
 
 ### Parameters
@@ -22,4 +22,4 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 | --- | --- |
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. |
-| `QuantumGate::ResultCode::FailedInvalidArgument` | The operation failed because an invalid argument was passed through. |
+| `QuantumGate::ResultCode::InvalidArgument` | The operation failed because an invalid argument was passed through. |
