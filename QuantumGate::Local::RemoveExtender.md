@@ -3,7 +3,7 @@ Removes an extender from the instance. If the instance is running, the extender 
 ### Signature
 
 ```cpp
-const Result RemoveExtender(const std::shared_ptr<Extender>& extender) noexcept;
+Result<> RemoveExtender(const std::shared_ptr<Extender>& extender) noexcept;
 ```
 ### Parameters
 
