@@ -15,6 +15,7 @@
 | [`Failed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Failed) | Returns whether the operation failed or executes a lambda function. |
 | `operator bool` | Returns whether the operation succeeded. |
 | `operator==`, `operator!=` | Compares the result to a `QuantumGate::ResultCode` or a `std::error_code`. |
+| `operator<<` | Outputs the error category, code and description to the stream. |
 | [`Clear`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Clear) | Clears the error code and value and restores the default. |
 
 ### Example
