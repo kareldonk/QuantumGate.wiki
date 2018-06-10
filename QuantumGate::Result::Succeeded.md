@@ -1,4 +1,4 @@
-Returns whether the operation succeeded or executes a lambda function in case the operation succeeded.
+Returns whether the operation succeeded or executes a lambda function in case the operation succeeded depending on the overload used.
 
 ### Signature
 
