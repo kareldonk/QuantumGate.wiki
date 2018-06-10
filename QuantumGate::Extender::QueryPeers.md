@@ -3,7 +3,7 @@ Returns a collection of peers on the local instance hosting the extender based o
 ### Signature
 
 ```cpp
-const std::pair<Result, std::optional<std::vector<PeerLUID>>>
+Result<std::vector<PeerLUID>>
     QueryPeers(const PeerQueryParameters& params) const noexcept;
 ```
 
