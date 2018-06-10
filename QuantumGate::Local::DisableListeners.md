@@ -3,7 +3,7 @@ Disables the listeners for the instance. If the QuantumGate instance is running 
 ### Signature
 
 ```cpp
-const Result DisableListeners() noexcept;
+Result<> DisableListeners() noexcept;
 ```
 
 ### Return values
