@@ -5,7 +5,7 @@ If there are active relayed connections those connections get closed when disabl
 ### Signature
 
 ```cpp
-const Result DisableRelays() noexcept;
+Result<> DisableRelays() noexcept;
 ```
 
 ### Return values
