@@ -3,8 +3,8 @@ Sends data to a peer on the network.
 ### Signature
 
 ```cpp
-const Result SendTo(const PeerLUID pluid, Buffer&& buffer,
-                    const bool compress = true) const;
+Result<> SendTo(const PeerLUID pluid, Buffer&& buffer,
+                const bool compress = true) const;
 ```
 
 ### Parameters
@@ -17,7 +17,7 @@ const Result SendTo(const PeerLUID pluid, Buffer&& buffer,
 
 ### Return values
 
-Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object containing one of the following `QuantumGate::ResultCode`s:
+Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object equal to one of the following `QuantumGate::ResultCode`s:
 
 | Value | Description |
 | --- | --- |
@@ -26,4 +26,4 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 | `QuantumGate::ResultCode::PeerNotFound` | The operation failed because the peer wasn't found. |
 | `QuantumGate::ResultCode::PeerNoExtender` | The operation failed because the peer doesn't have the extender running. |
 | `QuantumGate::ResultCode::PeerNotReady` | The operation failed because the peer wasn't ready (it may still be connecting or was disconnected). |
-| `QuantumGate::ResultCode::FailedNotRunning` | The operation failed because either the local instance or the extender isn't running. |
+| `QuantumGate::ResultCode::NotRunning` | The operation failed because either the local instance or the extender isn't running. |
