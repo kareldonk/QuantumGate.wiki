@@ -3,7 +3,7 @@ Adds an extender to the instance. If the instance is running, the extender is st
 ### Signature
 
 ```cpp
-const Result AddExtender(const std::shared_ptr<Extender>& extender) noexcept;
+Result<> AddExtender(const std::shared_ptr<Extender>& extender) noexcept;
 ```
 ### Parameters
 
