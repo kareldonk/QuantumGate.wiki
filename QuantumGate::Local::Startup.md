@@ -3,7 +3,7 @@ Use this function to start the QuantumGate local instance.
 ### Signature
 
 ```cpp
-const Result Startup(const StartupParameters& params) noexcept;
+Result<> Startup(const StartupParameters& params) noexcept;
 ```
 
 ### Parameters
