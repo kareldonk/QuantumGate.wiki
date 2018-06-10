@@ -7,7 +7,7 @@ It's not required to set this callback function.
 ### Signature
 
 ```cpp
-const Result SetPeerEventCallback(ExtenderPeerEventCallback&& function) noexcept;
+Result<> SetPeerEventCallback(ExtenderPeerEventCallback&& function) noexcept;
 ```
 
 ### Parameters
@@ -24,4 +24,4 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 | --- | --- |
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. The extender may have been running. |
-| `QuantumGate::ResultCode::FailedInvalidArgument` | The operation failed because an invalid argument was passed in. |
+| `QuantumGate::ResultCode::InvalidArgument` | The operation failed because an invalid argument was passed in. |
