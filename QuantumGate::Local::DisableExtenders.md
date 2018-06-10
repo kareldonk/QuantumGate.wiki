@@ -3,7 +3,7 @@ Shuts down and disables the extenders for the instance.
 ### Signature
 
 ```cpp
-const Result DisableExtenders() noexcept;
+Result<> DisableExtenders() noexcept;
 ```
 
 ### Return values
