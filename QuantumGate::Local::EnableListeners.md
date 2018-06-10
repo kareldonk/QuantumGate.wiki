@@ -3,7 +3,7 @@ Enables and starts the listeners for the instance. When the listeners are enable
 ### Signature
 
 ```cpp
-const Result EnableListeners() noexcept;
+Result<> EnableListeners() noexcept;
 ```
 
 ### Return values
