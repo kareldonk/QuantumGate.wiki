@@ -3,7 +3,7 @@ Use this function to shut down the QuantumGate local instance.
 ### Signature
 
 ```cpp
-const Result Shutdown() noexcept;
+Result<> Shutdown() noexcept;
 ```
 
 ### Return values
