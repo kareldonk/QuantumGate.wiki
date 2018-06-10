@@ -3,9 +3,9 @@ Adds an IP subnet limit to the instance. An IP subnet limit can be used to set a
 ### Signature
 
 ```cpp
-const Result AddIPSubnetLimit(const IPAddressFamily af,
-                              const String& cidr_lbits,
-                              const SizeT max_con) noexcept;
+Result<> AddIPSubnetLimit(const IPAddressFamily af,
+                          const String& cidr_lbits,
+                          const SizeT max_con) noexcept;
 ```
 
 ### Parameters
@@ -24,4 +24,4 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 | --- | --- |
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. |
-| `QuantumGate::ResultCode::FailedInvalidArgument` | The operation failed because an invalid argument was passed through. |
+| `QuantumGate::ResultCode::InvalidArgument` | The operation failed because an invalid argument was passed through. |
