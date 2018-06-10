@@ -10,6 +10,12 @@ template<typename F>
 void Succeeded(F&& function) const noexcept;
 ```
 
+### Parameters
+
+| Name | Description |
+| --- | --- |
+| `function` | The function to execute when succeeded. |
+
 ### Return values
 
 The overload returning a `bool` will return `true` when the operation succeeded and thus either contains no error and has a value (for results containing a value), and `false` when it contains an error and no value.
