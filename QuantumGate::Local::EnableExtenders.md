@@ -3,7 +3,7 @@ Enables and starts the extenders for the instance.
 ### Signature
 
 ```cpp
-const Result EnableExtenders() noexcept;
+Result<> EnableExtenders() noexcept;
 ```
 
 ### Return values
