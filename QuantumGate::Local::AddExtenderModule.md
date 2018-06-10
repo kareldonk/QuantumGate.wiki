@@ -3,7 +3,7 @@ Adds an extender module to the instance with all its extenders. If the instance 
 ### Signature
 
 ```cpp
-const Result AddExtenderModule(const Path& module_path) noexcept;
+Result<> AddExtenderModule(const Path& module_path) noexcept;
 ```
 ### Parameters
 
