@@ -20,5 +20,5 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 | --- | --- |
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. |
-| `QuantumGate::ResultCode::InvalidArgument` | The operation failed because an invalid argument was passed through. |
+| `QuantumGate::ResultCode::InvalidArgument` | The operation failed because an invalid argument was passed through. The UUID and the public key may not belong together. |
 | `QuantumGate::ResultCode::PeerAlreadyExists` | The operation failed because the peer already exists. |
