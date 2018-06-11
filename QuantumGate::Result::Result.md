@@ -5,13 +5,15 @@ Creates a `QuantumGate::Result` object.
 ```cpp
 // Constructs a Result indicating failure by default.
 Result() noexcept;
-
+```
+```cpp
 // Constructs a Result with the specified code. Does not throw when
 // the result doesn't expect a value. Throws if the result expects
 // a value and code is not an error.
 Result(const ResultCode code) noexcept(!has_value_type<T>);
 Result(const std::error_code& code) noexcept(!has_value_type<T>);
-
+```
+```cpp
 // Constructs a Result with the specified value. The error code is set
 // to indicate success.
 Result(const T& value) noexcept(std::is_nothrow_copy_constructible_v<std::optional<T>>);
