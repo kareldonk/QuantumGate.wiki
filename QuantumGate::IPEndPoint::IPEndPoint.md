@@ -4,12 +4,15 @@ Constructs a `QuantumGate::IPEndPoint` object.
 
 ```cpp
 IPEndPoint() noexcept;
-
+```
+```cpp
 IPEndPoint(const IPAddress& ipaddr, const UInt16 port) noexcept;
-
+```
+```cpp
 IPEndPoint(const IPAddress& ipaddr, const UInt16 port,
     const RelayPort rport, const RelayHop hop) noexcept;
-
+```
+```cpp
 IPEndPoint(const sockaddr_storage* addr);
 ```
 
