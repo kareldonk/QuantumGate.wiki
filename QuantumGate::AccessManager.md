@@ -32,11 +32,11 @@ QuantumGate::Local::GetAccessManager`](https://github.com/kareldonk/QuantumGate/
 
 | Name | Description |
 | --- | --- |
-| `AddPeer` | Adds peer access settings to the instance. |
-| `UpdatePeer` | Updates the peer access settings for a peer on the instance. |
-| `RemovePeer` | Removes peer access settings from the instance. |
-| `RemoveAllPeers` | Removes all peer access settings from the instance. |
-| `IsPeerAllowed` | Returns whether or not a peer is allowed to connect to the instance. |
-| `SetPeerAccessDefault` | Sets the default peer access settings for the instance. |
-| `GetPeerAccessDefault` | Returns the default peer access settings for the instance. |
-| `GetAllPeers` | Returns a collection of all peer access settings on the instance. |
+| [`AddPeer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::AddPeer) | Adds access settings for a peer to the instance. |
+| [`UpdatePeer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::UpdatePeer) | Updates the access settings for a peer on the instance. |
+| [`RemovePeer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::RemovePeer) | Removes access settings for a peer from the instance. |
+| [`RemoveAllPeers`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::RemoveAllPeers) | Removes all peer access settings from the instance. |
+| [`IsPeerAllowed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::IsPeerAllowed) | Returns whether or not a peer is allowed to connect to the instance. |
+| [`SetPeerAccessDefault`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::SetPeerAccessDefault) | Sets the default peer access settings for the instance. |
+| [`GetPeerAccessDefault`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::GetPeerAccessDefault) | Returns the default peer access settings for the instance. |
+| [`GetAllPeers`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::GetAllPeers) | Returns a collection of all peer access settings for the instance. |
