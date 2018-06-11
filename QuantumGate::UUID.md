@@ -4,15 +4,16 @@
 
 | Name | Description |
 | --- | --- |
-| [`Constructor`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Result) | Constructs a UUID object. |
-| [`Create`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Code) | Creates a random UUID object. |
-| [`TryParse`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Clear) | Attempts to parse a UUID from a given string. |
-| [`Set`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Code) | Sets the value of a UUID object from a given string. |
-| [`IsValid`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Description) | Checks whether a UUID is valid. |
-| [`Verify`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Category) | Verifies a UUID against a public key. |
-| [`GetType`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::HasValue) | Returns the type of the UUID. |
-| [`GetString`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Value) | Returns the UUID in string format. |
+| [`Constructor`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::UUID) | Constructs a UUID object. |
+| [`Create`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::Create) | Creates a random UUID. |
+| [`TryParse`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::TryParse) | Attempts to parse a UUID from a given string. |
+| [`Set`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::Set) | Sets the value of a UUID object from a given string. |
+| [`IsValid`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::IsValid) | Returns whether a UUID is valid. |
 | `operator bool` | Returns whether the UUID is valid. |
+| [`Verify`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::Verify) | Verifies a UUID against a public key. |
+| [`GetType`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::GetType) | Returns the type of the UUID. |
+| [`GetString`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::GetString) | Returns the UUID in string format. |
 | `operator==`, `operator!=` | Compares the UUID to another. |
 | `operator<<` | Outputs the UUID to the stream. |
+| [`Clear`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::Clear) | Clears the UUID and restores it to its default empty state. |
 
