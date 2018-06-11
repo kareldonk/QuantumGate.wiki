@@ -6,11 +6,13 @@ Adds an IP filter to the instance. An IP filter can be used to allow or block a 
 Result<IPFilterID>
     AddIPFilter(const String& ip_cidr,
                 const IPFilterType type) noexcept;
-
+```
+```cpp
 Result<IPFilterID>
     AddIPFilter(const String& ip, const String& mask,
                 const IPFilterType type) noexcept;
-
+```
+```cpp
 Result<IPFilterID>
     AddIPFilter(const IPAddress& ip, const IPAddress& mask,
                 const IPFilterType type) noexcept;
