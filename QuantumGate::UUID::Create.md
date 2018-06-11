@@ -12,7 +12,7 @@ static std::tuple<bool, UUID, std::optional<PeerKeys>>
 | Name | Description |
 | --- | --- |
 | `type` | The type of UUID to create. See [`QuantumGate::UUIDType `](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for details. |
-| `salg` | The digital signature algorithm to use. See [`QuantumGate::UUIDSignAlgorithm `](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for details. |
+| `salg` | The digital signature algorithm to use. See [`QuantumGate::UUIDSignAlgorithm `](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for details. This parameter is only relevant when the `type` is `QuantumGate::UUIDType::Peer`. |
 
 ### Return values
 
