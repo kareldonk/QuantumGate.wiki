@@ -4,6 +4,8 @@ Constructs a `QuantumGate::UUID` object. The default constructor creates an empt
 
 ```cpp
 constexpr UUID() noexcept;
+```
+```cpp
 UUID(const String& uuid);
 ```
 
