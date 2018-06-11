@@ -8,6 +8,7 @@
 | [`Create`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::Create) | Creates a random UUID. |
 | [`TryParse`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::TryParse) | Attempts to parse a UUID from a given string. |
 | [`Set`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::Set) | Sets the value of a UUID object from a given string. |
+| `operator=` | Assigns a value from another UUID. |
 | [`IsValid`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::IsValid) | Returns whether a UUID is valid. |
 | `operator bool` | Returns whether the UUID is valid. |
 | [`Verify`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::Verify) | Verifies a UUID against a public key. |
