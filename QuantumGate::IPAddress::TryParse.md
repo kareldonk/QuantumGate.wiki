@@ -15,4 +15,4 @@ static const bool TryParse(const String& ipaddr_str, IPAddress& ipaddr) noexcept
 
 ### Return values
 
-Returns `true` if the operation succeeded, otherwise `false`.
+Returns `true` if the operation succeeded, otherwise `false`. Upon successful completion the parsed address will be stored in the `ipaddr` parameter.
