@@ -7,14 +7,17 @@ Below is a listing of the types used in the QuantumGate API.
 | [`QuantumGate::AccessManager`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager) | Represents the Access Manager through which various access settings of a QuantumGate instance can be configured. |
 | `QuantumGate::Buffer` | Represents a buffer of data. |
 | [`QuantumGate::Extender`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender) | Represents a QuantumGate extender. |
+| `QuantumGate::ExtenderUUID` | A typedef for `QuantumGate::UUID`. |
 | [`QuantumGate::IPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress) | Represents an IP address. |
 | [`QuantumGate::IPEndPoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPEndPoint) | Represents an IP endpoint. |
 | [`QuantumGate::Local`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local) | Represents a local instance of QuantumGate. |
 | [`QuantumGate::LocalEnvironment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::LocalEnvironment) | Represents the local running environment of a QuantumGate instance. |
+| `QuantumGate::Path` | A typedef for `std::filesystem::path`. |
 | `QuantumGate::PeerEvent` |  |
+| `QuantumGate::PeerUUID` | A typedef for `QuantumGate::UUID`. |
 | `QuantumGate::ProtectedBuffer` | Represents a buffer of sensitive data and uses a special memory allocator which locks memory and prevents it from being swapped to disk, while also erasing memory after being used. |
 | [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) | Represents a return value from a function or operation.  |
-| `QuantumGate::String` | A typedef for `std::wstring`. Represents a string. |
+| `QuantumGate::String` | A typedef for `std::wstring`. |
 | [`QuantumGate::UUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID) | Represents a Universally Unique Identifier on the QuantumGate network. |
 
 ## Structs
@@ -191,7 +194,22 @@ Below is a listing of the types used in the QuantumGate API.
 
 | Name | Description |
 | --- | --- |
-| `QuantumGate::RelayPort` |  |
-| `QuantumGate::RelayHop` |  |
-| `QuantumGate::IPFilterID` |  |
-
+| `QuantumGate::Byte` | A typedef for `std::byte`. |
+| `QuantumGate::Char` | A typedef for `char`. |
+| `QuantumGate::UChar` | A typedef for `unsigned char`. |
+| `QuantumGate::WChar` | A typedef for `wchar_t`. |
+| `QuantumGate::Int` | A typedef for `int`. |
+| `QuantumGate::UInt` | A typedef for `unsigned int`. |
+| `QuantumGate::Int8` | A typedef for `std::int8_t`. |
+| `QuantumGate::UInt8` | A typedef for `std::uint8_t`. |
+| `QuantumGate::Int16` | A typedef for `std::int16_t`. |
+| `QuantumGate::UInt16` | A typedef for `std::uint16_t`. |
+| `QuantumGate::Int32` | A typedef for `std::int32_t`. |
+| `QuantumGate::UInt32` | A typedef for `std::uint32_t`. |
+| `QuantumGate::Int64` | A typedef for `std::int64_t`. |
+| `QuantumGate::UInt64` | A typedef for `std::uint64_t`. |
+| `QuantumGate::RelayPort` | A typedef for `QuantumGate::UInt64`. |
+| `QuantumGate::RelayHop` | A typedef for `QuantumGate::UInt8`. |
+| `QuantumGate::IPFilterID` | A typedef for `QuantumGate::UInt64`. |
+| `QuantumGate::PeerLUID` | A typedef for `QuantumGate::UInt64`. |
+| `QuantumGate::SizeT` | A typedef for `std::size_t`. |
