@@ -36,6 +36,21 @@ Below is a summary of types used in the QuantumGate API.
 
 | Name | Description |
 | --- | --- |
+| `QuantumGate::AccessCheck` |  |
+| `QuantumGate::IPAddressFamily` |  |
+| `QuantumGate::ConsoleMessageType` |  |
+| `QuantumGate::ConsoleVerbosity` |  |
+| `QuantumGate::IPFilterType` |  |
+| `QuantumGate::PeerAccessDefault` |  |
+| `QuantumGate::PeerConnectionType` |  |
+| `QuantumGate::PeerEventType` |  |
+| `QuantumGate::UUIDSignAlgorithm` |  |
+| `QuantumGate::UUIDType` |  |
+
+### Other
+
+| Name | Description |
+| --- | --- |
 | `QuantumGate::SecurityLevel` |  |
 | `QuantumGate::PeerConnectionType` |  |
 | `QuantumGate::PeerEventType` |  |
