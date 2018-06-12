@@ -14,8 +14,8 @@
 | `operator<<` | Outputs the `IPAddress` to the stream. |
 | [`TryParse`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::TryParse) | Attempts to parse an IP address from a string. |
 | [`TryParseMask`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::TryParseMask) | Attempts to parse an IP address mask from a string. |
-| [`AnyIPv4`]() | Returns the IPv4 any address. |
-| [`AnyIPv6`]() | Returns the IPv6 any address. |
-| [`LoopbackIPv4`]() | Returns the IPv4 loopback address. |
-| [`LoopbackIPv6`]() | Returns the IPv6 loopback address. |
-| [`Broadcast`]() | Returns the IPv4 broadcast address. |
+| [`AnyIPv4`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::AnyIPv4) | Returns the IPv4 any address. |
+| [`AnyIPv6`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::AnyIPv6) | Returns the IPv6 any address. |
+| [`LoopbackIPv4`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::LoopbackIPv4) | Returns the IPv4 loopback address. |
+| [`LoopbackIPv6`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::LoopbackIPv6) | Returns the IPv6 loopback address. |
+| [`Broadcast`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::Broadcast) | Returns the IPv4 broadcast address. |
