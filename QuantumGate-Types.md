@@ -59,56 +59,57 @@ Below is a listing of the types used in the QuantumGate API.
 ### `QuantumGate::ConsoleVerbosity`
 | Value | Description |
 | --- | --- |
-| `Silent` | No console messages are displayed. |
-| `Minimal` | Only errors and warnings are displayed. |
-| `Normal` | Errors, warnings and system messages are displayed. |
-| `Verbose` | Errors, warnings, system and info messages are displayed. |
-| `Debug` | Errors, warnings, system, info and debug messages are displayed. |
+| `QuantumGate::ConsoleVerbosity::Silent` | No console messages are displayed. |
+| `QuantumGate::ConsoleVerbosity::Minimal` | Only errors and warnings are displayed. |
+| `QuantumGate::ConsoleVerbosity::Normal` | Errors, warnings and system messages are displayed. |
+| `QuantumGate::ConsoleVerbosity::Verbose` | Errors, warnings, system and info messages are displayed. |
+| `QuantumGate::ConsoleVerbosity::Debug` | Errors, warnings, system, info and debug messages are displayed. |
 
 ***
 
 ### `QuantumGate::IPAddressFamily`
 | Value | Description |
 | --- | --- |
-| `Unknown` | Indicates an unknown address type. |
-| `IPv4` | Indicates an IP version 4 address. |
-| `IPv6` | Indicates an IP version 6 address. |
+| `QuantumGate::IPAddressFamily::Unknown` | Indicates an unknown address type. |
+| `QuantumGate::IPAddressFamily::IPv4` | Indicates an IP version 4 address. |
+| `QuantumGate::IPAddressFamily::IPv6` | Indicates an IP version 6 address. |
 
 ***
 
 ### `QuantumGate::IPFilterType`
 | Value | Description |
 | --- | --- |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
+| `QuantumGate::IPFilterType::Allowed` | Indicates that the filter allows access. |
+| `QuantumGate::IPFilterType::Blocked` | Indicates that the filter blocks access. |
 
 ***
 
 ### `QuantumGate::PeerAccessDefault`
 | Value | Description |
 | --- | --- |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
+| `QuantumGate::PeerAccessDefault::Allowed` | Indicates that peers should be allowed access by default. |
+| `QuantumGate::PeerAccessDefault::NotAllowed` | Indicates that peers should be denied access by default. |
+
+***
 
 ### `QuantumGate::PeerConnectionType`
 | Value | Description |
 | --- | --- |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
+| `Unknown` | Indicates an unknown connection type. |
+| `Inbound` | Indicates an inbound connection. |
+| `Outbound` | Indicates an outbound connection. |
+
+***
 
 ### `QuantumGate::PeerEventType`
 | Value | Description |
 | --- | --- |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
+| `QuantumGate::PeerEventType::Unknown` | Indicates an unknown event. |
+| `QuantumGate::PeerEventType::Connected` | Indicates a connect event. |
+| `QuantumGate::PeerEventType::Disconnected` | Indicates a disconnect event. |
+| `QuantumGate::PeerEventType::Message` | Indicates a message event. |
+
+***
 
 ### `QuantumGate::UUIDSignAlgorithm`
 | Value | Description |
