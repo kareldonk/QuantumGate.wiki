@@ -24,7 +24,7 @@ IPAddress(const BinaryIPAddress& baddr);
 | --- | --- |
 | `ip` | The IP address in string format. |
 | `saddr` | A pointer to a `sockaddr_storage` or `sockaddr` object.  |
-| `baddr` | A reference to a `QuantumGate::BinaryIPAddress` object.  |
+| `baddr` | A reference to a [`QuantumGate::BinaryIPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::BinaryIPAddress) object.  |
 
 ### Exceptions
 
