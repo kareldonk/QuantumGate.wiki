@@ -95,9 +95,9 @@ Below is a listing of the types used in the QuantumGate API.
 ### `QuantumGate::PeerConnectionType`
 | Value | Description |
 | --- | --- |
-| `Unknown` | Indicates an unknown connection type. |
-| `Inbound` | Indicates an inbound connection. |
-| `Outbound` | Indicates an outbound connection. |
+| `QuantumGate::PeerConnectionType::Unknown` | Indicates an unknown connection type. |
+| `QuantumGate::PeerConnectionType::Inbound` | Indicates an inbound connection. |
+| `QuantumGate::PeerConnectionType::Outbound` | Indicates an outbound connection. |
 
 ***
 
@@ -114,26 +114,30 @@ Below is a listing of the types used in the QuantumGate API.
 ### `QuantumGate::UUIDSignAlgorithm`
 | Value | Description |
 | --- | --- |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
+| `None` | No algorithm. |
+| `QuantumGate::UUIDSignAlgorithm::ECDSA_PRIME256V1` | The Prime256v1 algorithm. |
+| `QuantumGate::UUIDSignAlgorithm::EDDSA_ED25519` | The ED25519 algorithm. |
+
+***
 
 ### `QuantumGate::UUIDType`
 | Value | Description |
 | --- | --- |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
+| `QuantumGate::UUIDType::Unknown` | Indicates an unknown type. |
+| `QuantumGate::UUIDType::Peer` | Indicates a peer UUID. |
+| `QuantumGate::UUIDType::Extender` | Indicates an extender UUID. |
+
+***
 
 ### `QuantumGate::SecurityLevel`
 | Value | Description |
 | --- | --- |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
+| `QuantumGate::SecurityLevel::One` | The first security level. |
+| `QuantumGate::SecurityLevel::Two` | The second security level. |
+| `QuantumGate::SecurityLevel::Three` | The third security level. |
+| `QuantumGate::SecurityLevel::Four` | The fourth security level. |
+| `QuantumGate::SecurityLevel::Five` | The fifth security level. |
+| `QuantumGate::SecurityLevel::Custom` | A custom security level. |
 
 ## Other
 
