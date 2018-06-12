@@ -42,6 +42,13 @@ Below is a listing of the types used in the QuantumGate API.
 | `QuantumGate::AccessCheck::IPSubnetLimits` | Checks access based on the configured subnet limits. |
 | `QuantumGate::AccessCheck::All` | Checks access based on all the above. |
 
+***
+
+### [`QuantumGate::AsymmetricAlgorithm`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms)
+
+***
+
+### [`QuantumGate::CompressionAlgorithm `](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms)
 
 ***
 
@@ -64,6 +71,10 @@ Below is a listing of the types used in the QuantumGate API.
 | `QuantumGate::ConsoleVerbosity::Normal` | Errors, warnings and system messages are displayed. |
 | `QuantumGate::ConsoleVerbosity::Verbose` | Errors, warnings, system and info messages are displayed. |
 | `QuantumGate::ConsoleVerbosity::Debug` | Errors, warnings, system, info and debug messages are displayed. |
+
+***
+
+### [`QuantumGate::HashingAlgorithm`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms)
 
 ***
 
@@ -108,6 +119,21 @@ Below is a listing of the types used in the QuantumGate API.
 | `QuantumGate::PeerEventType::Connected` | Indicates a connect event. |
 | `QuantumGate::PeerEventType::Disconnected` | Indicates a disconnect event. |
 | `QuantumGate::PeerEventType::Message` | Indicates a message event. |
+
+***
+
+### `QuantumGate::ResultCode`
+| Value | Description |
+| --- | --- |
+| `` |  |
+| `` |  |
+| `` |  |
+| `` |  |
+| `` |  |
+
+***
+
+### [`QuantumGate::SymmetricAlgorithm`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms)
 
 ***
 
