@@ -4,49 +4,49 @@ Below is a summary of types used in the QuantumGate API.
 
 | Name | Description |
 | --- | --- |
+| [`QuantumGate::AccessManager`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager) | Represents the Access Manager through which various access settings of a QuantumGate instance can be configured. |
 | `Buffer` |  |
-| `ProtectedBuffer` |  |
-| [`Local`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local) |  |
-| [`Extender`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender) |  |
-| `PeerEvent` |  |
-| [`AccessManager`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager) |  |
-| [`LocalEnvironment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::LocalEnvironment) |  |
-| [`UUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID) |  |
-| [`IPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress) |  |
-| [`IPEndPoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPEndPoint) |  |
-| [`Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) |  |
+| [`QuantumGate::Extender`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender) | Represents a QuantumGate extender. |
+| [`QuantumGate::IPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress) | Represents an IP address. |
+| [`QuantumGate::IPEndPoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPEndPoint) | Represents an IP endpoint. |
+| [`QuantumGate::Local`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local) | Represents a local instance of QuantumGate. |
+| [`QuantumGate::LocalEnvironment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::LocalEnvironment) | Represents the local running environment of a QuantumGate instance. |
+| `QuantumGate::PeerEvent` |  |
+| `QuantumGate::ProtectedBuffer` |  |
+| [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) | Represents a return value from a function or operation.  |
+| [`QuantumGate::UUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID) | Represents a Universally Unique Identifier on the QuantumGate network. |
 
 ### Structs
 
 | Name | Description |
 | --- | --- |
-| [`BinaryIPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::BinaryIPAddress) | Contains details about an IP address. |
-| [`PeerKeys`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerKeys) | Contains a public and private key-pair for a peer. |
-| [`IPFilter`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPFilter) | Contains details about an IP filter used to configure access. |
-| [`IPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPSubnetLimit) | Contains details about an IP subnet limit used to configure access. |
-| [`PeerAccessSettings`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerAccessSettings) | Contains access settings for a peer. |
-| [`EthernetInterface`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::EthernetInterface) | Contains details about an Ethernet interface. |
-| [`StartupParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::StartupParameters) | Contains parameters used to start a local instance of QuantumGate. |
-| [`SecurityParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::SecurityParameters) | Used to change or retrieve the security settings of a QuantumGate instance. |
+| [`QuantumGate::BinaryIPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::BinaryIPAddress) | Contains details about an IP address. |
+| [`QuantumGate::EthernetInterface`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::EthernetInterface) | Contains details about an Ethernet interface. |
+| [`QuantumGate::IPFilter`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPFilter) | Contains details about an IP filter used to configure access. |
+| [`QuantumGate::IPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPSubnetLimit) | Contains details about an IP subnet limit used to configure access. |
+| [`QuantumGate::PeerAccessSettings`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerAccessSettings) | Contains access settings for a peer. |
+| [`QuantumGate::PeerDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerDetails) | Contains details about a peer. |
+| [`QuantumGate::PeerKeys`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerKeys) | Contains a public and private key-pair for a peer. |
 | [`PeerQueryParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerQueryParameters) | Used to query a QuantumGate instance for peers. |
-| [`PeerDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerDetails) | Contains details about a peer. |
+| [`QuantumGate::SecurityParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::SecurityParameters) | Used to change or retrieve the security settings of a QuantumGate instance. |
+| [`QuantumGate::StartupParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::StartupParameters) | Contains parameters used to start a local instance of QuantumGate. |
 
 ### Enums
 
 | Name | Description |
 | --- | --- |
-| `SecurityLevel` |  |
-| `PeerConnectionType` |  |
-| `PeerEventType` |  |
-| `UUIDType` |  |
-| `UUIDSignAlgorithm` |  |
-| `IPAddressFamily` |  |
-| `RelayPort` |  |
-| `RelayHop` |  |
-| `ConsoleMessageType` |  |
-| `ConsoleVerbosity` |  |
-| `IPFilterID` |  |
-| `IPFilterType` |  |
-| `AccessCheck` |  |
-| `PeerAccessDefault` |  |
+| `QuantumGate::SecurityLevel` |  |
+| `QuantumGate::PeerConnectionType` |  |
+| `QuantumGate::PeerEventType` |  |
+| `QuantumGate::UUIDType` |  |
+| `QuantumGate::UUIDSignAlgorithm` |  |
+| `QuantumGate::IPAddressFamily` |  |
+| `QuantumGate::RelayPort` |  |
+| `QuantumGate::RelayHop` |  |
+| `QuantumGate::ConsoleMessageType` |  |
+| `QuantumGate::ConsoleVerbosity` |  |
+| `QuantumGate::IPFilterID` |  |
+| `QuantumGate::IPFilterType` |  |
+| `QuantumGate::AccessCheck` |  |
+| `QuantumGate::PeerAccessDefault` |  |
 
