@@ -6,7 +6,7 @@ Constructs a `QuantumGate::IPAddress` object.
 IPAddress() noexcept;
 ```
 ```cpp
-IPAddress(const String& ip);
+IPAddress(const String& ipaddr_str);
 ```
 ```cpp
 IPAddress(const sockaddr_storage* saddr);
@@ -22,7 +22,7 @@ IPAddress(const BinaryIPAddress& baddr);
 
 | Name | Description |
 | --- | --- |
-| `ip` | The IP address in string format. |
+| `ipaddr_str` | The IP address in string format. |
 | `saddr` | A pointer to a `sockaddr_storage` or `sockaddr` object.  |
 | `baddr` | A reference to a [`QuantumGate::BinaryIPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::BinaryIPAddress) object.  |
 
