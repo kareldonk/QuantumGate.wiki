@@ -125,11 +125,33 @@ Below is a listing of the types used in the QuantumGate API.
 ### `QuantumGate::ResultCode`
 | Value | Description |
 | --- | --- |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
+| `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
+| `QuantumGate::ResultCode::Failed` | The operation failed. |
+| `QuantumGate::ResultCode::FailedRetry` | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::NotRunning | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::InvalidArgument | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::NotAllowed | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::FailedListenerManagerStartup | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::FailedPeerManagerStartup | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::FailedRelayManagerStartup | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::FailedExtenderManagerStartup | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::FailedKeyGenerationManagerStartup | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::NoPeersForRelay | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::PeerNotFound | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::PeerNotReady | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::PeerNoExtender | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::PeerAlreadyExists | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::AddressInvalid | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::AddressMaskInvalid | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::ExtenderNotFound | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::ExtenderAlreadyPresent | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::ExtenderObjectDifferent | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::ExtenderAlreadyRemoved | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::ExtenderTooMany | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::ExtenderHasNoLocalInstance | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::ExtenderModuleAlreadyPresent | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::ExtenderModuleLoadFailure | Refer to other documentation for details. |
+| `QuantumGate::ResultCode::ExtenderModuleNotFound | Refer to other documentation for details. |
 
 ***
 
@@ -140,7 +162,7 @@ Below is a listing of the types used in the QuantumGate API.
 ### `QuantumGate::UUIDSignAlgorithm`
 | Value | Description |
 | --- | --- |
-| `None` | No algorithm. |
+| `QuantumGate::UUIDSignAlgorithm::None` | No algorithm. |
 | `QuantumGate::UUIDSignAlgorithm::ECDSA_PRIME256V1` | The Prime256v1 algorithm. |
 | `QuantumGate::UUIDSignAlgorithm::EDDSA_ED25519` | The ED25519 algorithm. |
 
