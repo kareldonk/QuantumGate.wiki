@@ -3,7 +3,7 @@ Gets the maximum size in bytes of data that can be sent with a single call to th
 ### Signature
 
 ```cpp
-const SizeT GetMaximumSendBufferSize() const noexcept;
+const Size GetMaximumSendBufferSize() const noexcept;
 ```
 
 ### Return values
