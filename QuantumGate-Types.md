@@ -164,21 +164,21 @@ Below is a listing of the types used in the QuantumGate API.
 
 ***
 
-### `QuantumGate::UUIDSignAlgorithm`
+### `QuantumGate::UUID::SignAlgorithm`
 | Value | Description |
 | --- | --- |
-| `QuantumGate::UUIDSignAlgorithm::None` | No algorithm. |
-| `QuantumGate::UUIDSignAlgorithm::ECDSA_PRIME256V1` | The Prime256v1 algorithm. |
-| `QuantumGate::UUIDSignAlgorithm::EDDSA_ED25519` | The ED25519 algorithm. |
+| `QuantumGate::UUID::SignAlgorithm::None` | No algorithm. |
+| `QuantumGate::UUID::SignAlgorithm::ECDSA_PRIME256V1` | The Prime256v1 algorithm. |
+| `QuantumGate::UUID::SignAlgorithm::EDDSA_ED25519` | The ED25519 algorithm. |
 
 ***
 
-### `QuantumGate::UUIDType`
+### `QuantumGate::UUID::Type`
 | Value | Description |
 | --- | --- |
-| `QuantumGate::UUIDType::Unknown` | Indicates an unknown type. |
-| `QuantumGate::UUIDType::Peer` | Indicates a peer UUID. |
-| `QuantumGate::UUIDType::Extender` | Indicates an extender UUID. |
+| `QuantumGate::UUID::Type::Unknown` | Indicates an unknown type. |
+| `QuantumGate::UUID::Type::Peer` | Indicates a peer UUID. |
+| `QuantumGate::UUID::Type::Extender` | Indicates an extender UUID. |
 
 ***
 
