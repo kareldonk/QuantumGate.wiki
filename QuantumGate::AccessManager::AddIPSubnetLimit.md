@@ -5,7 +5,7 @@ Adds an IP subnet limit to the instance. An IP subnet limit can be used to set a
 ```cpp
 Result<> AddIPSubnetLimit(const IPAddressFamily af,
                           const String& cidr_lbits,
-                          const SizeT max_con) noexcept;
+                          const Size max_con) noexcept;
 ```
 
 ### Parameters
