@@ -4,7 +4,7 @@
 
 | Name | Description |
 | --- | --- |
-| [`Constructor`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Callback::Callback) | Constructs an `Callback` object. |
+| [`Constructor`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Callback::Callback) | Constructs a `Callback` object. |
 | `operator=` | Move assigns a value from another `Callback`. |
 | `operator()` | Invokes the callback function. |
 | `operator bool` | Returns whether the object contains a callback function and is invocable. |
