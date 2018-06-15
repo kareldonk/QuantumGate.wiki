@@ -6,7 +6,6 @@
 | --- | --- |
 | `Constructor` | Constructs a `PeerEvent` object. `PeerEvent` objects are constructed by the QuantumGate instance and an extender can only move construct an object of needed. |
 | `operator=` | Move assigns a value from another `PeerEvent`. |
-| `operator()` | Invokes the callback function. |
 | `operator bool` | Returns whether the object contains a valid peer event. |
 | [`GetType`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerEvent::GetType) | Returns the peer event type. |
 | [`GetPeerLUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerEvent::GetPeerLUID) | Returns the Locally Unique Identifier of the peer causing the event. |
