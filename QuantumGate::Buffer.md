@@ -6,7 +6,7 @@
 
 | Name | Description |
 | --- | --- |
-| `Constructor` | Constructs a `Buffer` object. |
+| [`Constructor`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::Buffer) | Constructs a `Buffer` object. |
 | `operator=` | Assigns a value to the buffer. |
 | `operator[]` | Returns a reference to the byte at the specified position in the buffer. |
 | `operator+=` | Adds data to the buffer. |
