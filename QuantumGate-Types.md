@@ -214,4 +214,4 @@ Below is a listing of the types used in the QuantumGate API.
 | `QuantumGate::RelayHop` | A typedef for `QuantumGate::UInt8`. |
 | `QuantumGate::IPFilterID` | A typedef for `QuantumGate::UInt64`. |
 | `QuantumGate::PeerLUID` | A typedef for `QuantumGate::UInt64`. |
-| `QuantumGate::SizeT` | A typedef for `std::size_t`. |
+| `QuantumGate::Size` | A typedef for `std::size_t`. |
