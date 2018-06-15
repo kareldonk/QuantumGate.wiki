@@ -1,0 +1,15 @@
+`QuantumGate::PeerEvent` is a class that represents a peer event. Peer events are sent by a QuantumGate [local](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local) instance to its [extenders](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender) through their callback functions. In this way extenders are notified when peers connect to, or disconnect from, the instance, and when messages are received.
+
+### Member functions
+
+| Name | Description |
+| --- | --- |
+| `Constructor` | Constructs a `PeerEvent` object. |
+| `operator=` | Move assigns a value from another `PeerEvent`. |
+| `operator()` | Invokes the callback function. |
+| `operator bool` | Returns whether the object contains a valid peer event. |
+| [`GetType`]() | Returns the event type. |
+| [`GetPeerLUID`]() | Returns the Locally Unique Identifier of the peer causing the event. |
+| [`GetPeerUUID`]() | Returns the Universally Unique Identifier of the peer causing the event. |
+| [`GetMessageData`]() | Returns a pointer to the message data of the event. |
+
