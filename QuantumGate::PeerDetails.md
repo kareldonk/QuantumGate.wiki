@@ -15,10 +15,10 @@ struct PeerDetails
     UInt64 LocalSessionID{ 0 };
     UInt64 PeerSessionID{ 0 };
     std::chrono::milliseconds ConnectedTime{ 0 };
-    SizeT BytesReceived{ 0 };
-    SizeT BytesSent{ 0 };
-    SizeT ExtendersBytesReceived{ 0 };
-    SizeT ExtendersBytesSent{ 0 };
+    Size BytesReceived{ 0 };
+    Size BytesSent{ 0 };
+    Size ExtendersBytesReceived{ 0 };
+    Size ExtendersBytesSent{ 0 };
 };
 ```
 
