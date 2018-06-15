@@ -4,7 +4,7 @@
 
 | Name | Description |
 | --- | --- |
-| `Constructor` | Constructs a `PeerEvent` object. |
+| `Constructor` | Constructs a `PeerEvent` object. `PeerEvent` objects are constructed by the QuantumGate instance and an extender can only move construct an object of needed. |
 | `operator=` | Move assigns a value from another `PeerEvent`. |
 | `operator()` | Invokes the callback function. |
 | `operator bool` | Returns whether the object contains a valid peer event. |
