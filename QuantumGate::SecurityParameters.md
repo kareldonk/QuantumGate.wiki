@@ -11,7 +11,7 @@ struct SecurityParameters
         std::chrono::milliseconds MaxHandshakeDelay{ 0 };
         std::chrono::seconds MaxHandshakeDuration{ 0 };
         std::chrono::seconds IPReputationImprovementInterval{ 0 };
-        SizeT IPMaxConnectionAttemptsPerInterval{ 0 };
+        Size IPMaxConnectionAttemptsPerInterval{ 0 };
         std::chrono::seconds IPConnectionAttemptsInterval{ 0 };
     } General;
 
@@ -19,7 +19,7 @@ struct SecurityParameters
     {
         std::chrono::seconds ConnectTimeout{ 0 };
         std::chrono::seconds GracePeriod{ 0 };	
-        SizeT IPMaxConnectionAttemptsPerInterval{ 0 };
+        Size IPMaxConnectionAttemptsPerInterval{ 0 };
         std::chrono::seconds IPConnectionAttemptsInterval{ 0 };
     } Relay;
 
@@ -27,20 +27,20 @@ struct SecurityParameters
     {
         std::chrono::seconds AgeTolerance{ 0 };
         std::chrono::seconds ExtenderGracePeriod{ 0 };
-        SizeT MinRandomDataPrefixSize{ 0 };
-        SizeT MaxRandomDataPrefixSize{ 0 };
-        SizeT MinInternalRandomDataSize{ 0 };
-        SizeT MaxInternalRandomDataSize{ 0 };
+        Size MinRandomDataPrefixSize{ 0 };
+        Size MaxRandomDataPrefixSize{ 0 };
+        Size MinInternalRandomDataSize{ 0 };
+        Size MaxInternalRandomDataSize{ 0 };
     } Message;
 
     struct
     {
         bool Enabled{ false };
         std::chrono::seconds TimeInterval{ 0 };
-        SizeT MinMessagesPerInterval{ 0 };
-        SizeT MaxMessagesPerInterval{ 0 };
-        SizeT MinMessageSize{ 0 };
-        SizeT MaxMessageSize{ 0 };
+        Size MinMessagesPerInterval{ 0 };
+        Size MaxMessagesPerInterval{ 0 };
+        Size MinMessageSize{ 0 };
+        Size MaxMessageSize{ 0 };
     } Noise;
 };
 ```
