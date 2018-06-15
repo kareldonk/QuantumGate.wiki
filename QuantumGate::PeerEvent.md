@@ -8,8 +8,8 @@
 | `operator=` | Move assigns a value from another `PeerEvent`. |
 | `operator()` | Invokes the callback function. |
 | `operator bool` | Returns whether the object contains a valid peer event. |
-| [`GetType`]() | Returns the event type. |
-| [`GetPeerLUID`]() | Returns the Locally Unique Identifier of the peer causing the event. |
-| [`GetPeerUUID`]() | Returns the Universally Unique Identifier of the peer causing the event. |
-| [`GetMessageData`]() | Returns a pointer to the message data of the event. |
+| [`GetType`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerEvent::GetType) | Returns the peer event type. |
+| [`GetPeerLUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerEvent::GetPeerLUID) | Returns the Locally Unique Identifier of the peer causing the event. |
+| [`GetPeerUUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerEvent::GetPeerUUID) | Returns the Universally Unique Identifier of the peer causing the event. |
+| [`GetMessageData`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerEvent::GetMessageData) | Returns a pointer to the message data of the event. |
 
