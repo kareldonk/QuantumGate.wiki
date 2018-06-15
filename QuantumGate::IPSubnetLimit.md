@@ -7,7 +7,7 @@ struct IPSubnetLimit
 {
     IPAddressFamily AddressFamily{ IPAddressFamily::Unknown };
     String CIDRLeadingBits;
-    SizeT MaximumConnections{ 0 };
+    Size MaximumConnections{ 0 };
 };
 ```
 
