@@ -13,6 +13,7 @@ struct BinaryIPAddress
         UInt16 UInt16s[8];
         UInt32 UInt32s[4];
         UInt64 UInt64s[2]{ 0, 0 };
+    }
 };
 ```
 
