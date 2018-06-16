@@ -17,7 +17,7 @@
 | `operator bool` | Returns whether the buffer is empty. |
 | [`Swap`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::Swap) | Swaps the contents of two buffer objects. |
 | [`Allocate`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::Allocate) | Allocates memory for the buffer. |
-| [`PreAllocate`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::PreAllocate) | Pre-allocates memory for the buffer. |
+| [`PreAllocate`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::PreAllocate) | Preallocates memory for the buffer. |
 | [`FreeUnused`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::FreeUnused) | Frees any unused memory that was allocated. |
 | [`Resize`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::Resize) | Resizes the buffer. |
 | [`RemoveFirst`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::RemoveFirst) | Removes the first specified number of bytes from the buffer. |
