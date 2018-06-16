@@ -19,5 +19,6 @@ static void AddMessage(const ConsoleMessageType type, const StringView message, 
 
 ```cpp
 // Adds an error message to the console output
-QuantumGate::Console::AddMessage(QuantumGate::ConsoleMessageType::Error, L"There was an error with code %u", 5u);
+QuantumGate::Console::AddMessage(QuantumGate::ConsoleMessageType::Error,
+    L"There was an error with code %u", 5u);
 ```
