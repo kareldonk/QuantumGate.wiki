@@ -129,35 +129,35 @@ Below is a listing of the types used in the QuantumGate API.
 ***
 
 ### `QuantumGate::ResultCode`
-| Value | Description |
-| --- | --- |
-| `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
-| `QuantumGate::ResultCode::Failed` | The operation failed. |
-| `QuantumGate::ResultCode::FailedRetry` |  |
-| `QuantumGate::ResultCode::NotRunning` |  |
-| `QuantumGate::ResultCode::InvalidArgument` |  |
-| `QuantumGate::ResultCode::NotAllowed` |  |
-| `QuantumGate::ResultCode::FailedListenerManagerStartup` |  |
-| `QuantumGate::ResultCode::FailedPeerManagerStartup` |  |
-| `QuantumGate::ResultCode::FailedRelayManagerStartup` |  |
-| `QuantumGate::ResultCode::FailedExtenderManagerStartup` |  |
-| `QuantumGate::ResultCode::FailedKeyGenerationManagerStartup` |  |
-| `QuantumGate::ResultCode::NoPeersForRelay` |  |
-| `QuantumGate::ResultCode::PeerNotFound` |  |
-| `QuantumGate::ResultCode::PeerNotReady` |  |
-| `QuantumGate::ResultCode::PeerNoExtender` |  |
-| `QuantumGate::ResultCode::PeerAlreadyExists` |  |
-| `QuantumGate::ResultCode::AddressInvalid` |  |
-| `QuantumGate::ResultCode::AddressMaskInvalid` |  |
-| `QuantumGate::ResultCode::ExtenderNotFound` |  |
-| `QuantumGate::ResultCode::ExtenderAlreadyPresent` |  |
-| `QuantumGate::ResultCode::ExtenderObjectDifferent` |  |
-| `QuantumGate::ResultCode::ExtenderAlreadyRemoved` |  |
-| `QuantumGate::ResultCode::ExtenderTooMany` |  |
-| `QuantumGate::ResultCode::ExtenderHasNoLocalInstance` |  |
-| `QuantumGate::ResultCode::ExtenderModuleAlreadyPresent` |  |
-| `QuantumGate::ResultCode::ExtenderModuleLoadFailure` |  |
-| `QuantumGate::ResultCode::ExtenderModuleNotFound` |  |
+| Value |
+| --- |
+| `QuantumGate::ResultCode::Succeeded` |
+| `QuantumGate::ResultCode::Failed` |
+| `QuantumGate::ResultCode::FailedRetry` |
+| `QuantumGate::ResultCode::NotRunning` |
+| `QuantumGate::ResultCode::InvalidArgument` |
+| `QuantumGate::ResultCode::NotAllowed` |
+| `QuantumGate::ResultCode::FailedListenerManagerStartup` |
+| `QuantumGate::ResultCode::FailedPeerManagerStartup` |
+| `QuantumGate::ResultCode::FailedRelayManagerStartup` |
+| `QuantumGate::ResultCode::FailedExtenderManagerStartup` | 
+| `QuantumGate::ResultCode::FailedKeyGenerationManagerStartup` | 
+| `QuantumGate::ResultCode::NoPeersForRelay` |
+| `QuantumGate::ResultCode::PeerNotFound` |
+| `QuantumGate::ResultCode::PeerNotReady` | 
+| `QuantumGate::ResultCode::PeerNoExtender` |
+| `QuantumGate::ResultCode::PeerAlreadyExists` |
+| `QuantumGate::ResultCode::AddressInvalid` |
+| `QuantumGate::ResultCode::AddressMaskInvalid` |
+| `QuantumGate::ResultCode::ExtenderNotFound` |
+| `QuantumGate::ResultCode::ExtenderAlreadyPresent` |
+| `QuantumGate::ResultCode::ExtenderObjectDifferent` |
+| `QuantumGate::ResultCode::ExtenderAlreadyRemoved` |
+| `QuantumGate::ResultCode::ExtenderTooMany` |
+| `QuantumGate::ResultCode::ExtenderHasNoLocalInstance` |
+| `QuantumGate::ResultCode::ExtenderModuleAlreadyPresent` |
+| `QuantumGate::ResultCode::ExtenderModuleLoadFailure` |
+| `QuantumGate::ResultCode::ExtenderModuleNotFound` |
 
 ***
 
