@@ -11,7 +11,7 @@ static void AddMessage(const MessageType type, const StringView message, ...);
 | Name | Description |
 | --- | --- |
 | `type` | The [`QuantumGate::Console::MessageType`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) of the message. |
-| `message` | The message to add including formatting of `...` arguments. |
+| `message` | The message to add including formatting of `...` arguments. Uses the same format specifiers as [`std::printf`](http://en.cppreference.com/w/cpp/io/c/fprintf).|
 | `...` | Arguments that should be substituted into the `message`. |
 
 
