@@ -5,8 +5,8 @@
 | Name | Description |
 | --- | --- |
 | `Constructor` | Private. |
-| `SetVerbosity` | Sets the verbosity of the console. |
-| `GetVerbosity` | Returns the current verbosity level of the console. |
+| [`SetVerbosity`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Console::SetVerbosity) | Sets the verbosity of the console. |
+| [`GetVerbosity`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Console::GetVerbosity) | Returns the current verbosity level of the console. |
 | `SetOutput` | Sets the output for the console. |
 | `AddMessage` | Adds a message to the console. |
 
