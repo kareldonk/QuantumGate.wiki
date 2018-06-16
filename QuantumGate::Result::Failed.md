@@ -14,7 +14,7 @@ void Failed(F&& function) const noexcept;
 
 | Name | Description |
 | --- | --- |
-| `function` | The function to execute when failed. |
+| `function` | The function to execute when failed. This function should accept either one parameter or none. When the function accepts one parameter it should be a reference to a `QuantumGate::Result` object. |
 
 ### Return values
 
