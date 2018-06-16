@@ -16,9 +16,11 @@ static void SetOutput(const std::shared_ptr<Output>& output) noexcept;
 
 ```cpp
 // Sets output to an instance of QuantumGate::Console::WindowOutput
-QuantumGate::Console::SetOutput(std::make_shared<QuantumGate::Console::WindowOutput>());
+QuantumGate::Console::SetOutput(
+    std::make_shared<QuantumGate::Console::WindowOutput>());
 ```
 ```cpp
 // Sets output to an instance of QuantumGate::Console::TerminalOutput
-QuantumGate::Console::SetOutput(std::make_shared<QuantumGate::Console::TerminalOutput>());
+QuantumGate::Console::SetOutput(
+    std::make_shared<QuantumGate::Console::TerminalOutput>());
 ```
