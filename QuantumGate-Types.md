@@ -57,25 +57,25 @@ Below is a listing of the types used in the QuantumGate API.
 
 ***
 
-### `QuantumGate::ConsoleMessageType`
+### `QuantumGate::Console::MessageType`
 | Value | Description |
 | --- | --- |
-| `QuantumGate::ConsoleMessageType::Error` | Indicates an error message. |
-| `QuantumGate::ConsoleMessageType::Warning` | Indicates a warning. |
-| `QuantumGate::ConsoleMessageType::System` | Indicates a system message. |
-| `QuantumGate::ConsoleMessageType::Info` | Indicates normal information. |
-| `QuantumGate::ConsoleMessageType::Debug` | Indicates debug information. |
+| `QuantumGate::Console::MessageType::Error` | Indicates an error message. |
+| `QuantumGate::Console::MessageType::Warning` | Indicates a warning. |
+| `QuantumGate::Console::MessageType::System` | Indicates a system message. |
+| `QuantumGate::Console::MessageType::Info` | Indicates normal information. |
+| `QuantumGate::Console::MessageType::Debug` | Indicates debug information. |
 
 ***
 
-### `QuantumGate::ConsoleVerbosity`
+### `QuantumGate::Console::Verbosity`
 | Value | Description |
 | --- | --- |
-| `QuantumGate::ConsoleVerbosity::Silent` | No console messages are displayed. |
-| `QuantumGate::ConsoleVerbosity::Minimal` | Only errors and warnings are displayed. |
-| `QuantumGate::ConsoleVerbosity::Normal` | Errors, warnings and system messages are displayed. |
-| `QuantumGate::ConsoleVerbosity::Verbose` | Errors, warnings, system and info messages are displayed. |
-| `QuantumGate::ConsoleVerbosity::Debug` | Errors, warnings, system, info and debug messages are displayed. |
+| `QuantumGate::Console::Verbosity::Silent` | No console messages are displayed. |
+| `QuantumGate::Console::Verbosity::Minimal` | Only errors and warnings are displayed. |
+| `QuantumGate::Console::Verbosity::Normal` | Errors, warnings and system messages are displayed. |
+| `QuantumGate::Console::Verbosity::Verbose` | Errors, warnings, system and info messages are displayed. |
+| `QuantumGate::Console::Verbosity::Debug` | Errors, warnings, system, info and debug messages are displayed. |
 
 ***
 
