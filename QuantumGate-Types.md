@@ -17,7 +17,7 @@ Below is a listing of the types used in the QuantumGate API.
 | `QuantumGate::Path` | A typedef for `std::filesystem::path`. |
 | [`QuantumGate::PeerEvent`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerEvent) | Represents a peer event for an extender. |
 | `QuantumGate::PeerUUID` | A typedef for `QuantumGate::UUID`. |
-| `QuantumGate::ProtectedBuffer` | Represents a buffer of sensitive data and uses a special memory allocator which locks memory and prevents it from being swapped to disk, while also erasing memory after being used. |
+| [`QuantumGate::ProtectedBuffer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer) | Represents a buffer of sensitive data and uses a special memory allocator which locks memory and prevents it from being swapped to disk, while also erasing memory after being used. |
 | [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) | Represents a return value from a function or operation.  |
 | `QuantumGate::String` | A typedef for `std::wstring`. |
 | `QuantumGate::StringView` | A typedef for `std::wstring_view`. |
