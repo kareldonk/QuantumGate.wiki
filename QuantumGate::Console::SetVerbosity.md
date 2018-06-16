@@ -3,11 +3,11 @@ Sets the verbosity of the console.
 ### Signature
 
 ```cpp
-static void SetVerbosity(const ConsoleVerbosity verbosity) noexcept;
+static void SetVerbosity(const Verbosity verbosity) noexcept;
 ```
 
 ### Parameters
 
 | Name | Description |
 | --- | --- |
-| `verbosity` | The [`QuantumGate::ConsoleVerbosity`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) level to set for the console. |
+| `verbosity` | The [`QuantumGate::Console::Verbosity`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) level to set for the console. |
