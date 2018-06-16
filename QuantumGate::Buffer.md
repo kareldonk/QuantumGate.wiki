@@ -10,16 +10,16 @@
 | `operator=` | Assigns a value to the buffer. |
 | `operator[]` | Returns a reference to the byte at the specified position in the buffer. |
 | `operator+=` | Adds data to the buffer. |
-| `GetVector` | Returns a reference to the underlying `std::vector` object with the buffer data. |
-| `GetData` | Returns a pointer to the data contained in the buffer. |
-| `GetSize` | Returns the size of the data in the buffer in bytes. |
-| `IsEmpty` | Returns whether the buffer is empty. |
+| [`GetVector`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::GetVector) | Returns a reference to the underlying `std::vector` object with the buffer data. |
+| [`GetBytes`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::GetBytes) | Returns a pointer to the data contained in the buffer. |
+| [`GetSize`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::GetSize) | Returns the size of the data in the buffer in bytes. |
+| [`IsEmpty`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::IsEmpty) | Returns whether the buffer is empty. |
 | `operator bool` | Returns whether the buffer is empty. |
-| `Swap` | Swaps the contents of two buffer objects. |
-| `Allocate` | Allocates memory for the buffer. |
-| `PreAllocate` | Pre-allocates memory for the buffer. |
-| `Resize` | Resizes the buffer. |
-| `RemoveFirst` | Removes the first specified number of bytes from the buffer. |
-| `RemoveLast` | Removes the last specified number of bytes form the buffer. |
-| `Clear` | Clears the buffer. |
+| [`Swap`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::Swap) | Swaps the contents of two buffer objects. |
+| [`Allocate`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::Allocate) | Allocates memory for the buffer. |
+| [`PreAllocate`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::PreAllocate) | Pre-allocates memory for the buffer. |
+| [`Resize`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::Resize) | Resizes the buffer. |
+| [`RemoveFirst`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::RemoveFirst) | Removes the first specified number of bytes from the buffer. |
+| [`RemoveLast`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::RemoveLast) | Removes the last specified number of bytes from the buffer. |
+| [`Clear`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::Clear) | Clears the buffer. |
 
