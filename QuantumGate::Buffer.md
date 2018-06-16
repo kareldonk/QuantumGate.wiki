@@ -8,7 +8,7 @@
 | --- | --- |
 | [`Constructor`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::Buffer) | Constructs a `Buffer` object. |
 | `operator=` | Assigns a value to the buffer. |
-| `operator[]` | Returns a reference to the byte at the specified position in the buffer. |
+| `operator[]` | Returns a reference to the `Byte` at the specified position in the buffer. |
 | `operator+=` | Adds data to the buffer. |
 | [`GetVector`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::GetVector) | Returns a reference to the underlying `std::vector` object with the buffer data. |
 | [`GetBytes`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer::GetBytes) | Returns a pointer to the data contained in the buffer. |
