@@ -5,7 +5,7 @@ Below is a listing of the types used in the QuantumGate API.
 | Name | Description |
 | --- | --- |
 | [`QuantumGate::AccessManager`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager) | Represents the Access Manager through which various access settings of a QuantumGate instance can be configured. |
-| `QuantumGate::Buffer` | Represents a buffer of data. |
+| [`QuantumGate::Buffer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer) | Represents a buffer of data. |
 | [`QuantumGate::Callback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Callback) | Represents a callback function. |
 | `QuantumGate::Console` | Represents the console of a QuantumGate instance. |
 | [`QuantumGate::Extender`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender) | Represents a QuantumGate extender. |
