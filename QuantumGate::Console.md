@@ -1,5 +1,7 @@
 `QuantumGate::Console` is a class that represents the QuantumGate console. It cannot be instantiated; it exposes static member functions that can be used to configure the console and add messages to it.
 
+The console output is **disabled by default** and its verbosity is set to `QuantumGate::Console::Verbosity::Silent`. _For best performance it's recommended to disable the console when its output is not needed (e.g. in production)._ Use the [`SetOutput`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Console::SetOutput) function to do that.
+
 ### Member functions
 
 | Name | Description |
