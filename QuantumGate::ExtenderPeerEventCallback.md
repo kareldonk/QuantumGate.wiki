@@ -5,3 +5,9 @@ This callback function gets called by the QuantumGate instance to notify an [ext
 ```cpp
 Callback<void(PeerEvent&& event)>;
 ```
+
+### Parameters
+
+| Name | Description |
+| --- | --- |
+| `event` | A [`QuantumGate::PeerEvent`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerEvent) object containing details about the event. |
