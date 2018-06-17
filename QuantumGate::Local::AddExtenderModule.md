@@ -1,4 +1,4 @@
-Adds an extender module to the instance with all its extenders. If the instance is running, all the extenders that were added from the module get started. If any extender from the module fails to start, all extenders get shut down and removed and the module isn't added.
+Adds an extender module to the instance with all its extenders. If the instance is running, all the extenders that were added from the module get started. If any extender from the module fails to get added, all extenders from the module get shut down and removed and the module isn't added.
 
 ### Signature
 
