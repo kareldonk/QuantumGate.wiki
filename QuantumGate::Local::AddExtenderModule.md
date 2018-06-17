@@ -9,7 +9,7 @@ Result<> AddExtenderModule(const Path& module_path) noexcept;
 
 | Name | Description |
 | --- | --- |
-| `module_path` | A `QuantumGate::Path` object containing the path to the module file. See [QuantumGate Extender Modules](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Extender-Modules) for more details. |
+| `module_path` | A [`QuantumGate::Path`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) object containing the path to the module file. See [QuantumGate Extender Modules](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Extender-Modules) for more details. |
 
 ### Return values
 
