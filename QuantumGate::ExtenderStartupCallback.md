@@ -1,6 +1,6 @@
 This callback function gets called by the QuantumGate instance to notify an [extender](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender) to initialize and startup.
 
-### Signature
+### Declaration
 
 ```cpp
 Callback<const bool(void)>;
