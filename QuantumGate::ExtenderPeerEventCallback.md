@@ -1,16 +1,16 @@
 This callback function gets called by the QuantumGate instance to notify an [extender](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender) of a peer event.
 
-### Signature
+### Declaration
 
 ```cpp
-Callback<void(PeerEvent&& event)>;
+Callback<void(PeerEvent&&)>;
 ```
 
 ### Parameters
 
-| Name | Description |
+| Type | Description |
 | --- | --- |
-| `event` | A [`QuantumGate::PeerEvent`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerEvent) object containing details about the event. |
+| `PeerEvent` | A [`QuantumGate::PeerEvent`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerEvent) object containing details about the event. |
 
 ### Thread safety
 
