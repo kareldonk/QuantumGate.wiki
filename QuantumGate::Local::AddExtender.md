@@ -19,6 +19,7 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 | --- | --- |
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. |
+| `QuantumGate::ResultCode::ExtenderStartupFailed` | The extender was added but failed to start. |
 | `QuantumGate::ResultCode::ExtenderAlreadyPresent` | The operation failed because the extender is already present (it may have been added previously). |
 | `QuantumGate::ResultCode::ExtenderTooMany` | The operation failed because the maximum number of extenders has been reached. |
 
