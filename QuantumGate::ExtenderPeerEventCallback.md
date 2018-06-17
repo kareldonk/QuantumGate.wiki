@@ -11,3 +11,7 @@ Callback<void(PeerEvent&& event)>;
 | Name | Description |
 | --- | --- |
 | `event` | A [`QuantumGate::PeerEvent`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerEvent) object containing details about the event. |
+
+### Thread safety
+
+Note that it's possible for a QuantumGate instance to invoke this callback function simultaneously from multiple threads. Therefore if you access shared resources (memory, variables, files, etc.) from within this callback function, make sure that you build in the necessary synchronization (using mutexes etc.).
