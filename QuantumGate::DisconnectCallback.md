@@ -1,14 +1,14 @@
 This callback function gets called by a QuantumGate instance when a peer has been disconnected.
 
-### Signature
+### Declaration
 
 ```cpp
-Callback<void(const PeerLUID pluid, const PeerUUID puuid)>;
+Callback<void(const PeerLUID, const PeerUUID)>;
 ```
 
 ### Parameters
 
 | Name | Description |
 | --- | --- |
-| `pluid` | The Locally Unique Identifier of the peer. |
-| `puuid` | The Universally Unique Identifier of the peer. |
+| `const PeerLUID` | The Locally Unique Identifier of the peer. |
+| `const PeerUUID` | The Universally Unique Identifier of the peer. |
