@@ -154,7 +154,6 @@ Below is a listing of the types used in the QuantumGate API.
 | `QuantumGate::ResultCode::ExtenderObjectDifferent` |
 | `QuantumGate::ResultCode::ExtenderAlreadyRemoved` |
 | `QuantumGate::ResultCode::ExtenderTooMany` |
-| `QuantumGate::ResultCode::ExtenderStartupFailed` |
 | `QuantumGate::ResultCode::ExtenderHasNoLocalInstance` |
 | `QuantumGate::ResultCode::ExtenderModuleAlreadyPresent` |
 | `QuantumGate::ResultCode::ExtenderModuleLoadFailure` |
