@@ -3,7 +3,7 @@ Adds an extender to the instance. If the instance is running, the extender is st
 ### Signature
 
 ```cpp
-Result<> AddExtender(const std::shared_ptr<Extender>& extender) noexcept;
+Result<bool> AddExtender(const std::shared_ptr<Extender>& extender) noexcept;
 ```
 ### Parameters
 
@@ -19,7 +19,7 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 | --- | --- |
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. |
-| `QuantumGate::ResultCode::ExtenderStartupFailed` | The extender was added but failed to start. |
 | `QuantumGate::ResultCode::ExtenderAlreadyPresent` | The operation failed because the extender is already present (it may have been added previously). |
 | `QuantumGate::ResultCode::ExtenderTooMany` | The operation failed because the maximum number of extenders has been reached. |
 
+Upon successful completion the result will also contain a `bool` value indicating whether or not the extender was successfully started (`true` if so). The extender is only started when the QuantumGate instance is running. If the instance wasn't running, the extender will be started when the instance gets started.
