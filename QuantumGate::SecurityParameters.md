@@ -70,4 +70,4 @@ struct SecurityParameters
 | `Noise::MinMessagesPerInterval` | The minimum number of noise messages to send in given time interval. |
 | `Noise::MaxMessagesPerInterval` | The maximum number of noise messages to send in given time interval. |
 | `Noise::MinMessageSize` | The minimum size of a noise message in bytes. |
-| `Noise::MaxMessageSize` | The maximum size of noise message in bytes. |
+| `Noise::MaxMessageSize` | The maximum size of a noise message in bytes. |
