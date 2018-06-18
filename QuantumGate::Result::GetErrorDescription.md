@@ -3,7 +3,7 @@ Returns a description of the error code.
 ### Signature
 
 ```cpp
-String Description() const noexcept;
+String GetErrorDescription() const noexcept;
 ```
 
 ### Return values
