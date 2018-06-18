@@ -5,11 +5,11 @@
 | Name | Description |
 | --- | --- |
 | [`Constructor`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Result) | Creates a `QuantumGate::Result` object. |
-| [`Code`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Code) | Returns the error code. |
-| [`Description`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Description) | Returns a description of the error code. |
-| [`Category`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Category) | Returns the error category. |
+| [`GetErrorCode`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::GetErrorCode) | Returns the error code. |
+| [`GetErrorDescription`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::GetErrorDescription) | Returns a description of the error code. |
+| [`GetErrorCategory`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::GetErrorCategory) | Returns the error category. |
 | [`HasValue`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::HasValue) | Returns whether the object holds a value. |
-| [`Value`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Value) | Returns a reference to the value. |
+| [`GetValue`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Value) | Returns a reference to the value. |
 | `operator*`, `operator->` | Returns a reference or pointer to the value. |
 | [`Succeeded`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Succeeded) | Returns whether the operation succeeded or executes a lambda function. |
 | [`Failed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Failed) | Returns whether the operation failed or executes a lambda function. |
