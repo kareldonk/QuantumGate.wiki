@@ -8,6 +8,7 @@
 | [`GetErrorCode`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::GetErrorCode) | Returns the error code. |
 | [`GetErrorDescription`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::GetErrorDescription) | Returns a description of the error code. |
 | [`GetErrorCategory`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::GetErrorCategory) | Returns the error category. |
+| [`GetErrorString`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::GetErrorString) | Returns a formatted string of the error code, error description and error category. |
 | [`HasValue`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::HasValue) | Returns whether the object holds a value. |
 | [`GetValue`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Value) | Returns a reference to the value. |
 | `operator*`, `operator->` | Returns a reference or pointer to the value. |
