@@ -3,7 +3,7 @@ Returns the error code.
 ### Signature
 
 ```cpp
-constexpr int Code() const noexcept;
+constexpr int GetErrorCode() const noexcept;
 ```
 
 ### Return values
