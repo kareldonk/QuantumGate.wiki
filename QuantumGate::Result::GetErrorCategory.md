@@ -3,7 +3,7 @@ Returns the error category.
 ### Signature
 
 ```cpp
-String Category() const noexcept;
+String GetErrorCategory() const noexcept;
 ```
 
 ### Return values
