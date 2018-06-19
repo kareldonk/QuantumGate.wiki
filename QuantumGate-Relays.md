@@ -6,7 +6,7 @@ Relayed connections to other peers can be made over a variable number of hops, s
 
 While a single hop relay doesn't offer advantages in terms of privacy, it does offer some benefits among which a doubling of the amount of encryption being used and altering the signature of the traffic.
 
-![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/relay1.jpg)
+![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/relay_ab.jpg)
 
 A single hop relay starts off with a normal connection from A to B, through which a second relayed connection is made. By using the relayed connection and tunneling through the first normal connection, you get the benefit of double the amount of encryption being used.
 
