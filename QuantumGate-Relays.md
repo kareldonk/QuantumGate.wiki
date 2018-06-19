@@ -6,8 +6,36 @@ Relayed connections to other peers can be made over a variable number of hops, s
 
 While a single hop relay doesn't offer advantages in terms of privacy, it does offer some benefits among which a doubling of the amount of encryption being used and altering the signature of the traffic.
 
-A single hop relay starts off with a normal connection from A to B, through which a second relayed connection is made.
+A single hop relay starts off with a normal connection from A to B, through which a second relayed connection is made. By using the relayed connection and tunneling through the first normal connection, you get the benefit of double the amount of encryption being used.
 
 ### Multiple hop relay
 
-Relays with multiple hops offer more privacy. A multi-hop relay between A and C might start with A establishing a normal connection to B, and then asking B to connect to C, after which A can connect to C through B. 
+Relays with multiple hops offer more privacy. A multi-hop relay between A and C might start with A establishing a normal connection to B, and then asking B to connect to C, after which A can connect directly to C through B. 
+
+It's also possible for relays to be established through other relayed connections. If we take the above relayed connection from A to C, and peer D joins the network, and wants to connect to C through a relayed connection of 2 hops, it can connect to A first and then ask A to connect to C. But since A already has a relayed connection to C, instead of making a normal connection to C it allows D to connect to C through its relayed connection. From the perspective of D, it connected to C through A over 2 hops, not knowing there's another relayed connection in between adding an additional hop (through B). 
+
+### Choice of peers
+
+When a QuantumGate instance receives an incoming request to establish a relayed connection on behalf of another peer, it randomly selects another peer that is connected to the local instance and forwards the request. Because of this, the local instance should have other connections to select from, otherwise it will inform the requesting peer that it can't establish a connection to the requested destination endpoint. This also means that all the peers participating in a relayed connection should have at least one other connection to choose from to keep forwarding the request until the destination has been reached.
+
+### Example
+
+To give you an idea how a relayed connection is established here's an example.
+
+| Peer | Action |
+|---|---|
+| **A** | Wants to connect to peer D via a 3 hop relay. It first makes a normal connection to B. When the normal connection is established, it sends a request to B to establish a relayed connection to D over an additional 2 hops. |
+| **B** | Receives the request from A and then looks if it has any other peers it can ask to participate in the relay. If there are no other connections to B that can be used, it tells A that it's unable to reach the final destination. However, it just so happens that B had 5 other active connections to choose from and it randomly picks one which happens to be C. It sends a request to C to establish a relayed connection to D over an additional 1 hop. |
+| **C** | Receives the request from B, and since it notices that this is the final hop, it establishes a connection directly to D. If C was coincidentally already connected to D, that connection is used. It then sends D a request to establish a relayed connection. |
+| **D** | Receives the request from C, and if its local configuration allows it, tells C that it accepts the request. |
+| **C** | Tells B that the request was accepted. |
+| **B** | Tells A that the request was accepted. |
+| **A** | Begins the handshake with D. |
+| **B, C** | From now on only forward the data being sent between A and D until the connection closes or breaks. |
+| **A, D** | Once the handshake is complete, communication between A and D is encrypted with their session keys. The communication is additionally also encrypted with session keys between A and B, and session keys between B and C, as well as session keys between C and D. And **if A and D have authenticated each other**, it's guaranteed that B and C don't know what they're communicating because they don't have access to the session keys between A and D. |
+
+A few things to note:
+
+- Note that although B knows that A asked to connect to D, B can't be sure if A is requesting for itself, or if A is forwarding a request from another peer and is itself participating as a peer somewhere in the middle of the relay. Remember that A asked B to establish a relayed connection to D over 2 **additional** hops. So there may be more hops before these.
+- C only knows that B asked to establish a relay to D, and doesn't know where the request originated. For all C knows, B could be asking for itself.
+- D only knows that C is requesting to establish a relayed connection. It doesn't know if C is asking for itself (because a single hop relay is possible), or for another peer (A in this case). D only sees the IP address of C. It's only if, and until, A authenticates itself to D, that D will know the UUID of A (but not its IP address) and know that it's communicating with A. If A doesn't authenticate itself and D is fine with that, D never knows who its actually talking to; it just knows that it is talking to that peer through C.
