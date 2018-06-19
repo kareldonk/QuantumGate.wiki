@@ -16,11 +16,11 @@ It's also possible for relays to be established through other relayed connection
 
 ### Choice of peers
 
-When a QuantumGate instance receives an incoming request to establish a relayed connection on behalf of another peer, it randomly selects another peer that is connected to the local instance and forwards the request. Because of this, the local instance should have other connections to select from, otherwise it will inform the requesting peer that it can't establish a connection to the requested destination endpoint. This also means that all the peers participating in a relayed connection should have at least one other connection to choose from to keep forwarding the request until the destination has been reached.
+When a QuantumGate instance receives an incoming request to establish a relayed connection on behalf of a peer, it randomly selects another peer that is connected to the local instance and forwards the request. Because of this, the local instance should have other connections to randomly select from, otherwise it will inform the requesting peer that it can't establish a connection to the requested destination endpoint. This also means that all the peers participating in a relayed connection should have at least one other connection to choose from to keep forwarding the request until the destination has been reached.
 
 ### Example
 
-To give you an idea how a relayed connection is established here's an example.
+To give you an idea of how a relayed connection is established here's an example.
 
 | Peer | Action |
 |---|---|
@@ -31,11 +31,13 @@ To give you an idea how a relayed connection is established here's an example.
 | **C** | Tells B that the request was accepted. |
 | **B** | Tells A that the request was accepted. |
 | **A** | Begins the handshake with D. |
-| **B, C** | From now on only forward the data being sent between A and D until the connection closes or breaks. |
+| **B, C** | From now on forward the data being sent between A and D for this specific relayed connection until the connection closes or breaks. |
 | **A, D** | Once the handshake is complete, communication between A and D is encrypted with their session keys. The communication is additionally also encrypted with session keys between A and B, and session keys between B and C, as well as session keys between C and D. And **if A and D have authenticated each other**, it's guaranteed that B and C don't know what they're communicating because they don't have access to the session keys between A and D. |
+| **A, B, C, D** | Meanwhile, A and B, B and C, and C and D, also handle other communications between themselves and there may even be other relayed connections established through them simultaneously for other peers over the same existing connections. |
 
 A few things to note:
 
 - Note that although B knows that A asked to connect to D, B can't be sure if A is requesting for itself, or if A is forwarding a request from another peer and is itself participating as a peer somewhere in the middle of the relay. Remember that A asked B to establish a relayed connection to D over 2 **additional** hops. So there may be more hops before these.
 - C only knows that B asked to establish a relay to D, and doesn't know where the request originated. For all C knows, B could be asking for itself.
 - D only knows that C is requesting to establish a relayed connection. It doesn't know if C is asking for itself (because a single hop relay is possible), or for another peer (A in this case). D only sees the IP address of C. It's only if, and until, A authenticates itself to D, that D will know the UUID of A (but not its IP address) and know that it's communicating with A. If A doesn't authenticate itself and D is fine with that, D never knows who its actually talking to; it just knows that it is talking to that peer through C.
+- It's difficult for someone listening in on the traffic between two peers to know if all that traffic is just between those two peers, or if they are also forwarding some or most of it to other destinations.
