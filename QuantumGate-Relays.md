@@ -32,7 +32,7 @@ To give you an idea of how a relayed connection is established here's an example
 
 | Peer | Action |
 |---|---|
-| **A** | Wants to connect to peer D via a 3 hop relay. It first makes a normal connection to B. When the normal connection is established, it sends a request to B to establish a relayed connection to D over an additional 2 hops. |
+| **A** | Wants to connect to peer D via a 3 hop relay. It looks to see if it's connected to any peers and if so randomly selects one of the connections. If there are no existing connections, it will first have to connect to another peer and then select it. We'll refer to the selected peer as B. When the normal connection to B is established, it sends a request to B to establish a relayed connection to D over an additional 2 hops. |
 | **B** | Receives the request from A and then looks if it has any other peers it can ask to participate in the relay. If there are no other connections to B that can be used, it tells A that it's unable to reach the final destination. However, it just so happens that B had 5 other active connections to choose from and it randomly picks one which happens to be C. It sends a request to C to establish a relayed connection to D over an additional 1 hop. |
 | **C** | Receives the request from B, and since it notices that this is the final hop, it establishes a connection directly to D. If C was coincidentally already connected to D, that connection is used. It then sends D a request to establish a relayed connection. |
 | **D** | Receives the request from C, and if its local configuration allows it, tells C that it accepts the request. |
