@@ -2,7 +2,7 @@ QuantumGate supports relayed connections between instances (nodes or peers) on t
 
 Relayed connections to other peers can be made over a variable number of hops, starting with just a single hop.
 
-### Single hop relay
+## Single hop relay
 
 While a single hop relay doesn't offer advantages in terms of privacy, it does offer some benefits among which a doubling of the amount of encryption being used and altering the signature of the traffic.
 
@@ -10,7 +10,7 @@ While a single hop relay doesn't offer advantages in terms of privacy, it does o
 
 A single hop relay starts off with a normal connection from A to B, through which a second relayed connection is made. By using the relayed connection and tunneling through the first normal connection, you get the benefit of double the amount of encryption being used.
 
-### Multiple hop relay
+## Multiple hop relay
 
 Relays with multiple hops offer more privacy. A multi-hop relay between A and C might start with A establishing a normal connection to B, and then asking B to connect to C, after which A can connect directly to C through B. 
 
@@ -20,11 +20,11 @@ It's also possible for relays to be established through other relayed connection
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/relay_abcd.jpg)
 
-### Choice of peers
+## Choice of peers
 
-When a QuantumGate instance receives an incoming request to establish a relayed connection on behalf of a peer, it randomly selects another peer that is connected to the local instance and forwards the request. Because of this, the local instance should have other connections to randomly select from, otherwise it will inform the requesting peer that it can't establish a connection to the requested destination endpoint. This also means that all the peers participating in a relayed connection should have at least one other connection to choose from to keep forwarding the request until the destination has been reached.
+When a QuantumGate instance receives an incoming request to establish a relayed connection on behalf of a peer, it randomly selects another peer that is connected to the local instance and forwards the request. Because of this, the local instance should have other connections to randomly select from, otherwise it will inform the requesting peer that it can't establish a connection to the requested destination endpoint. This also means that all the peers participating in a relayed connection should have at least one other connection (but preferably multiple connections) to choose from to keep forwarding the request until the destination has been reached. 
 
-### Example
+## Example
 
 To give you an idea of how a relayed connection is established here's an example.
 
