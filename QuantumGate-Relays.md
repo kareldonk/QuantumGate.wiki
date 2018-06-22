@@ -1,5 +1,7 @@
 QuantumGate supports relayed connections between instances (nodes or peers) on the network. Relayed connections offer advantages and disadvantages. Some of the advantages of relayed connections are increased privacy and the possibility to evade restrictions (such as censorship and traffic analysis/shaping). A disadvantage is the decrease in efficiency, having to do with more bandwidth and processing overhead.
 
+**When building your own applications** using the QuantumGate library and API, you can choose to enable or disable the relay functionality via the [Startup Parameters](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::StartupParameters) and member functions of the [Local](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local) instance. The relay functionality is disabled by default.
+
 Relayed connections to other peers can be made over a variable number of hops, starting with just a single hop.
 
 ## Single hop relay
