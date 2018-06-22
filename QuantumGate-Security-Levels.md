@@ -1,1 +1,5 @@
-cuming sewn
+While most of the security settings of a QuantumGate [local](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local) instance can be configured through the [`SetSecurityLevel`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::SetSecurityLevel) member function using the [`SecurityParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::SecurityParameters), a number of defaults are provided to make it easier for users to get up and running with QuantumGate.
+
+QuantumGate provides 5 default [`SecurityLevels`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Security-Levels) (from `One` to `Five`), each with their own specific configurations that increase in aggressiveness, where `Five` is the most aggressive. The higher the `SecurityLevel` is set, the more resistant the instance will be to various attacks and traffic analysis.
+
+In addition to the security levels and parameters, access settings can be configured through the [`AccessManager`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager) of a local instance.
