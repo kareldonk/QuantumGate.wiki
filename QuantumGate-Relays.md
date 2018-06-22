@@ -6,7 +6,7 @@ Relayed connections to other peers can be made over a variable number of hops, s
 
 ## Single hop relay
 
-While a single hop relay doesn't offer advantages in terms of privacy, it does offer some benefits among which a doubling of the amount of encryption being used and altering the signature of the traffic.
+While a single hop relay doesn't offer advantages in terms of privacy and anonymity, it does offer some benefits among which a doubling of the amount of encryption being used and altering the signature of the traffic.
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/relay_ab.jpg)
 
@@ -14,7 +14,7 @@ A single hop relay starts off with a normal connection from peer A to peer B, th
 
 ## Multiple hop relay
 
-Relays with multiple hops offer more privacy. A multi-hop relay between peer A and peer C might start with A establishing a normal connection to peer B, and then asking B to connect to C, after which A can connect directly to C through B. 
+Relays with multiple hops offer more guarantees for privacy and anonymity. A multi-hop relay between peer A and peer C might start with A establishing a normal connection to peer B, and then asking B to connect to C, after which A can connect directly to C through B. 
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/relay_abc.jpg)
 
