@@ -8,11 +8,11 @@ While a single hop relay doesn't offer advantages in terms of privacy, it does o
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/relay_ab.jpg)
 
-A single hop relay starts off with a normal connection from A to B, through which a second relayed connection is made. By using the relayed connection and tunneling through the first normal connection, you get the benefit of double the amount of encryption being used.
+A single hop relay starts off with a normal connection from peer A to peer B, through which a second relayed connection is made. By using the relayed connection and tunneling through the first normal connection, you get the benefit of double the amount of encryption being used.
 
 ## Multiple hop relay
 
-Relays with multiple hops offer more privacy. A multi-hop relay between A and C might start with A establishing a normal connection to B, and then asking B to connect to C, after which A can connect directly to C through B. 
+Relays with multiple hops offer more privacy. A multi-hop relay between peer A and peer C might start with A establishing a normal connection to peer B, and then asking B to connect to C, after which A can connect directly to C through B. 
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/relay_abc.jpg)
 
@@ -22,7 +22,15 @@ It's also possible for relays to be established through other relayed connection
 
 ## Choice of peers
 
-When a QuantumGate instance receives an incoming request to establish a relayed connection on behalf of a peer, it randomly selects another peer that is connected to the local instance and forwards the request. Because of this, the local instance should have other connections to randomly select from, otherwise it will inform the requesting peer that it can't establish a connection to the requested destination endpoint. This also means that all the peers participating in a relayed connection should have at least one other connection (but preferably multiple connections) to choose from to keep forwarding the request until the destination has been reached. 
+When a QuantumGate instance receives an incoming request to establish a relayed connection on behalf of a peer, it randomly selects another peer that is connected to the local instance and forwards the request to that peer. Because of this, the local instance should have other connections to randomly select from (and depending on the configuration from different IP networks), otherwise it will inform the requesting peer that it can't establish a connection to the requested destination endpoint. This also means that all the peers participating in a relayed connection should have at least one other connection (but preferably multiple connections) to choose from to keep forwarding the request for the requested number of hops until the destination has been reached. 
+
+## Relay Ports
+
+On the QuantumGate network relayed connections are distinguished based on their Relay Ports, which is a 64-bit integer. You can see this as similar to the TCP and UDP port number, which is a 16-bit integer. Every time when a peer wants to establish a relayed connection, it first randomly picks a unique 64-bit number to serve as the Relay Port. This number gets sent along with the final destination IP address to another peer to request the connection to be established. The number is forwarded along with the request on all hops to other peers until the destination is reached.
+
+Because peers can serve multiple relayed connections over the same normal connection between each other ([multiplexing](https://en.wikipedia.org/wiki/Multiplexing)), they can use the Relay Port number to distinguish between relayed connections and route messages accordingly. The advantage of serving multiple relayed connections over a single normal connection is that it becomes more difficult to perform traffic analysis and to determine the real source and destination of the transmitted data, especially when multiple hops are involved.
+
+The source and destination endpoints of a relayed connection are displayed in the following format: [IP Address]:[TCP Port Number]:[Relay Port Number], e.g. `192.168.1.10:999:748383123929`.
 
 ## Example
 
@@ -48,4 +56,4 @@ A few things to note:
 - Note that although B knows that A asked to connect to D, B can't be sure if A is requesting for itself, or if A is forwarding a request from another peer and is itself participating as a peer somewhere in the middle of the relay. Remember that A asked B to establish a relayed connection to D over 2 **additional** hops. So there may be more hops before these.
 - C only knows that B asked to establish a relay to D, and doesn't know where the request originated from. For all C knows, B could be asking for itself.
 - D only knows that C is requesting to establish a relayed connection. It doesn't know if C is asking for itself (because a single hop relay is possible), or for another peer (A in this case). D only sees the IP address of C. It's only if, and until, A authenticates itself to D, that D will know the UUID of A (but not its IP address) and know that it's communicating with A. If A doesn't authenticate itself and D is fine with that, D never knows who it's actually talking to; it just knows that it is talking to that peer through C.
-- It's difficult for someone listening in on the traffic between two peers to know if all that traffic is just between those two peers, or if they are also forwarding some or most of it to other destinations. In addition, when noise is enabled on any of these connections, it becomes even more difficult and confusing to understand the traffic.
+- It's difficult for someone listening in on the traffic between two peers to know if all that traffic is just between those two peers, or if they are also forwarding some or most of it to other destinations. In addition, when [noise](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Noise) is enabled on any of these connections, it becomes even more difficult and confusing to understand the traffic.
