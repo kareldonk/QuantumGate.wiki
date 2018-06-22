@@ -14,7 +14,7 @@ A single hop relay starts off with a normal connection from peer A to peer B, th
 
 ## Multiple hop relay
 
-Relays with multiple hops offer more guarantees for privacy and anonymity. A multi-hop relay between peer A and peer C might start with A establishing a normal connection to peer B, and then asking B to connect to C, after which A can connect directly to C through B. 
+Relays with multiple hops offer more possibilities for privacy and anonymity. A multi-hop relay between peer A and peer C might start with A establishing a normal connection to peer B, and then asking B to connect to C, after which A can connect directly to C through B. 
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/relay_abc.jpg)
 
