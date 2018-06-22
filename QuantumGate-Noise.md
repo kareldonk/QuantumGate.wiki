@@ -3,7 +3,9 @@ Peers on the QuantumGate network may exchange messages containing useless random
 - padding the message transport to hide the length of useful data being sent
 - cover (or dummy) traffic to hide when exactly useful data is being sent and with what frequency.
 
-**The combined purpose of noise is altering the signature of the traffic in order to make [traffic analysis](https://en.wikipedia.org/wiki/Traffic_analysis) more difficult.** Depending on the configuration, QuantumGate can send noise randomly during a given interval, or, completely saturate all the available bandwidth with noise. In all cases _priority is given to actual data when it's available to transmit_.
+**The combined purpose of noise is altering the signature of the traffic in order to make [traffic analysis](https://en.wikipedia.org/wiki/Traffic_analysis) more difficult.** Combined with [relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) traffic analysis becomes an even greater challenge.
+
+Depending on the configuration, QuantumGate can send noise randomly during a given interval, or, completely saturate all the available bandwidth with noise. In all cases _priority is given to actual data when it's available to transmit_.
 
 Also depending on the configuration, even the signature of the initial handshake can be significantly altered, making it difficult to determine when the handshake begins and ends. For example, with a [`MaxHandshakeDelay`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::SecurityParameters) of 120 seconds, upon establishing the TCP/IP connection, QuantumGate will wait a random number of seconds (up to 120) before actually sending handshake data. In the mean time, many noise messages may be exchanged giving eavesdroppers the impression that the handshake may have been initiated, completed and actual communication has already begun. In addition the frequency and amount of data being exchanged during each handshake will also differ, altering the signature of the handshake and traffic.
 
