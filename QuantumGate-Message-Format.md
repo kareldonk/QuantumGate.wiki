@@ -1,4 +1,6 @@
-QuantumGate uses a TCP/IP connection for communications between peers on the network. Once a TCP/IP connection has been established between two peers, they start exchanging messages using a specific format. 
+If you intend to use the QuantumGate library and API to build your own applications and/or extenders you don't need to know the information discussed here to get started as QuantumGate takes care of communications for you. This information is provided for those who want to know more about the inner workings.
+
+QuantumGate uses a TCP/IP connection for communications between peers on the network. Once a TCP/IP connection has been established between two peers, they start exchanging messages using a specific format.
 
 # Message Transport
 
