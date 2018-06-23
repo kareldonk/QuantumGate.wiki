@@ -51,7 +51,7 @@ To give you an idea of how a relayed connection is established here's an example
 | **A** | Begins the handshake with D. |
 | **B, C** | From now on forward the data being sent between A and D for this specific relayed connection until the connection closes or breaks. |
 | **A, D** | Once the handshake is complete, communication between A and D is encrypted with their session keys. The communication is additionally also encrypted with session keys between A and B, and session keys between B and C, as well as session keys between C and D. And **if A and D have authenticated each other**, it's guaranteed that B and C don't know what they're communicating because they don't have access to the session keys between A and D. |
-| **A, B, C, D** | Meanwhile, A and B, B and C, and C and D, also handle other communications between themselves and there may even be other relayed connections established through them simultaneously for other peers over the same existing connections. |
+| **A, B, C, D** | Meanwhile, A and B, B and C, and C and D, also handle other communications between themselves and there may even be other relayed connections established through them simultaneously for other peers over the same existing connections (see below). |
 
 A few things to note:
 
@@ -59,3 +59,12 @@ A few things to note:
 - C only knows that B asked to establish a relay to D, and doesn't know where the request originated from. For all C knows, B could be asking for itself.
 - D only knows that C is requesting to establish a relayed connection. It doesn't know if C is asking for itself (because a single hop relay is possible), or for another peer (A in this case). D only sees the IP address of C. It's only if, and until, A authenticates itself to D, that D will know the UUID of A (but not its IP address) and know that it's communicating with A. If A doesn't authenticate itself and D is fine with that, D never knows who it's actually talking to; it just knows that it is talking to that peer through C.
 - It's difficult for someone listening in on the traffic between two peers to know if all that traffic is just between those two peers, or if they are also forwarding some or most of it to other destinations. In addition, when [noise](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Noise) is enabled on any of these connections, it becomes even more difficult and confusing to understand the traffic.
+
+As mentioned above, the peers A, B, C and D are able to handle additional relayed connections over the same existing connections. If we take the situation discussed above, we can add peers E and F, where:
+
+- Peer E is connected to peer D via a 2 hop relay through peer B.
+- Peer F is connected to peer B via a 2 hop relay through peer C.
+
+![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/relay_abcdef.jpg)
+
+Note that the normal connection between peers B and C is servicing 3 relayed connections simultaneously, while the normal connection between peers C and D is servicing 2 relayed connections simultaneously.
