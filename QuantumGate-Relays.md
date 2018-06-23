@@ -62,7 +62,7 @@ A few things to note:
 
 As mentioned above, the peers A, B, C and D are able to handle additional relayed connections over the same existing connections. If we take the situation discussed above, we can add peers E and F, where:
 
-- Peer E is connected to peer D via a 2 hop relay through peer B.
+- Peer E is connected to peer D via a 3 hop relay through peers B and C.
 - Peer F is connected to peer B via a 2 hop relay through peer C.
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/relay_abcdef.jpg)
