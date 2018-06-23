@@ -1,4 +1,4 @@
-QuantumGate Extender Modules are special dynamic link libraries (DLLs) containing one or more [`QuantumGate::Extender`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender) class definitions. Through such a module, extenders can easily be compiled, packaged and distributed together.
+QuantumGate Extender Modules are special dynamic link libraries (DLLs) containing one or more extender class definitions which are derived from the [`QuantumGate::Extender`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender) class. Through such a module, extenders can easily be compiled, packaged and distributed together.
 
 Apart from the extender class definitions, a QuantumGate Extender Module should also contain a special function that will get called by a [`QuantumGate::Local`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local) instance when the module gets loaded. The signature of that function is as follows:
 
