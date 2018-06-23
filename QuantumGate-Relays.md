@@ -8,7 +8,7 @@ Relayed connections to other peers can be made over a variable number of hops, s
 
 While a single hop relay doesn't offer advantages in terms of privacy and anonymity, it does offer some benefits among which a doubling of the amount of encryption being used and altering the signature of the traffic.
 
-![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/relay_ab.jpg)
+![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/relay_ab.jpg)
 
 A single hop relay starts off with a normal connection from peer A to peer B, through which a second relayed connection is made. By using the relayed connection and tunneling through the first normal connection, you get the benefit of double the amount of encryption being used.
 
@@ -16,11 +16,11 @@ A single hop relay starts off with a normal connection from peer A to peer B, th
 
 Relays with multiple hops offer more possibilities for privacy and anonymity. A multi-hop relay between peer A and peer C might start with A establishing a normal connection to peer B, and then asking B to connect to C, after which A can connect directly to C through B. 
 
-![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/relay_abc.jpg)
+![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/relay_abc.jpg)
 
 It's also possible for relays to be established through other relayed connections. If we take the above relayed connection from A to C, and peer D joins the network, and wants to connect to C through a relayed connection of 2 hops, it can connect to A first and then ask A to connect to C. But since A already has a relayed connection to C, instead of making a normal connection to C it allows D to connect to C through its relayed connection. From the perspective of D, it connected to C through A over 2 hops, not knowing there's another relayed connection in between adding an additional hop (through B). 
 
-![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/relay_abcd.jpg)
+![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/relay_abcd.jpg)
 
 ## Choice of peers
 
@@ -38,7 +38,7 @@ The source and destination endpoints of a relayed connection are displayed in th
 
 To give you an idea of how a relayed connection is established here's an example.
 
-![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/relay_abcd2.jpg)
+![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/relay_abcd2.jpg)
 
 | Peer | Action |
 |---|---|
