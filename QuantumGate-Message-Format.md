@@ -45,11 +45,11 @@ The structure of the inner header of the Message Transport is as follows:
 
 ### Counter
 
-The counter is used as a sequence number (0-255) to assist in detecting when there's been tampering with communications between two peers and to prevent replay attacks. If messages have been dropped or added peers will be able to detect this because they'll know which sequence number to expect next. When the number reaches 255, it wraps back to 0.
+The counter is used as a sequence number (0-255) to assist in detecting when there's been tampering with communications between two peers and to prevent replay attacks. If messages have been dropped or added, peers will be able to detect this because they'll know which sequence number to expect next. The start of the sequence number is randomly chosen between 0 and 255 for every session between two peers, is increased with 1 with every Message Transport being sent, and when it reaches 255 it wraps back to 0.
 
 ### Time
 
-The UNIX-style time is used to verify when the Message Transport has been sent. If QuantumGate detects that a Message Transport is too old or too far into the future it will refuse to accept and further process it. Among other things, this assist in preventing replay attacks. The message `AgeTolerance` can be configured in the [`SecurityParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::SecurityParameters).
+The UNIX-style time is used to verify when the Message Transport has been sent. If QuantumGate detects that a Message Transport is too old or too far into the future it will refuse to accept and further process it. Among other things, this assists in preventing replay attacks. The message `AgeTolerance` can be configured in the [`SecurityParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::SecurityParameters).
 
 ### Random Data Prefix Length
 
