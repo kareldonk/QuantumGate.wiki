@@ -31,13 +31,43 @@ The size of the Message Transport uses only 20 bits of the first 4 bytes, while 
 
 ### Nonce Seed
 
-The nonce seed is a unique number used for every Message Transport that is sent, and serves to derive a nonce or initialization vector (IV) for encryption and decryption of the inner header and message data. During the initial phase of the handshake, **before the primary symmetric session keys have been derived by both peers**, this number is also used to derive a "secret" that can be used to generate keys to encrypt/decrypt the inner header and message data. The purpose of this is to obfuscate the data and make it appear to be random in order to make traffic analysis more difficult. As soon as the primary symmetric session keys have been derived during the handshake, they are used to encrypt the inner header and message data.
+The nonce seed is a unique number used for every Message Transport that is sent, and serves to derive a nonce or initialization vector (IV) for encryption and decryption of the inner header and message data. During the initial phase of the [handshake](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Handshake), **before the primary symmetric session keys have been derived by both peers**, this number is also used to derive a "secret" that can be used to generate keys to encrypt/decrypt the inner header and message data. The purpose of this is to obfuscate the data and make it appear to be random in order to make traffic analysis more difficult. As soon as the primary symmetric session keys have been derived during the handshake, they are used to encrypt the inner header and message data.
 
 ### Message Authentication Code (HMAC)
 
 The HMAC serves to verify and authenticate the encrypted inner header and message data to make sure they have not been tampered with while being in transit. **Before** QuantumGate attempts to decrypt the inner header and message data, it first uses the HMAC to verify and authenticate the data using all available symmetric session keys.
 
+## Inner Header
+
+The structure of the inner header of the Message Transport is as follows:
+
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/message_transport_innerheader.jpg)
+
+### Counter
+
+The counter is used as a sequence number (0-255) to assist in detecting when there's been tampering with communications between two peers and to prevent replay attacks. If messages have been dropped or added peers will be able to detect this because they'll know which sequence number to expect next. When the number reaches 255, it wraps back to 0.
+
+### Time
+
+The UNIX-style time is used to verify when the Message Transport has been sent. If QuantumGate detects that a Message Transport is too old or too far into the future it will refuse to accept and further process it. Among other things, this assist in preventing replay attacks. The message `AgeTolerance` can be configured in the [`SecurityParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::SecurityParameters).
+
+### Random Data Prefix Length
+
+This is the length of the Random Data Prefix for the **next** Message Transport. QuantumGate saves this length for when it receives the next Message Transport so that it knows how much random data it needs to discard before the outer header begins.
+
+### Random Data Size
+
+This is the size of the optional random data contained in the inner header. This number can differ with every Message Transport being sent. If this number is equal to zero, there is no optional random data.
+
+### Optional Random Data
+
+This is randomly generated data that serves the purpose of padding the Message Transport in order to hide the length of the contained message(s). QuantumGate simply discards this data.
+
+## Messages
+
+The messages that are delivered with the Message Transport. There may be multiple messages as QuantumGate will fill the message data space with as much messages as possible for efficiency before sending the Message Transport.
+
+# Message
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/message.jpg)
 
