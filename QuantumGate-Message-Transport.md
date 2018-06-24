@@ -19,7 +19,7 @@ The length of the random data is randomly chosen for every Message Transport bei
 
 ## Outer Header
 
-The outer header of the Message Transport contains its length as well as a seed to be used as a nonce for this message, as well as an hash based Message Authentication Code (HMAC) of the inner header and message data. It's structure is as follows:
+The outer header of the Message Transport contains its length as well as a seed to be used as a nonce for this message, as well as an hash-based Message Authentication Code (HMAC) of the inner header and message data. It's structure is as follows:
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/message_transport_outerheader.jpg)
 
@@ -63,5 +63,5 @@ This is randomly generated data that serves the purpose of padding the Message T
 
 ## Messages
 
-The [messages](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Message) that are delivered with the Message Transport. There may be multiple messages as QuantumGate will fill the message data space with as much messages as possible for efficiency before sending the Message Transport.
+The [messages](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Message) that are delivered with the Message Transport. There may be multiple messages as QuantumGate will fill the message data space with as many messages as possible for efficiency before sending the Message Transport.
 
