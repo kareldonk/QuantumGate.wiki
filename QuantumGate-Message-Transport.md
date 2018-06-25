@@ -1,5 +1,3 @@
-If you intend to use the QuantumGate library and API to build your own applications and/or extenders you don't need to know the information discussed here to get started as QuantumGate takes care of communications for you. This information is provided for those who want to know more about the inner workings.
-
 QuantumGate uses a TCP/IP connection for communications between peers on the network. Once a TCP/IP connection has been established between two peers, they start communicating using a specific format.
 
 Communication between peers happens by exchanging [messages](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Message) with each other. All messages that are exchanged between peers are bundled together into a Message Transport, which can contain up to around 2MB of data. QuantumGate tries to fill the Message Transport as much as possible with message data from the send buffer for efficiency before sending it to a peer.
