@@ -52,4 +52,6 @@ During this phase peers initialize the session. More information is exchanged, s
 
 After the session has been initialized, the handshake transits into the final phase where normal communication can begin. It's during this phase when the extenders running at each peer are notified of a new peer having been connected, and the extenders are then able to start communicating with that peer.
 
-It's important note note that each extender may implement its own handshake which can be initiated once it gets notification of a peer having been connected. Such a handshake may involve another layer of encryption and/or authentication. However, this is not required by QuantumGate.
+Communications by extenders running on both peers is [multiplexed](https://en.wikipedia.org/wiki/Multiplexing) over the same connection.
+
+It's important to note that each extender may implement its own handshake which can be initiated once it gets notification of a peer having been connected. Such a handshake may involve another layer of encryption and/or authentication. However, this is not required by QuantumGate.
