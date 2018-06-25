@@ -40,7 +40,7 @@ During this phase peers will identify and authenticate each other. This is only 
 
 Even if this is not required, **authenticating a connection to a peer gives much more confidence that the connection is secure**, and these connections may be preferred above other connections where the peers were not authenticated. For two peers to authenticate each other, they will need to know each other's [`PeerUUID`s](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) (Universally Unique Identifier) and associated public keys in advance, and those will need to have been added via the `AddPeer` member function of the [Access Manager](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager).
 
-If peers are not authenticated, and unless a Global Shared Secret is being used which is known only to them, then the connection between those peers might be vulnerable to [Man In The Middle (MITM)](https://en.wikipedia.org/wiki/Man-in-the-middle_attack) attacks.
+**If peers are not authenticated, and unless a Global Shared Secret is being used which is known only to them, then the connection between those peers might be vulnerable to [Man In The Middle (MITM)](https://en.wikipedia.org/wiki/Man-in-the-middle_attack) attacks.**
 
 To authenticate each other, peers share each other's `PeerUUID`s and a unique Session ID for each peer, signed by private keys which are associated with their `PeerUUID`s. They use each other's public keys associated with their `PeerUUID`s to verify the signatures. Once that is done successfully, the peers have identified and authenticated each other.
 
@@ -51,3 +51,5 @@ During this phase peers initialize the session. More information is exchanged, s
 ## Ready
 
 After the session has been initialized, the handshake transits into the final phase where normal communication can begin. It's during this phase when the extenders running at each peer are notified of a new peer having been connected, and the extenders are then able to start communicating with that peer.
+
+It's important note note that each extender may implement its own handshake which can be initiated once it gets notification of a peer having been connected. Such a handshake may involve another layer of encryption and/or authentication. However, this is not required by QuantumGate.
