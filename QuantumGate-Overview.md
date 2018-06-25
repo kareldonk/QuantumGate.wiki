@@ -1,5 +1,4 @@
-QuantumGate will always be active and running on the background on a device, communicating with the network and performing various tasks the user, or software that makes use of its features, have instructed it to do. It will ofcourse be possible to turn off QuantumGate if needed, and disconnect from the network. However, as a result, software and services on the device that depend on QuantumGate may not work or will only work partially. 
-The idea however is to have QuantumGate always running in the background and connected to the network. The reason for this will become more apparent in other sections of this document.
+The idea behind QuantumGate came to me in 2005 and early development in C++ began in late 2005. By early 2006 a document was written up outlining the goals. This document is available in this repository and you can download it by [clicking here.](https://github.com/kareldonk/QuantumGate/blob/master/Docs/Old/QuantumGate.pdf) I recommend reading it to get a general idea of where this project is headed.
 
 QuantumGate consists of the following main components:
 
