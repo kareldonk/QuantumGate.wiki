@@ -2,7 +2,7 @@ QuantumGate uses a TCP/IP connection for communications between peers on the net
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/handshake.jpg)
 
-The handshake can be divided into 6 phases which are discussed in more detail below.
+The handshake can be divided into 6 phases which are discussed in more detail below. It's important to note that peers can exchange [noise](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Noise) messages with each other while the handshake is in progress, and even before the handshake begins, in order to confuse eavesdroppers and make traffic analysis more difficult.
 
 ## Meta Exchange
 
@@ -16,15 +16,15 @@ Depending on the chosen primary [`AsymmetricAlgorithm`](https://github.com/karel
 
 Note that up to this point, _unless a Global Shared Secret was used_, an eavesdropper would be able to read communications between the peers, including the exchanged public keys. 
 
-Once the peers have used the exchanged public keys to arrive at a primary shared secret, primary symmetric session keys are derived, and **the peers begin securely encrypting communications from this point on using those keys.**
+Once the peers have used the exchanged public keys to arrive at a primary shared secret, primary symmetric session keys are derived, and **the peers begin encrypting communications from this point on using those keys.**
 
 ## Secondary Key Exchange
 
 Depending on the chosen secondary [`AsymmetricAlgorithm`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms) [ephemeral](https://en.wikipedia.org/wiki/Ephemeral_key) public key(s) is/are exchanged in order to arrive at a secondary shared secret. 
 
-Note that unless an eavesdropper was able to break the asymmetric algorithm used during the primary key exchange, they won't know the public keys being exchanged during this phase because of the encryption.
+Note that unless an eavesdropper was able to break the asymmetric algorithm used during the primary key exchange, they won't know the public keys being exchanged during this phase because of the encryption using the primary symmetric session keys.
 
-Once the peers have a secondary shared secret, secondary symmetric session keys are derived, and **the peers begin securely encrypting communications from this point on using those keys.**
+Once the peers have a secondary shared secret, secondary symmetric session keys are derived, and **the peers begin encrypting communications from this point on using those keys.**
 
 You'll note that the secondary key exchange is similar to the primary key exchange. The purpose of the secondary key exchange is to allow for a second asymmetric algorithm to be used, specifically one that is [quantum-resistant](https://en.wikipedia.org/wiki/Post-quantum_cryptography). 
 
@@ -32,3 +32,22 @@ To find out the secondary symmetric session keys being used, an attacker would f
 
 Once the secondary symmetric session keys are available to be used, the peers stop using the primary symmetric session keys for encrypting new messages. The primary symmetric session keys can still be used for a brief period to decrypt messages that were still in transit and encrypted using those keys.
 
+## Authentication
+
+When we arrive at this stage of the handshake, communications are encrypted using the secondary symmetric session keys derived during the previous phase. 
+
+During this phase peers will identify and authenticate each other. This is only required when one of the peers is configured to only accept connections from peers that have successfully authenticated themselves (via [`RequireAuthentication` in the `StartupParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::StartupParameters)). 
+
+Even if this is not required, authenticating a connection to a peer gives much more confidence that the connection is secure, and these connections may be preferred above other connections where the peers were not authenticated. For two peers to authenticate each other, they will need to know each other's [`PeerUUID`s](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) (Universally Unique Identifier) and associated public keys in advance, and those will need to have been added via the `AddPeer` member function of the [Access Manager](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager).
+
+If peers are not authenticated, and unless a Global Shared Secret is being used which is known only to them, then the connection between those peers might be vulnerable to [Man In The Middle (MITM)](https://en.wikipedia.org/wiki/Man-in-the-middle_attack) attacks.
+
+To authenticate each other, peers share each other's `PeerUUID`s and a unique Session ID for each peer, signed by private keys which are associated with their `PeerUUID`s. They use each other's public keys associated with their `PeerUUID`s to verify the signatures. Once that is done successfully, the peers have identified and authenticated each other.
+
+## Session Init
+
+During this phase peers initialize the session. More information is exchanged, such as the UUIDs of the [extenders](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender) that they have running.
+
+## Ready
+
+After the session has been initialized, the handshake transits into the final ready phase where normal communication can begin. It's during this phase when the extenders running at each peer are notified of a new peer having been connected, and the extenders are then able to start communicating with that peer.
