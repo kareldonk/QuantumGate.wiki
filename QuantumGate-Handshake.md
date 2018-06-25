@@ -12,21 +12,21 @@ Unless a [Global Shared Secret](https://github.com/kareldonk/QuantumGate/wiki/Qu
 
 ## Primary Key Exchange
 
-Depending on the chosen primary [`AsymmetricAlgorithm`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms) [ephemeral](https://en.wikipedia.org/wiki/Ephemeral_key) public key(s) is/are exchanged in order to arrive at a shared secret. 
+Depending on the chosen primary [`AsymmetricAlgorithm`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms), [ephemeral](https://en.wikipedia.org/wiki/Ephemeral_key) public key(s) is/are exchanged in order to arrive at a shared secret. 
 
-Note that up to this point, _unless a Global Shared Secret was used_, an eavesdropper would be able to read communications between the peers, including the exchanged public keys. 
+Note that up to this point, _unless a Global Shared Secret was used_, an eavesdropper would be able to read communications between the peers, including the exchanged public key(s). 
 
-Once the peers have used the exchanged public keys to arrive at a primary shared secret, primary symmetric session keys are derived, and **the peers begin encrypting communications from this point on using those keys.**
+Once the peers have used the exchanged public key(s) to arrive at a primary shared secret, primary symmetric session keys are derived from the primary shared secret (combined with the Global Shared Secret if used), and **the peers begin encrypting communications from this point on using those keys.**
 
 ## Secondary Key Exchange
 
-Depending on the chosen secondary [`AsymmetricAlgorithm`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms) [ephemeral](https://en.wikipedia.org/wiki/Ephemeral_key) public key(s) is/are exchanged in order to arrive at a secondary shared secret. 
+Depending on the chosen secondary [`AsymmetricAlgorithm`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms), [ephemeral](https://en.wikipedia.org/wiki/Ephemeral_key) public key(s) is/are exchanged in order to arrive at a secondary shared secret. 
 
 Note that unless an eavesdropper was able to break the asymmetric algorithm used during the primary key exchange, they won't know the public keys being exchanged during this phase because of the encryption using the primary symmetric session keys.
 
-Once the peers have a secondary shared secret, secondary symmetric session keys are derived, and **the peers begin encrypting communications from this point on using those keys.**
+Once the peers have a secondary shared secret, secondary symmetric session keys are derived from the secondary shared secret (combined with the Global Shared Secret if used), and **the peers begin encrypting communications from this point on using those keys.**
 
-You'll note that the secondary key exchange is similar to the primary key exchange. The purpose of the secondary key exchange is to allow for a second asymmetric algorithm to be used, specifically one that is [quantum-resistant](https://en.wikipedia.org/wiki/Post-quantum_cryptography). 
+You'll note that the secondary key exchange is similar to the primary key exchange. The purpose of the secondary key exchange is to allow for a second asymmetric algorithm to be used, preferably one that is [quantum-resistant](https://en.wikipedia.org/wiki/Post-quantum_cryptography). 
 
 To find out the secondary symmetric session keys being used, an attacker would first have to break the primary asymmetric algorithm, and then proceed to break the secondary asymmetric algorithm in order to get to the secondary symmetric session keys.
 
@@ -38,7 +38,7 @@ When we arrive at this stage of the handshake, communications are encrypted usin
 
 During this phase peers will identify and authenticate each other. This is only required when one of the peers is configured to only accept connections from peers that have successfully authenticated themselves (via [`RequireAuthentication` in the `StartupParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::StartupParameters)). 
 
-Even if this is not required, authenticating a connection to a peer gives much more confidence that the connection is secure, and these connections may be preferred above other connections where the peers were not authenticated. For two peers to authenticate each other, they will need to know each other's [`PeerUUID`s](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) (Universally Unique Identifier) and associated public keys in advance, and those will need to have been added via the `AddPeer` member function of the [Access Manager](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager).
+Even if this is not required, **authenticating a connection to a peer gives much more confidence that the connection is secure**, and these connections may be preferred above other connections where the peers were not authenticated. For two peers to authenticate each other, they will need to know each other's [`PeerUUID`s](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) (Universally Unique Identifier) and associated public keys in advance, and those will need to have been added via the `AddPeer` member function of the [Access Manager](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager).
 
 If peers are not authenticated, and unless a Global Shared Secret is being used which is known only to them, then the connection between those peers might be vulnerable to [Man In The Middle (MITM)](https://en.wikipedia.org/wiki/Man-in-the-middle_attack) attacks.
 
@@ -50,4 +50,4 @@ During this phase peers initialize the session. More information is exchanged, s
 
 ## Ready
 
-After the session has been initialized, the handshake transits into the final ready phase where normal communication can begin. It's during this phase when the extenders running at each peer are notified of a new peer having been connected, and the extenders are then able to start communicating with that peer.
+After the session has been initialized, the handshake transits into the final phase where normal communication can begin. It's during this phase when the extenders running at each peer are notified of a new peer having been connected, and the extenders are then able to start communicating with that peer.
