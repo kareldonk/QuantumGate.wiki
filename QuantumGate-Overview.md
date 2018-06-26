@@ -10,3 +10,5 @@ QuantumGate consists of the following main components:
 
 - **Database.** The database can be integrated or run separate from the local instance and is used to store any data the local instance needs to maintain, such as peer information, and also any data that the extenders need to maintain.
 
+![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/architecture.jpg)
+
