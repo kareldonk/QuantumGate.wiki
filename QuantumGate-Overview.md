@@ -4,7 +4,7 @@ The goal with QuantumGate is to create a [peer-to-peer (P2P) network](https://en
 
 The long-term goal for QuantumGate is to become a platform for distributed computing based on a mesh networking model. In the short term, the goal is to provide developers with networking technology that they can integrate and use in their own applications.
 
-The idea behind QuantumGate began taking shape in the year 2005 and early development in C/C++ began in late 2005. By early 2006 a document was written outlining the long term goals for this platform. This document is available in this repository and you can download it by [clicking here] (PDF).(https://github.com/kareldonk/QuantumGate/blob/master/Docs/Old/QuantumGate.pdf)
+The idea behind QuantumGate began taking shape in the year 2005 and early development in C/C++ began in late 2005. By early 2006 a document was written outlining the long term goals for this platform. This document is available in this repository and you can download it by [clicking here (PDF)](https://github.com/kareldonk/QuantumGate/blob/master/Docs/Old/QuantumGate.pdf).
 
 Development stopped in 2007, and it wasn't until early 2017 when it started again from the ground up. The document mentioned above, although a bit dated, gives a very good idea of what the final platform is going to become. You'll note that the document mentions the fact that developers will be able to create "extenders" that can run on top of QuantumGate, which will provide various services on the network. 
 
