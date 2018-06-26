@@ -42,4 +42,4 @@ QuantumGate supports [relayed connections](https://github.com/kareldonk/QuantumG
 
 ### Routing Gateways
 
-QuantumGate not only functions as a gateway for the extenders that it hosts, but through the support of [relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) can also functions as a gateway for other nodes on the network through which they can route messages and communicate with other nodes on the network. It's possible to set up dedicated gateways as well. These are instances of QuantumGate without any extenders, which do nothing but route messages from one node to another.
+QuantumGate not only functions as a gateway for the extenders that it hosts, but through the support of [relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) can also function as a gateway for other nodes through which they can route messages and communicate with other nodes on the network. It's possible to set up dedicated gateways as well; these are instances of QuantumGate without any extenders, which do nothing but route messages from one node to another.
