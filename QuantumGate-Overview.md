@@ -1,6 +1,10 @@
-The idea behind QuantumGate began taking shape in 2005 and early development in C++ began in late 2005. By early 2006 a document was written outlining the goals for this platform. This document is available in this repository and you can download it by [clicking here.](https://github.com/kareldonk/QuantumGate/blob/master/Docs/Old/QuantumGate.pdf)
+The idea behind QuantumGate began taking shape in the year 2005 and early development in C/C++ began in late 2005. By early 2006 a document was written outlining the goals for this platform. This document is available in this repository and you can download it by [clicking here.](https://github.com/kareldonk/QuantumGate/blob/master/Docs/Old/QuantumGate.pdf)
 
-Development stopped in 2007, and it wasn't until 2017 when it started again from the ground up. The document mentioned above, although a bit dated, gives a very good idea of what the final platform is going to become. You'll note that the document mentions the fact that developers would be able to create extenders that can run on top of QuantumGate. In 2017 the decision was made to also allow developers to integrate QuantumGate directly into their own applications (instead of it running separately) and make it available as a library and API. By doing that developers can customize QuantumGate to suit their specific needs, in addition to developing extenders.
+Development stopped in 2007, and it wasn't until early 2017 when it started again from the ground up. The document mentioned above, although a bit dated, gives a very good idea of what the final platform is going to become. You'll note that the document mentions the fact that developers will be able to create extenders that can run on top of QuantumGate, which will provide various services on the Quantum Network. 
+
+In 2017 the decision was made to also allow developers to integrate QuantumGate directly into their own applications (instead of it running separately) and make it available as a library and API. By doing that developers can customize QuantumGate to suit their specific needs, and can build applications that can run on their own private network if desired. **Instead of writing your own networking library and dealing with low level communications and cryptography, QuantumGate can take care of that for you.**
+
+## Architecture
 
 QuantumGate consists of the following main components:
 
@@ -12,3 +16,20 @@ QuantumGate consists of the following main components:
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/architecture.jpg)
 
+## Communication
+
+### Compression
+
+By default QuantumGate compresses communications between nodes on the network. Developers of extenders can choose to disable compression when it makes more sense for their particular service (for example when the data that such an extender sends over the network is already compressed). 
+
+### Encryption
+
+QuantumGate encrypts all communications between nodes by default and this cannot be disabled. A number of encryption algorithms are supported, including [post-quantum](https://en.wikipedia.org/wiki/Post-quantum_cryptography) algorithms. The initial [handshake](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Handshake) requires dual key-exchange phases using two [ephemeral](https://en.wikipedia.org/wiki/Ephemeral_key) asymmetric key-pairs to arrive at symmetric session keys that are unique for every connection.
+
+### Routing
+
+QuantumGate supports [relayed connections](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) and can route messages through a variable number of other (randomly chosen) nodes before reaching its destination. This helps to ensure that it will be very difficult to determine the original source and destination of information. Nodes pass along messages on the network without knowing exactly where it came from, and without knowing exactly where its final destination is. This leads to more privacy, and if desired, anonymity.
+
+### Routing Gateways
+
+QuantumGate not only functions as a gateway for the extenders that it hosts, but through the support of [relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) can also functions as a gateway for other nodes on the network through which they can route messages and communicate with other nodes on the network. It's possible to set up dedicated gateways as well. These are instances of QuantumGate without any extenders, which do nothing but route messages from one node to another.
