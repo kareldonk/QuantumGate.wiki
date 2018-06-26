@@ -6,6 +6,8 @@ In 2017 the decision was made to also allow developers to integrate QuantumGate 
 
 ## Architecture
 
+![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/quantumgate_nodes.jpg)
+
 QuantumGate consists of the following main components:
 
 - **QuantumGate Kernel.** Also referred to as the local instance. This performs low level operations like connecting to the network and handling communications based on the QuantumGate protocol. Other tasks include finding peers on the network, maintaining a list of peers and routing messages on the network. This is essentially the gateway to the network. When you use the QuantumGate library and API to build your own application, you can enable or disable some of the functionality to suit your needs.
@@ -29,6 +31,8 @@ QuantumGate encrypts all communications between nodes by default and this cannot
 ### Routing
 
 QuantumGate supports [relayed connections](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) and can route messages through a variable number of other (randomly chosen) nodes before reaching its destination. This helps to ensure that it will be very difficult to determine the original source and destination of information. Nodes pass along messages on the network without knowing exactly where it came from, and without knowing exactly where its final destination is. This leads to more privacy, and if desired, anonymity.
+
+![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/relay_abcdef.jpg)
 
 ### Routing Gateways
 
