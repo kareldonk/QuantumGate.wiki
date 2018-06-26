@@ -6,9 +6,13 @@ In 2017 the decision was made to also allow developers to integrate QuantumGate 
 
 ## Architecture
 
+The goal with QuantumGate is to create a [peer-to-peer (P2P) network](https://en.wikipedia.org/wiki/Peer-to-peer) based on a P2P protocol that eliminates many of the most important disadvantages and issues that the other P2P protocols have. More precisely, connected QuantumGate nodes will resemble a [mesh network](https://en.wikipedia.org/wiki/Mesh_networking).
+
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/quantumgate_nodes.jpg)
 
-QuantumGate consists of the following main components:
+QuantumGate nodes behave as equal peers and can simultaneously function as both clients and servers to other nodes on the network. The local node is also referred to as the "local instance".
+
+A QuantumGate node consists of the following main components:
 
 - **QuantumGate Kernel.** Also referred to as the local instance. This performs low level operations like connecting to the network and handling communications based on the QuantumGate protocol. Other tasks include finding peers on the network, maintaining a list of peers and routing messages on the network. This is essentially the gateway to the network. When you use the QuantumGate library and API to build your own application, you can enable or disable some of the functionality to suit your needs.
 
