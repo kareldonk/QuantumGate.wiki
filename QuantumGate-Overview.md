@@ -34,6 +34,10 @@ By default QuantumGate compresses communications between nodes on the network. D
 
 QuantumGate encrypts all communications between nodes by default and this cannot be disabled. A number of encryption algorithms are supported, including [post-quantum](https://en.wikipedia.org/wiki/Post-quantum_cryptography) algorithms. The initial [handshake](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Handshake) requires dual key-exchange phases using two [ephemeral](https://en.wikipedia.org/wiki/Ephemeral_key) asymmetric key-pairs to arrive at symmetric session keys that are unique for every connection.
 
+### Cover Traffic
+
+In order to hide the length and frequency of communications, and to make traffic analysis more difficult, QuantumGate can provide cover traffic at configurable intervals, referred to as ["noise"](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Noise).
+
 ### Routing
 
 QuantumGate supports [relayed connections](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) and can route messages through a variable number of other (randomly chosen) nodes before reaching its destination. This helps to ensure that it will be very difficult to determine the original source and destination of information. Nodes pass along messages on the network without knowing exactly where it came from, and without knowing exactly where its final destination is. This leads to more privacy, and if desired, anonymity.
@@ -43,3 +47,25 @@ QuantumGate supports [relayed connections](https://github.com/kareldonk/QuantumG
 ### Routing Gateways
 
 QuantumGate not only functions as a gateway for the extenders that it hosts, but through the support of [relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) can also function as a gateway for other nodes through which they can route messages and communicate with other nodes on the network. It's possible to set up dedicated gateways as well; these are instances of QuantumGate without any extenders, which do nothing but route messages from one node to another.
+
+## Goals
+
+### Speed
+
+Most of the critical operations within QuantumGate are designed to work with high levels of concurrency and parallel processing. QuantumGate will take advantage of multi-core processors whenever they are available. Apart from speed this will also contribute to scalability.
+
+### Scalability
+
+QuantumGate is designed and will be built from the ground up with scalability in mind. Because QuantumGate is built up out of 3 main components, each of these components can be scaled up in hardware or software as required. For example, if QuantumGate should be able to handle more connections at once, the kernel software can be placed on a more powerful computer or a cluster of servers which are able to handle the load. The database can be placed on its own cluster of servers which are dedicated to the database functionality. Each of the QuantumGate extenders can run on their own server or cluster of servers if needed. But all of them can run on a single computer without any modifications as well.
+
+### Extendibility
+
+QuantumGate is designed with many possibilities for extendibility. These possibilities can be used by developers to create their own services on top of QuantumGate, or to extend existing services. Using the QuantumGate library and API it's even possible to integrate QuantumGate into a completely new and different application.
+
+### Security and Privacy
+
+QuantumGate is built with high levels of security and privacy in mind. All memory used by QuantumGate is sanitized and sensitive data is kept in protected memory buffers. Communications are encrypted by default, and when developing their own applications and/or extenders, developers can choose the level of security and privacy that they want to support.
+
+### Resilience
+
+QuantumGate is designed to make it very difficult to have a single point of failure on the network. Nodes can join in and leave at any time without any significant impact on the network itself. Due to the very distributed nature of the network, it will also be impossible to have a single point of attack to bring (certain services on) the network down. In addition, QuantumGate's (attack) tolerance levels are configurable and it maintains a reputation score for peers and endpoints on the network in order to take appropriate measures when they misbehave.
