@@ -137,6 +137,8 @@ Below is a listing of the types used in the QuantumGate API.
 | `QuantumGate::ResultCode::NotRunning` |
 | `QuantumGate::ResultCode::InvalidArgument` |
 | `QuantumGate::ResultCode::NotAllowed` |
+| `QuantumGate::ResultCode::TimedOut` |
+| `QuantumGate::ResultCode::Aborted` |
 | `QuantumGate::ResultCode::FailedListenerManagerStartup` |
 | `QuantumGate::ResultCode::FailedPeerManagerStartup` |
 | `QuantumGate::ResultCode::FailedRelayManagerStartup` |
