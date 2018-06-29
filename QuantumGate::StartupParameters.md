@@ -6,8 +6,8 @@
 struct StartupParameters
 {
     PeerUUID UUID;
-    PeerKeys Keys;
-    ProtectedBuffer GlobalSharedSecret;
+    std::optional<PeerKeys> Keys;
+    std::optional<ProtectedBuffer> GlobalSharedSecret;
     Algorithms SupportedAlgorithms;
     bool RequireAuthentication{ true };
     bool EnableListeners{ false };
