@@ -3,9 +3,16 @@ Gets details about the Ethernet interfaces on the system, including their IP- an
 ### Signature
 
 ```cpp
-const std::vector<EthernetInterface>& GetEthernetInterfaces() const noexcept;
+Result<const std::vector<EthernetInterface>*> GetEthernetInterfaces() const noexcept;
 ```
 
 ### Return values
 
-Returns a `std::vector` containing [`QuantumGate::EthernetInterface`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::EthernetInterface) objects with details about the Ethernet interfaces on the system.
+Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object equal to one of the following `QuantumGate::ResultCode`s:
+
+| Value | Description |
+| --- | --- |
+| `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
+| `QuantumGate::ResultCode::Failed` | The operation failed. |
+
+Upon successful completion the result also contains a pointer to a `std::vector` containing [`QuantumGate::EthernetInterface`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::EthernetInterface) objects with details about the Ethernet interfaces on the system.
