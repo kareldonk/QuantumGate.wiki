@@ -3,7 +3,7 @@ Gets the host name of the system.
 ### Signature
 
 ```cpp
-String GetHostname() const noexcept;
+const String& GetHostname() const noexcept;
 ```
 
 ### Return values
