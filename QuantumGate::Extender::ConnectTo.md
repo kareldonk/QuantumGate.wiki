@@ -3,19 +3,7 @@ Initiates a connection to a peer on the network.
 ### Signature
 
 ```cpp
-Result<std::pair<PeerLUID, bool>>
-   ConnectTo(const IPEndPoint& endpoint,
-             ConnectCallback&& connect_func = nullptr,
-             DisconnectCallback&& disconnect_func = nullptr) noexcept;
-```
-
-```cpp
-Result<std::pair<PeerLUID, bool>>
-   ConnectTo(const IPEndPoint& endpoint,
-             const UInt8 relay_hops,						  
-             const std::optional<PeerLUID>& via_peer = std::nullopt,
-             ConnectCallback&& connect_func = nullptr,
-             DisconnectCallback&& disconnect_func = nullptr) noexcept;
+Result<std::pair<PeerLUID, bool>> ConnectTo(ConnectParameters&& params) noexcept;
 ```
 
 For more information on the parameters and return values, see [`QuantumGate::Local::ConnectTo`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::ConnectTo).
