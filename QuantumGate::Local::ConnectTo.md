@@ -3,30 +3,13 @@ Initiates a connection to a peer on the network. If there was an existing connec
 ### Signature
 
 ```cpp
-Result<std::pair<PeerLUID, bool>>
-   ConnectTo(const IPEndPoint& endpoint,
-             ConnectCallback&& connect_func = nullptr,
-             DisconnectCallback&& disconnect_func = nullptr) noexcept;
+Result<std::pair<PeerLUID, bool>> ConnectTo(ConnectParameters&& params) noexcept;
 ```
-
-```cpp
-Result<std::pair<PeerLUID, bool>>
-   ConnectTo(const IPEndPoint& endpoint,
-             const UInt8 relay_hops,						  
-             const std::optional<PeerLUID>& via_peer = std::nullopt,
-             ConnectCallback&& connect_func = nullptr,
-             DisconnectCallback&& disconnect_func = nullptr) noexcept;
-```
-
 ### Parameters
 
 | Name | Description |
 | --- | --- |
-| `endpoint` | A `QuantumGate::IPEndPoint` object containing the endpoint to connect to. See [`QuantumGate::IPEndPoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPEndPoint) for more details. |
-| `relay_hops` | The number of hops to establish a relayed connection. See [QuantumGate Relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) for more details. |
-| `via_peer` | Optionally the `QuantumGate::PeerLUID` of an existing connected peer through which to establish the relayed connection. If none is specified, QuantumGate will randomly choose an existing connection if available. For single hops this parameter gets ignored. |
-| `connect_func` | A `QuantumGate::ConnectCallback` object containing the function to call when the connection was successful or unsuccessful. Defaults to `nullptr`. This function doesn't get called when an existing connection is re-used. See [QuantumGate Callbacks](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Callbacks) for more details. |
-| `disconnect_func ` | A `QuantumGate::DisconnectCallback` object containing the function to call when the connection closes after having been established. Defaults to `nullptr`. This function doesn't get called when an existing connection is re-used. See [QuantumGate Callbacks](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Callbacks) for more details. |
+| `params` | A [`QuantumGate::ConnectParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ConnectParameters) object containing the connection parameters. |
 
 ### Return values
 
