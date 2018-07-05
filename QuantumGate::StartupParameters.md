@@ -23,7 +23,7 @@ struct StartupParameters
     struct
     {
         bool Enable{ false };
-        UInt8 IPv4ExcludedNetworksCIDRLeadingBits{ 24 };
+        UInt8 IPv4ExcludedNetworksCIDRLeadingBits{ 16 };
         UInt8 IPv6ExcludedNetworksCIDRLeadingBits{ 48 };
     } Relays;
 };
@@ -44,5 +44,5 @@ struct StartupParameters
 | `Listeners::TCPPorts` | Which TCP port(s) to listen on. Defaults to `999`. |
 | `Listeners::EnableNATTraversal` | Whether NAT traversal is enabled. Defaults to `false`. |
 | `Relays::Enable` | Whether to enable relays on startup.  Defaults to `false`. |
-| `Relays::IPv4ExcludedNetworksCIDRLeadingBits` | The CIDR leading bits of the IPv4 network address spaces of the source and destination endpoints to exclude from the relay link.  Defaults to `24`. |
+| `Relays::IPv4ExcludedNetworksCIDRLeadingBits` | The CIDR leading bits of the IPv4 network address spaces of the source and destination endpoints to exclude from the relay link.  Defaults to `16`. |
 | `Relays::IPv6ExcludedNetworksCIDRLeadingBits` | The CIDR leading bits of the IPv6 network address spaces of the source and destination endpoints to exclude from the relay link.  Defaults to `48`. |
