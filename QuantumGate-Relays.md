@@ -24,7 +24,17 @@ It's also possible for relays to be established through other relayed connection
 
 ## Choice of peers
 
-When a QuantumGate instance receives an incoming request to establish a relayed connection on behalf of a peer, it randomly selects another peer that is connected to the local instance and forwards the request to that peer. Because of this, the local instance should have other connections to randomly select from (and depending on the configuration from different IP networks), otherwise it will inform the requesting peer that it can't establish a connection to the requested destination endpoint. This also means that all the peers participating in a relayed connection should have at least one other connection (but preferably multiple connections) to choose from to keep forwarding the request for the requested number of hops until the destination has been reached. 
+When a QuantumGate instance receives an incoming request to establish a relayed connection on behalf of a peer, it randomly selects another peer that is connected to the local instance and forwards the request to that peer. Because of this, the local instance should have other connections to randomly select from (and depending on the configuration **from different IP networks**), otherwise it will inform the requesting peer that it can't establish a connection to the requested destination endpoint. This also means that all the peers participating in a relayed connection should have at least one other connection (but preferably multiple connections) to choose from to keep forwarding the request for the requested number of hops until the destination has been reached. 
+
+When a QuantumGate instance randomly selects a peer to establish a relayed connection, it tries to make sure that the chosen peer is:
+
+- Not on the same IP network as the local instance
+- Not on the same IP network as the requesting peer (the previous hop)
+- Not on the same IP network as the final destination endpoint
+
+The tolerance for how close the IP network of the chosen peer may be can be configured through the [`StartupParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::StartupParameters) with the `IPv4ExcludedNetworksCIDRLeadingBits` and `IPv6ExcludedNetworksCIDRLeadingBits` members.
+
+For example, let's say `IPv4ExcludedNetworksCIDRLeadingBits` is set to `16`. If a peer B (IP `201.1.157.11`) receives a request from peer A (IP `66.171.45.90`) to connect to destination IP `180.30.30.20` via one additional hop, then B will make sure that the peer it chooses for the additional hop won't be on the networks `201.1.157.11/16` or `180.30.30.20/16` or `66.171.45.90/16`. If B finds no local connections that are not on those networks, it will inform A that it cannot establish a relayed connection to the requested destination.
 
 ## Relay Ports
 
