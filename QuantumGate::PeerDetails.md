@@ -9,6 +9,7 @@ struct PeerDetails
     PeerConnectionType ConnectionType{ PeerConnectionType::Unknown };
     bool IsAuthenticated{ false };
     bool IsRelayed{ false };
+    bool IsUsingGlobalSharedSecret{ false };
     IPEndPoint LocalIPEndpoint;
     IPEndPoint PeerIPEndpoint;
     std::pair<UInt8, UInt8> PeerProtocolVersion{ 0u, 0u };
@@ -30,6 +31,7 @@ struct PeerDetails
 | `ConnectionType` | The connection type. See [QuantumGate Types](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more information. |
 | `IsAuthenticated` | Indicates whether the peer is authenticated. |
 | `IsRelayed` | Indicates whether the connection to the peer is relayed. |
+| `IsUsingGlobalSharedSecret` | Indicates whether the connection to the peer is using a global shared secret. |
 | `LocalIPEndpoint` | The local endpoint of the peer. |
 | `PeerIPEndpoint` | The remote endpoint of the peer. |
 | `PeerProtocolVersion` | The QuantumGate protocol version of the peer. |
