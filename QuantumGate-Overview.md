@@ -1,10 +1,10 @@
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/logo_whitebg.jpg)
 
-The goal with QuantumGate is to create a [peer-to-peer (P2P) network](https://en.wikipedia.org/wiki/Peer-to-peer) based on a P2P protocol that eliminates many of the most important disadvantages and issues that the other P2P protocols have. More precisely, interconnected QuantumGate nodes will resemble a [mesh network](https://en.wikipedia.org/wiki/Mesh_networking).
+QuantumGate is a [peer-to-peer (P2P)](https://en.wikipedia.org/wiki/Peer-to-peer) communications protocol that seeks to eliminate many of the most important disadvantages and issues that the other P2P protocols have.
+
+The long-term goal for QuantumGate is to become a platform for distributed computing based on a [mesh networking](https://en.wikipedia.org/wiki/Mesh_networking) model. In the short term, the goal is to provide developers with networking technology that they can integrate and use in their own applications.
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/quantumgate_nodes.jpg)
-
-The long-term goal for QuantumGate is to become a platform for distributed computing based on a mesh networking model. In the short term, the goal is to provide developers with networking technology that they can integrate and use in their own applications.
 
 The idea behind QuantumGate began taking shape in the year 2005 and early development in C/C++ began in late 2005. By early 2006 a document was written outlining the long term goals for this platform. This document is available in this repository and you can download it by [clicking here (PDF)](https://github.com/kareldonk/QuantumGate/blob/master/Docs/Old/QuantumGate.pdf).
 
