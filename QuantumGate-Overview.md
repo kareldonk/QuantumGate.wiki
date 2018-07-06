@@ -1,3 +1,5 @@
+![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/logo_whitebg.jpg)
+
 The goal with QuantumGate is to create a [peer-to-peer (P2P) network](https://en.wikipedia.org/wiki/Peer-to-peer) based on a P2P protocol that eliminates many of the most important disadvantages and issues that the other P2P protocols have. More precisely, interconnected QuantumGate nodes will resemble a [mesh network](https://en.wikipedia.org/wiki/Mesh_networking).
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/quantumgate_nodes.jpg)
