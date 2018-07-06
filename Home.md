@@ -1,1 +1,5 @@
-Welcome to the QuantumGate wiki!
+![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/logo_whitebg.jpg)
+
+# Welcome
+
+Welcome to the QuantumGate wiki! If you're new you can start by reading a brief [overview about QuantumGate](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Overview). Use the navigation bar on the right to select or search for a specific topic.
