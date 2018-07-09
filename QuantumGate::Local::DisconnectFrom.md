@@ -3,7 +3,7 @@ Initiates disconnection from a peer on the network and returns immediately. The 
 ### Signature
 
 ```cpp
-Result<> DisconnectFrom(PeerLUID pluid,
+Result<> DisconnectFrom(const PeerLUID pluid,
                         DisconnectCallback&& function) noexcept;
 ```
 
