@@ -1,11 +1,14 @@
-Initiates disconnection from a peer on the network and returns immediately. The optional `DisconnectCallback` function gets called when the peer was disconnected.
+Initiates disconnection from a peer on the network and either returns immediately (1) or blocks until the peer is disconnected or the attempt failed (2). The optional `DisconnectCallback` function gets called when the peer was disconnected.
 
 ### Signature
 
-```cpp
-Result<> DisconnectFrom(const PeerLUID pluid,
-                        DisconnectCallback&& function) noexcept;
-```
+1) ```cpp
+   Result<> DisconnectFrom(const PeerLUID pluid,
+                           DisconnectCallback&& function) noexcept;
+   ```
+2) ```cpp
+   Result<> DisconnectFrom(const PeerLUID pluid) noexcept;
+   ```
 
 ### Parameters
 
