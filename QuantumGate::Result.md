@@ -5,7 +5,8 @@
 | Name | Description |
 | --- | --- |
 | [`Constructor`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Result) | Creates a `QuantumGate::Result` object. |
-| [`GetErrorCode`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::GetErrorCode) | Returns the error code. |
+| [`GetErrorCode`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::GetErrorCode) | Returns the `std::error_code`. |
+| [`GetErrorValue`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::GetErrorValue) | Returns the error value. |
 | [`GetErrorDescription`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::GetErrorDescription) | Returns a description of the error code. |
 | [`GetErrorCategory`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::GetErrorCategory) | Returns the error category. |
 | [`GetErrorString`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::GetErrorString) | Returns a formatted string of the error code, error description and error category. |
