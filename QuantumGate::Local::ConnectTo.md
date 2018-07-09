@@ -1,6 +1,7 @@
 Initiates a connection to a peer on the network and either returns immediately (1) or blocks until the connection has been made or the attempt failed (2). When the connection is established, or when it fails, the `ConnectCallback` function gets called (1). If there was an existing connection to that peer, that connection is re-used. 
 
 ### Signature
+
 1) ```cpp
     Result<std::pair<PeerLUID, bool>>
         ConnectTo(ConnectParameters&& params,
@@ -9,6 +10,7 @@ Initiates a connection to a peer on the network and either returns immediately (
 2) ```cpp
     Result<ConnectDetails> ConnectTo(ConnectParameters&& params) noexcept;
    ```
+
 ### Parameters
 
 | Name | Description |
