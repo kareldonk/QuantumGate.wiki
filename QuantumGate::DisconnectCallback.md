@@ -3,12 +3,12 @@ This callback function gets called by a QuantumGate instance when a peer has bee
 ### Declaration
 
 ```cpp
-Callback<void(const PeerLUID, const PeerUUID)>;
+Callback<void(PeerLUID, PeerUUID)>;
 ```
 
 ### Parameters
 
 | Name | Description |
 | --- | --- |
-| `const PeerLUID` | The Locally Unique Identifier of the peer. |
-| `const PeerUUID` | The Universally Unique Identifier of the peer. |
+| `PeerLUID` | The Locally Unique Identifier of the peer. |
+| `PeerUUID` | The Universally Unique Identifier of the peer. |
