@@ -1,10 +1,10 @@
-Initiates disconnection from a peer on the network. The optional `DisconnectCallback` function gets called upon completion. If a `DisconnectCallback` was supplied when the connection was made through the [`QuantumGate::Local::ConnectTo`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::ConnectTo) function, that one gets replaced.
+Initiates disconnection from a peer on the network and returns immediately. The optional `DisconnectCallback` function gets called when the peer was disconnected.
 
 ### Signature
 
 ```cpp
-Result<> DisconnectFrom(const PeerLUID pluid,
-                        DisconnectCallback&& function = nullptr) noexcept;
+Result<> DisconnectFrom(PeerLUID pluid,
+                        DisconnectCallback&& function) noexcept;
 ```
 
 ### Parameters
@@ -12,7 +12,7 @@ Result<> DisconnectFrom(const PeerLUID pluid,
 | Name | Description |
 | --- | --- |
 | `pluid` | A `QuantumGate::PeerLUID` with the Locally Unique Identifier of the connected peer. |
-| `disconnect_func ` | A `QuantumGate::DisconnectCallback` object containing the function to call when the connection closes. Defaults to `nullptr`. See [QuantumGate Callbacks](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Callbacks) for more details. |
+| `function` | A `QuantumGate::DisconnectCallback` object containing the function to call when the connection closes. See [QuantumGate Callbacks](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Callbacks) for more details. This parameter can be `nullptr`. |
 
 ### Return values
 
