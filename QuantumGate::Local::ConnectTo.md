@@ -1,19 +1,28 @@
-Initiates a connection to a peer on the network. If there was an existing connection to that peer, that connection is re-used. When the connection is established, or when it fails, the optional `ConnectCallback` function gets called. When a successfully established connection breaks, the optional `DisconnectCallback` function gets called.
+Initiates a connection to a peer on the network and either returns immediately (1) or blocks until the connection has been made or the attempt failed (2). When the connection is established, or when it fails, the `ConnectCallback` function gets called (1). If there was an existing connection to that peer, that connection is re-used. 
 
 ### Signature
-
-```cpp
-Result<std::pair<PeerLUID, bool>> ConnectTo(ConnectParameters&& params) noexcept;
-```
+1) ```cpp
+    Result<std::pair<PeerLUID, bool>>
+        ConnectTo(ConnectParameters&& params,
+            ConnectCallback&& function) noexcept;
+   ```
+2) ```cpp
+    Result<ConnectDetails> ConnectTo(ConnectParameters&& params) noexcept;
+   ```
 ### Parameters
 
 | Name | Description |
 | --- | --- |
 | `params` | A [`QuantumGate::ConnectParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ConnectParameters) object containing the connection parameters. |
+| `function` | A `QuantumGate::ConnectCallback` object containing the function to call when the connection was successful or unsuccessful. **This function doesn't get called when an existing connection is re-used.** See [QuantumGate Callbacks](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Callbacks) for more details. This parameter can be `nullptr`. |
 
 ### Return values
 
-Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) containing a `std::pair` with a [`QuantumGate::PeerLUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) and a `bool`. The `QuantumGate::PeerLUID` contains the Locally Unique Identifier of the peer upon successful initiation of the connection. The `bool` value indicates whether an existing connection was reused (`true` if so). The `QuantumGate::Result` object will equal one of the following `QuantumGate::ResultCode`s:
+1) Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) containing, upon successful completion, a `std::pair` with a [`QuantumGate::PeerLUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) and a `bool`. The `QuantumGate::PeerLUID` contains the Locally Unique Identifier of the peer upon successful initiation of the connection. The `bool` value indicates whether an existing connection was reused (`true` if so). 
+
+2) Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) containing, upon successful completion, a [`QuantumGate::ConnectDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ConnectDetails) object with details about the connection.
+
+The `QuantumGate::Result` object will equal one of the following `QuantumGate::ResultCode`s:
 
 | Value | Description |
 | --- | --- |
