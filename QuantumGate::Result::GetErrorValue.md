@@ -1,9 +1,9 @@
-Returns the error code.
+Returns the error value.
 
 ### Signature
 
 ```cpp
-constexpr int GetErrorCode() const noexcept;
+constexpr int GetErrorValue() const noexcept;
 ```
 
 ### Return values
