@@ -1,4 +1,4 @@
-Initiates disconnection from a peer on the network and either returns immediately (1) or blocks until the peer is disconnected or the attempt failed (2). The optional `DisconnectCallback` function gets called when the peer was disconnected.
+Initiates disconnection from a peer on the network and either returns immediately (1) or blocks until the peer is disconnected or the attempt failed (2). The optional `DisconnectCallback` function gets called when the peer was disconnected (1).
 
 ### Signature
 
