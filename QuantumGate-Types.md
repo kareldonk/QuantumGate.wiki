@@ -11,7 +11,7 @@ Below is a listing of the types used in the QuantumGate API.
 | [`QuantumGate::Extender`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender) | Represents a QuantumGate extender. |
 | `QuantumGate::ExtenderUUID` | A typedef for `QuantumGate::UUID`. |
 | [`QuantumGate::IPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress) | Represents an IP address. |
-| [`QuantumGate::IPEndPoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPEndPoint) | Represents an IP endpoint. |
+| [`QuantumGate::IPEndpoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPEndpoint) | Represents an IP endpoint. |
 | [`QuantumGate::Local`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local) | Represents a local instance of QuantumGate. |
 | [`QuantumGate::LocalEnvironment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::LocalEnvironment) | Represents the local running environment of a QuantumGate instance. |
 | `QuantumGate::Path` | A typedef for `std::filesystem::path`. |
