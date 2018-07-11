@@ -5,7 +5,7 @@
 ```cpp
 struct ConnectParameters
 {
-    IPEndPoint PeerIPEndpoint;
+    IPEndpoint PeerIPEndpoint;
     std::optional<ProtectedBuffer> GlobalSharedSecret;
 
     struct
@@ -20,7 +20,7 @@ struct ConnectParameters
 
 | Name | Description |
 | --- | --- |
-| `PeerIPEndpoint` | A `QuantumGate::IPEndPoint` object containing the endpoint to connect to. See [`QuantumGate::IPEndPoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPEndPoint) for more details. |
+| `PeerIPEndpoint` | A `QuantumGate::IPEndpoint` object containing the endpoint to connect to. See [`QuantumGate::IPEndpoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPEndpoint) for more details. |
 | `GlobalSharedSecret` | An optional `QuantumGate::ProtectedBuffer` object containing the global shared secret that the peer is configured with. If a default global shared secret was specified in the [`QuantumGate::StartupParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::StartupParameters) for the local instance, it gets overridden for this connection. If this member variable is not specified (i.e. the `std::optional` is empty), and a default global shared secret was specified in the [`QuantumGate::StartupParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::StartupParameters) then that one gets used. If an empty buffer is specified (i.e. the `std::optional` contains an empty `QuantumGate::ProtectedBuffer`) then no global shared secret will be used. |
 | `Relay::Hops` | The number of hops to establish a relayed connection. A value of `0`, which is the default, means that no relay will be  used (direct connection). See [QuantumGate Relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) for more details. |
 | `Relay::ViaPeer` | Optionally the `QuantumGate::PeerLUID` of an existing connected peer through which to establish the relayed connection. If none is specified, QuantumGate will randomly choose an existing connection if available. For single hops this parameter gets ignored. See [QuantumGate Relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) for more details. |
