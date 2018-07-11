@@ -10,8 +10,8 @@ struct PeerDetails
     bool IsAuthenticated{ false };
     bool IsRelayed{ false };
     bool IsUsingGlobalSharedSecret{ false };
-    IPEndPoint LocalIPEndpoint;
-    IPEndPoint PeerIPEndpoint;
+    IPEndpoint LocalIPEndpoint;
+    IPEndpoint PeerIPEndpoint;
     std::pair<UInt8, UInt8> PeerProtocolVersion{ 0u, 0u };
     UInt64 LocalSessionID{ 0 };
     UInt64 PeerSessionID{ 0 };
