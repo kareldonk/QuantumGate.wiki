@@ -1,20 +1,20 @@
-Constructs a `QuantumGate::IPEndPoint` object. 
+Constructs a `QuantumGate::IPEndpoint` object. 
 
 ### Signature
 
-```cpp
-IPEndPoint() noexcept;
-```
-```cpp
-IPEndPoint(const IPAddress& ipaddr, const UInt16 port) noexcept;
-```
-```cpp
-IPEndPoint(const IPAddress& ipaddr, const UInt16 port,
-    const RelayPort rport, const RelayHop hop) noexcept;
-```
-```cpp
-IPEndPoint(const sockaddr_storage* addr);
-```
+1) ```cpp
+   IPEndpoint() noexcept;
+   ```
+2) ```cpp
+   IPEndpoint(const IPAddress& ipaddr, const UInt16 port) noexcept;
+   ```
+3) ```cpp
+   IPEndpoint(const IPAddress& ipaddr, const UInt16 port,
+       const RelayPort rport, const RelayHop hop) noexcept;
+   ```
+4) ```cpp
+   IPEndpoint(const sockaddr_storage* addr);
+   ```
 
 ### Parameters
 
