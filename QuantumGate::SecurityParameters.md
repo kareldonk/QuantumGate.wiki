@@ -8,12 +8,21 @@ struct SecurityParameters
     struct
     {
         bool UseConditionalAcceptFunction{ true };
+        std::chrono::seconds ConnectTimeout{ 0 };
         std::chrono::milliseconds MaxHandshakeDelay{ 0 };
         std::chrono::seconds MaxHandshakeDuration{ 0 };
         std::chrono::seconds IPReputationImprovementInterval{ 0 };
         Size IPMaxConnectionAttemptsPerInterval{ 0 };
         std::chrono::seconds IPConnectionAttemptsInterval{ 0 };
     } General;
+
+    struct
+    {
+        std::chrono::seconds MinInterval{ 0 };
+        std::chrono::seconds MaxInterval{ 0 };
+        std::chrono::seconds MaxDuration{ 0 };
+        Size RequireAfterNumProcessedBytes{ 0 };
+    } KeyUpdate;
 
     struct
     {
@@ -50,11 +59,16 @@ struct SecurityParameters
 | Name | Description |
 | --- | --- |
 | `General::UseConditionalAcceptFunction` | Whether to use the conditional accept function before accepting connections. |
+| `General::ConnectTimeout` | The maximum number of seconds to wait for a connection to be established. |
 | `General::MaxHandshakeDelay` | The maximum number of milliseconds to delay a handshake. This should be smaller than the handshake duration. |
 | `General::MaxHandshakeDuration` | The maximum number of seconds a handshake may last after connecting before the peer is disconnected. This should be larger than the handshake delay. |
 | `General::IPReputationImprovementInterval` | The period of time in seconds after which the reputation of an IP address gets slightly improved. |
 | `General::IPMaxConnectionAttemptsPerInterval` | The maximum number of allowed connection attempts per interval before the IP address gets blocked. |
 | `General::IPConnectionAttemptsInterval` | The period of time in seconds after which the connection attempts are reset to 0 for an IP address. |
+| `KeyUpdate::MinInterval` | Minimum number of seconds to wait before initiating an encryption key update. |
+| `KeyUpdate::MaxInterval` | Maximum number of seconds to wait before initiating an encryption key update. |
+| `KeyUpdate::MaxDuration` | Maximum number of seconds that an encryption key update may last after initiation. |
+| `KeyUpdate::RequireAfterNumProcessedBytes` | Number of bytes that may be encrypted/decrypted using a single symmetric key after which to require a key update. Should be larger than `10485760` (10MB). |
 | `Relay::ConnectTimeout` | The maximum number of seconds to wait for a relay link to be established. |
 | `Relay::GracePeriod` | The number of seconds after a relay is closed to still silently accept messages for that relay link. |
 | `Relay::IPMaxConnectionAttemptsPerInterval` | The maximum number of allowed relay connection attempts per interval before the IP address gets blocked |
