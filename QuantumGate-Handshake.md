@@ -56,6 +56,6 @@ After the session has been initialized, the handshake transits into the final ph
 
 Communications by extenders running on both peers is [multiplexed](https://en.wikipedia.org/wiki/Multiplexing) over the same connection.
 
-It's important to note that each extender may implement its own handshake which can be initiated once it gets notification of a peer having been connected. Such a handshake may involve another layer of encryption and/or authentication. However, this is not required by QuantumGate.
+The symmetric session keys derived during the above described Secondary Key Exchange phase are periodically updated using the [key update](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Key-Update) procedure during the lifetime of the connection.
 
-The symmetric session keys derived during the above described Secondary Key Exchange phase are periodically updated using the [Key Update](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Key-Update) procedure during the lifetime of the connection.
+It's important to note that each extender may implement its own handshake which can be initiated once it gets notification of a peer having been connected. Such a handshake may involve another layer of encryption and/or authentication. However, this is not required by QuantumGate.
