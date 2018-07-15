@@ -10,7 +10,7 @@ The key update procedure can be seen schematically below.
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/keyupdate.jpg)
 
-The key update procedure can be divided into 2 phases which are discussed in more detail below.
+The key update procedure can be divided into 3 phases which are discussed in more detail below.
 
 ## Primary Key Update Exchange
 
@@ -28,4 +28,6 @@ You'll note that the secondary key exchange is similar to the primary key exchan
 
 Once the secondary symmetric session keys are available to be used, the peers stop using the primary symmetric session keys for encrypting new messages. The primary symmetric session keys can still be used for a brief period to decrypt messages that were still in transit and encrypted using those keys.
 
+## Key Update Wait
 
+During this phase the peers use the latest symmetric session keys derived in the previous phase to encrypt and decrypt communications, while waiting for the next required update. As soon as a key update is required based on the configured security settings, the procedure starts again with the Primary Key Update Exchange.
