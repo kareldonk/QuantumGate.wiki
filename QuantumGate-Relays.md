@@ -77,4 +77,4 @@ As mentioned above, the peers A, B, C and D are able to handle additional relaye
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/relay_abcdef.jpg)
 
-Note that the normal connection between peers B and C is servicing 3 relayed connections simultaneously, while the normal connection between peers C and D is servicing 2 relayed connections simultaneously.
+Note that the normal connection between peers B and C is servicing 3 relayed connections simultaneously, while the normal connection between peers C and D is servicing 2 relayed connections simultaneously. And this is in addition to any private communications between peers B and C and between peers C and D.
