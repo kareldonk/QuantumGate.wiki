@@ -18,6 +18,8 @@ Note that up to this point, _unless a Global Shared Secret was used_, an eavesdr
 
 Once the peers have used the exchanged public key(s) to arrive at a primary shared secret, primary symmetric session keys are derived from the primary shared secret (combined with the Global Shared Secret if used), and **the peers begin encrypting communications from this point on using those keys.**
 
+Refer to the [Key Exchange page](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Key-Exchange) for more details about what happens during a key exchange.
+
 ## Secondary Key Exchange
 
 Depending on the chosen secondary [`AsymmetricAlgorithm`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms), [ephemeral](https://en.wikipedia.org/wiki/Ephemeral_key) public key(s) is/are exchanged in order to arrive at a secondary shared secret. 
@@ -31,6 +33,8 @@ You'll note that the secondary key exchange is similar to the primary key exchan
 To find out the secondary symmetric session keys being used, an attacker would first have to break the primary asymmetric algorithm, and then proceed to break the secondary asymmetric algorithm in order to get to the secondary symmetric session keys.
 
 Once the secondary symmetric session keys are available to be used, the peers stop using the primary symmetric session keys for encrypting new messages. The primary symmetric session keys can still be used for a brief period to decrypt messages that were still in transit and encrypted using those keys.
+
+Refer to the [Key Exchange page](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Key-Exchange) for more details about what happens during a key exchange.
 
 ## Authentication
 
