@@ -6,8 +6,8 @@ When you're building your own applications using the QuantumGate API, you can sp
 
 QuantumGate uses two types of [key exchanges](https://en.wikipedia.org/wiki/Key_exchange) depending on the [chosen asymmetric algorithms](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms):
 
-- [Diffie-Hellman key exchange (KEX)](https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange)
-- [Key Encapsulation Mechanism (KEM)](https://en.wikipedia.org/wiki/Key_encapsulation)
+- [Diffie-Hellman key exchange](https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange)
+- [Key Encapsulation](https://en.wikipedia.org/wiki/Key_encapsulation)
 
 ## Key Exchange based on Diffie-Hellman
 
