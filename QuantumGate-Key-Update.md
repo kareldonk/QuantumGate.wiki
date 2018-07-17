@@ -2,7 +2,7 @@ After the successful completion of the [initial handshake](https://github.com/ka
 
 However, it may be required to update the symmetric session keys during communications. This can be for various reasons, one of which is to much better guarantee [forward secrecy](https://en.wikipedia.org/wiki/Forward_secrecy). Another reason is that, if we want to maintain a good level of security, we have to limit the total amount of data that can be encrypted and transmitted using a single symmetric session key.
 
-QuantumGate periodically checks to see if the latest symmetric session keys that are in use need to be updated, and if so, initiates a key update procedure. **Any other communications by the peers and their extenders can continue simultaneously during this procedure using the available symmetric session keys at that time**, while new ones are being generated and agreed upon. If the key update procedure fails for some reason (like not completing quick enough) the connection gets dropped.
+QuantumGate periodically checks to see if the latest symmetric session keys that are in use need to be updated, and if so, initiates a key update procedure. **Any other communications by the peers and their extenders can continue simultaneously during this procedure using the [ephemeral](https://en.wikipedia.org/wiki/Ephemeral_key) symmetric session keys available at that time**, while new ones are being generated and agreed upon. If the key update procedure fails for some reason (like not completing quick enough) the connection gets dropped.
 
 QuantumGate allows you to configure the key update procedure via the custom [`SecurityParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::SecurityParameters) (see the `KeyUpdate` member). In addition, the default [Security Levels](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Security-Levels) each have their own configuration for the key update.
 
@@ -10,7 +10,7 @@ The key update procedure can be seen schematically below.
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/keyupdate.jpg)
 
-The key update procedure can be divided into 3 phases which are discussed in more detail below.
+The key update procedure can be divided into 3 phases which are discussed in more detail below. **It can only be initiated by the inbound peer (the one accepting the connection from another peer).**
 
 ## Primary Key Update Exchange
 
