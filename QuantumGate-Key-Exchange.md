@@ -36,7 +36,7 @@ Assuming that the [algorithms](https://github.com/kareldonk/QuantumGate/wiki/Sup
 
 | Step | Action |
 |------|--------|
-|   1  | The local instance generates a unique [ephemeral](https://en.wikipedia.org/wiki/Ephemeral_key) key-pair for the chosen asymmetric algorithm using a key generation function. These key-pairs will only be used during this key exchange.  The remote instance uses a random generator to generate a secret that will be used later to derive the session key. | 
+|   1  | The local instance generates a unique [ephemeral](https://en.wikipedia.org/wiki/Ephemeral_key) key-pair for the chosen asymmetric algorithm using a key generation function. This key-pair will only be used during this key exchange.  The remote instance uses a random generator to generate a secret that will be used later to derive the session key. | 
 |   2  | The local instance sends the public key from its asymmetric key-pair to the remote instance. | 
 | 3 | The remote instance receives the public key from the local instance. |
 | 4 | The remote instance uses the public key from the local instance to encrypt the generated secret. |
