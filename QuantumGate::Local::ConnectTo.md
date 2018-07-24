@@ -1,4 +1,4 @@
-Initiates a connection to a peer on the network and either returns immediately (1) or blocks until the connection has been made or the attempt failed (2). When the connection is established, or when it fails, the `ConnectCallback` function gets called (1). If there was an existing connection to that peer, that connection is re-used. 
+Initiates a connection to a peer on the network and either returns immediately (1) or blocks until the connection has been made or the attempt failed (2). When the connection is established, or when it fails, the `ConnectCallback` function gets called if one was supplied (1). If there was an existing connection to that peer, that connection is re-used. 
 
 ### Signature
 
@@ -20,7 +20,7 @@ Initiates a connection to a peer on the network and either returns immediately (
 
 ### Return values
 
-1) Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) containing, upon successful completion, a `std::pair` with a [`QuantumGate::PeerLUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) and a `bool`. The `QuantumGate::PeerLUID` contains the Locally Unique Identifier of the peer upon successful initiation of the connection. The `bool` value indicates whether an existing connection was reused (`true` if so). 
+1) Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) containing, upon successful completion, a `std::pair` with a [`QuantumGate::PeerLUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) and a `bool`. The `QuantumGate::PeerLUID` contains the Locally Unique Identifier of the peer upon successful initiation of the connection. The `bool` value indicates whether an existing connection was reused (`true` if so). Note that it's possible in the case of a reused connection that the connection is still in the process of being fully established.
 
 2) Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) containing, upon successful completion, a [`QuantumGate::ConnectDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ConnectDetails) object with details about the connection.
 
