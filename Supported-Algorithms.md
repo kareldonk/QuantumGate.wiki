@@ -38,6 +38,7 @@ enum class AsymmetricAlgorithm : UInt16
     ECDH_X25519 = 30,
     ECDH_X448 = 40,
     KEM_NTRUPRIME = 1000,
+    KEM_NEWHOPE = 1010,
     KEM_MCELIECE = 1100
 };
 ```
@@ -52,6 +53,7 @@ enum class AsymmetricAlgorithm : UInt16
 | `ECDH_X25519` | Elliptic Curve Diffie Hellman key exchange based on [Curve25519](https://en.wikipedia.org/wiki/Curve25519). |
 | `ECDH_X448` | Elliptic Curve Diffie Hellman key exchange based on [Curve448](https://en.wikipedia.org/wiki/Curve448). |
 | `KEM_NTRUPRIME` | Key Encapsulation Mechanism key exchange based on the [NTRU Prime](https://ntruprime.cr.yp.to/) post-quantum algorithm. |
+| `KEM_NEWHOPE` | Key Encapsulation Mechanism key exchange based on the [New Hope](https://newhopecrypto.org/) post-quantum algorithm. |
 | `KEM_CLASSIC_MCELIECE` | Key Encapsulation Mechanism key exchange based on the [Classic McEliece](https://classic.mceliece.org/) post-quantum algorithm. |
 
 ## Symmetric algorithms
