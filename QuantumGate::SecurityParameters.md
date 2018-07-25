@@ -64,6 +64,8 @@ struct SecurityParameters
 
 ### Member variables
 
+#### General
+
 | Name | Description |
 | --- | --- |
 | `General::UseConditionalAcceptFunction` | Whether to use the conditional accept function before accepting connections. |
@@ -73,23 +75,51 @@ struct SecurityParameters
 | `General::IPReputationImprovementInterval` | The period of time in seconds after which the reputation of an IP address gets slightly improved. |
 | `General::IPConnectionAttempts::MaxPerInterval` | The maximum number of allowed connection attempts per interval before the IP address gets blocked. |
 | `General::IPConnectionAttempts::Interval` | The period of time in seconds after which the connection attempts are reset to 0 for an IP address. |
-| `KeyUpdate::MinInterval` | Minimum number of seconds to wait before initiating an encryption key update. |
+
+#### Key Update
+
+| Name | Description |
+| --- | --- |
+| `KeyUpdate::MinInterval` | Minimum number of seconds to wait before initiating an encryption [key update](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Key-Update). |
 | `KeyUpdate::MaxInterval` | Maximum number of seconds to wait before initiating an encryption key update. |
-| `KeyUpdate::MaxDuration` | Maximum number of seconds that an encryption key update may last after initiation. |
+| `KeyUpdate::MaxDuration` | Maximum number of seconds that a key update may last after initiation. If a key update doesn't complete in time the connection is closed. |
 | `KeyUpdate::RequireAfterNumProcessedBytes` | Number of bytes that may be encrypted/decrypted using a single symmetric key after which to require a key update. Should be larger than `10485760` (10MB). |
+
+#### Relays
+
+| Name | Description |
+| --- | --- |
 | `Relay::ConnectTimeout` | The maximum number of seconds to wait for a relay link to be established. |
 | `Relay::GracePeriod` | The number of seconds after a relay is closed to still silently accept messages for that relay link. |
 | `Relay::IPConnectionAttempts::MaxPerInterval` | The maximum number of allowed relay connection attempts per interval before the IP address gets blocked |
 | `Relay::IPConnectionAttempts::Interval` | The period of time in seconds after which the relay connection attempts are reset to 0 for an IP address |
+
+#### Messages
+
+| Name | Description |
+| --- | --- |
 | `Message::AgeTolerance` | The maximum age of a message in seconds before it's not accepted. |
 | `Message::ExtenderGracePeriod` | The number of seconds after an extender is removed to still silently accept messages for that extender. |
-| `Message::MinRandomDataPrefixSize` | The minimum size in bytes of the random data prefix sent with messages. |
-| `Message::MaxRandomDataPrefixSize` | The maximum size in bytes of the random data prefix sent with messages. |
-| `Message::MinInternalRandomDataSize` | The minimum size in bytes of random data sent with each message. |
-| `Message::MaxInternalRandomDataSize` | The maximum size in bytes of random data sent with each message. |
+| `Message::MinRandomDataPrefixSize` | The minimum size in bytes of the random data prefix sent with messages. This is used for message padding in order to mask the actual length of a message. |
+| `Message::MaxRandomDataPrefixSize` | The maximum size in bytes of the random data prefix sent with messages. This is used for message padding in order to mask the actual length of a message. |
+| `Message::MinInternalRandomDataSize` | The minimum size in bytes of random data sent with each message. This is used for message padding in order to mask the actual length of a message. |
+| `Message::MaxInternalRandomDataSize` | The maximum size in bytes of random data sent with each message. This is used for message padding in order to mask the actual length of a message. |
+
+For every [message transport](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Message-Transport) sent, QuantumGate will add a prefix of random data, the size of which is randomly chosen between the specified minimum and maximum values. Also for every message transport sent, QuantumGate will add random data internally, the size of which is also randomly chosen between the specified minimum and maximum values. 
+
+#### Noise 
+
+| Name | Description |
+| --- | --- |
 | `Noise::Enabled` | Whether sending of noise messages is enabled. |
 | `Noise::TimeInterval` | Noise time interval in seconds. |
 | `Noise::MinMessagesPerInterval` | The minimum number of noise messages to send in given time interval. |
 | `Noise::MaxMessagesPerInterval` | The maximum number of noise messages to send in given time interval. |
 | `Noise::MinMessageSize` | The minimum size of a noise message in bytes. |
 | `Noise::MaxMessageSize` | The maximum size of a noise message in bytes. |
+
+These member variables can be used to configure [noise](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Noise) settings. You can control how frequent noise messages are sent and what their sizes are in bytes. QuantumGate will randomly choose a value between the minimum and maximum specified.
+
+For example, if you specify a `TimeInterval` of `30` seconds, and a `MinMessagesPerInterval` of `10` and `MaxMessagesPerInterval` of `60`, QuantumGate will randomly choose a number of messages between the minimum and maximum, say `25`, for the next 30 seconds. After 30 seconds, QuantumGate randomly chooses a new value between the minimum and maximum as the number of messages to send in the next 30 seconds.
+
+In addition, for each of the messages being sent, QuantumGate will determine its size by randomly selecting a value between the `MinMessageSize` and `MaxMessageSize` specified.
