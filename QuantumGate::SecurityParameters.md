@@ -89,7 +89,7 @@ struct SecurityParameters
 
 | Name | Description |
 | --- | --- |
-| `Relay::ConnectTimeout` | The maximum number of seconds to wait for a relay link to be established. |
+| `Relay::ConnectTimeout` | The maximum number of seconds to wait for a [relay](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) link to be established. |
 | `Relay::GracePeriod` | The number of seconds after a relay is closed to still silently accept messages for that relay link. |
 | `Relay::IPConnectionAttempts::MaxPerInterval` | The maximum number of allowed relay connection attempts per interval before the IP address gets blocked |
 | `Relay::IPConnectionAttempts::Interval` | The period of time in seconds after which the relay connection attempts are reset to 0 for an IP address |
