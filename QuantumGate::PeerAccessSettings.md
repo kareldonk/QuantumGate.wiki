@@ -6,7 +6,7 @@
 struct PeerAccessSettings
 {
     PeerUUID UUID;
-    ProtectedBuffer PEMPublicKey;
+    ProtectedBuffer PublicKey;
     bool AccessAllowed{ false };
 };
 ```
@@ -16,5 +16,5 @@ struct PeerAccessSettings
 | Name | Description |
 | --- | --- |
 | `UUID` | The Universally Unique Identifier of the peer. See [`QuantumGate::UUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID) for more details. |
-| `PEMPublicKey` | A public key in PEM format that matches the UUID of the peer. |
+| `PublicKey` | A public key that matches the UUID of the peer. |
 | `AccessAllowed` | Specifies whether to allow access to the peer (`true` if so, `false` if not). |
