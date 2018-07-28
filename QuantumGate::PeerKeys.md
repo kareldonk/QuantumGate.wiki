@@ -5,8 +5,8 @@
 ```cpp
 struct PeerKeys
 {
-    ProtectedBuffer PEMPrivateKey;
-    ProtectedBuffer PEMPublicKey;
+    ProtectedBuffer PrivateKey;
+    ProtectedBuffer PublicKey;
 };
 ```
 
@@ -14,5 +14,5 @@ struct PeerKeys
 
 | Name | Description |
 | --- | --- |
-| `PEMPrivateKey` | The private key in PEM format. |
-| `PEMPublicKey` | The public key in PEM format. |
+| `PrivateKey` | The private key. |
+| `PublicKey` | The public key. |
