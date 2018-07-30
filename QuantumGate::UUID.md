@@ -13,6 +13,7 @@
 | `operator bool` | Returns whether the UUID is valid. |
 | [`Verify`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::Verify) | Verifies a UUID against a public key. |
 | [`GetType`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::GetType) | Returns the type of the UUID. |
+| [`GetSignAlgorithm`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::GetSignAlgorithm) | Returns the digital signature algorithm of the UUID. |
 | [`GetString`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID::GetString) | Returns the UUID in string format. |
 | `operator==`, `operator!=` | Compares the UUID to another. |
 | `operator<<` | Outputs the UUID to the stream. |
