@@ -1,4 +1,4 @@
-`QuantumGate::PeerQueryParameters` is a `struct` used to query a QuantumGate instance for peers.
+`QuantumGate::PeerQueryParameters` is a `struct` used to query a QuantumGate instance for peers. A combination of criteria can be specified through the member variables to match against peers.
 
 ### Definition
 
