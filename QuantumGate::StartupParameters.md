@@ -16,7 +16,7 @@ struct StartupParameters
     struct
     {
         bool Enable{ false };
-        std::vector<UInt16> TCPPorts{ 999 };
+        std::set<UInt16> TCPPorts{ 999 };
         bool EnableNATTraversal{ false };
     } Listeners;
 
