@@ -27,6 +27,7 @@ Below is a listing of the types used in the QuantumGate API.
 
 | Name | Description |
 | --- | --- |
+| [`QuantumGate::Algorithms`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Algorithms) | Contains sets of algorithms. |
 | [`QuantumGate::BinaryIPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::BinaryIPAddress) | Contains details about an IP address. |
 | [`QuantumGate::ConnectDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ConnectDetails) | Contains details about a connection to a peer. |
 | [`QuantumGate::ConnectParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ConnectParameters) | Contains parameters used to connect to another peer. |
