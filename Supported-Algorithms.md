@@ -8,10 +8,10 @@ Hashing algorithms can be specified using the `QuantumGate::HashingAlgorithm` `e
 enum class HashingAlgorithm : UInt16
 {
     Unknown = 0,
-    SHA256 = 10,
-    SHA512 = 20,
-    BLAKE2S256 = 30,
-    BLAKE2B512 = 40
+    SHA256 = 100,
+    SHA512 = 200,
+    BLAKE2S256 = 300,
+    BLAKE2B512 = 400
 };
 ```
 
@@ -33,13 +33,14 @@ Asymmetric algorithms can be specified using the `QuantumGate::AsymmetricAlgorit
 enum class AsymmetricAlgorithm : UInt16
 {
     Unknown = 0,
-    ECDH_PRIME256V1 = 10,
-    ECDH_SECP521R1 = 20,
-    ECDH_X25519 = 30,
-    ECDH_X448 = 40,
+    ECDH_SECP521R1 = 100,
+    ECDH_X25519 = 200,
+    ECDH_X448 = 300,
     KEM_NTRUPRIME = 1000,
-    KEM_NEWHOPE = 1010,
-    KEM_MCELIECE = 1100
+    KEM_NEWHOPE = 1100,
+    KEM_MCELIECE = 1200,
+    EDDSA_ED25519 = 2000,
+    EDDSA_ED448 = 2100
 };
 ```
 
@@ -48,13 +49,14 @@ enum class AsymmetricAlgorithm : UInt16
 | Name | Description |
 | --- | --- |
 | `Unknown` | Unspecified or unknown. |
-| `ECDH_PRIME256V1` | Elliptic Curve Diffie Hellman key exchange based on the Prime 256V1 curve. |
 | `ECDH_SECP521R1` | Elliptic Curve Diffie Hellman key exchange based on the secp521r1 curve. |
 | `ECDH_X25519` | Elliptic Curve Diffie Hellman key exchange based on [Curve25519](https://en.wikipedia.org/wiki/Curve25519). |
 | `ECDH_X448` | Elliptic Curve Diffie Hellman key exchange based on [Curve448](https://en.wikipedia.org/wiki/Curve448). |
 | `KEM_NTRUPRIME` | Key Encapsulation Mechanism key exchange based on the [NTRU Prime](https://ntruprime.cr.yp.to/) post-quantum algorithm. |
 | `KEM_NEWHOPE` | Key Encapsulation Mechanism key exchange based on the [New Hope](https://newhopecrypto.org/) post-quantum algorithm. |
 | `KEM_CLASSIC_MCELIECE` | Key Encapsulation Mechanism key exchange based on the [Classic McEliece](https://classic.mceliece.org/) post-quantum algorithm. |
+| `EDDSA_ED25519` | [Edwards-curve Digital Signature Algorithm](https://en.wikipedia.org/wiki/EdDSA) based on [Curve25519](https://en.wikipedia.org/wiki/Curve25519). |
+| `EDDSA_ED448` | [Edwards-curve Digital Signature Algorithm](https://en.wikipedia.org/wiki/EdDSA) based on [Curve448](https://en.wikipedia.org/wiki/Curve448). |
 
 ## Symmetric algorithms
 
@@ -64,8 +66,8 @@ Symmetric algorithms can be specified using the `QuantumGate::SymmetricAlgorithm
 enum class SymmetricAlgorithm : UInt16
 {
     Unknown = 0,
-    AES256_GCM = 10,
-    CHACHA20_POLY1305 = 20
+    AES256_GCM = 100,
+    CHACHA20_POLY1305 = 200
 };
 ```
 
@@ -85,8 +87,8 @@ Compression algorithms can be specified using the `QuantumGate::CompressionAlgor
 enum class CompressionAlgorithm : UInt16
 {
     Unknown = 0,
-    DEFLATE = 10,
-    ZSTANDARD = 20
+    DEFLATE = 100,
+    ZSTANDARD = 200
 };
 ```
 
