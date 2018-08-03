@@ -6,7 +6,9 @@ The handshake can be divided into 6 phases which are discussed in more detail be
 
 ## Meta Exchange
 
-During the Meta Exchange phase of the handshake peers exchange protocol version and [supported algorithms](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms) with each other. The supported algorithms for a QuantumGate instance can be specified using the [`StartupParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::StartupParameters). Once this information has been exchanged, the algorithms that will be used for the session are chosen.
+During the Meta Exchange phase of the handshake peers exchange protocol version and [supported algorithms](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms) with each other. The supported algorithms for a QuantumGate instance can be specified using the [`StartupParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::StartupParameters). 
+
+Upon accepting a connection from a peer, the local instance sends the peer a list of the algorithms that it supports. The peer then chooses the algorithms from that list that it also supports and wants to use for this session, and sends the chosen algorithms back to the local instance.
 
 Unless a [Global Shared Secret](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::StartupParameters) has been specified for both peers (which can be done if you're building your own applications using the QuantumGate library and API), communications during this phase are **not yet _securely_ encrypted**. QuantumGate does however "encrypt" communications using symmetric keys derived from the [Nonce Seed in the Message Transport](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Message-Transport), _and although this is not secure, it simply serves to obfuscate the traffic and make it look random to make traffic analysis more difficult._
 
