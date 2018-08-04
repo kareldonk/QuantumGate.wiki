@@ -174,8 +174,8 @@ Below is a listing of the types used in the QuantumGate API.
 | Value | Description |
 | --- | --- |
 | `QuantumGate::UUID::SignAlgorithm::None` | No algorithm. |
-| `QuantumGate::UUID::SignAlgorithm::ECDSA_PRIME256V1` | The Prime256v1 algorithm. |
 | `QuantumGate::UUID::SignAlgorithm::EDDSA_ED25519` | The ED25519 algorithm. |
+| `QuantumGate::UUID::SignAlgorithm::EDDSA_ED448` | The ED448 algorithm. |
 
 ***
 
