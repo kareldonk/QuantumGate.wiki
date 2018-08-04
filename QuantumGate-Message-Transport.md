@@ -17,7 +17,7 @@ The length of the random data is randomly chosen for every Message Transport bei
 
 ## Outer Header
 
-The outer header of the Message Transport contains its length as well as a seed to be used as a nonce for this message, as well as an hash-based Message Authentication Code (HMAC) of the inner header and message data. It's structure is as follows:
+The outer header of the Message Transport contains its length as well as a seed to be used as a nonce for this message, as well as a hash-based Message Authentication Code (HMAC) of the inner header and message data. Its structure is as follows:
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/message_transport_outerheader.jpg)
 
@@ -27,7 +27,7 @@ The size of the Message Transport uses only 20 bits of the first 4 bytes, while 
 
 ### Nonce Seed
 
-The nonce seed is a unique number used for every Message Transport that is sent, and serves to derive a nonce or initialization vector (IV) for encryption and decryption of the inner header and message data. During the initial phase of the [handshake](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Handshake), **before the primary symmetric session keys have been derived by both peers**, this number is also used to derive a "secret" that can be used to generate keys to encrypt/decrypt the inner header and message data. The purpose of this is to obfuscate the data and make it appear to be random in order to make traffic analysis more difficult. As soon as the primary symmetric session keys have been derived during the handshake, they are used to encrypt the inner header and message data.
+The nonce seed is a unique number used for every Message Transport that is sent, and serves to derive a nonce or initialization vector (IV) for encryption and decryption of the inner header and message data. During the initial phase of the [handshake](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Handshake), **before the primary symmetric session keys have been derived by both peers**, this number is also used to derive a "secret" that can be used to generate keys to "encrypt/decrypt" the inner header and message data. The purpose of this is to obfuscate the data and make it appear to be random in order to make traffic analysis more difficult. As soon as the primary symmetric session keys have been derived during the handshake, they are used to encrypt the inner header and message data.
 
 ### Message Authentication Code (HMAC)
 
