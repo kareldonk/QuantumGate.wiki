@@ -14,7 +14,7 @@ Unless a [Global Shared Secret](https://github.com/kareldonk/QuantumGate/wiki/Qu
 
 ## Primary Key Exchange
 
-Depending on the chosen primary [`AsymmetricAlgorithm`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms), [ephemeral](https://en.wikipedia.org/wiki/Ephemeral_key) public key(s) is/are exchanged in order to arrive at a shared secret. 
+Depending on the chosen primary [asymmetric algorithm](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms), [ephemeral](https://en.wikipedia.org/wiki/Ephemeral_key) public key(s) is/are exchanged in order to arrive at a shared secret. 
 
 Note that up to this point, _unless a Global Shared Secret was used_, an eavesdropper would be able to read communications between the peers, including the exchanged public key(s). 
 
@@ -24,7 +24,7 @@ Refer to the [Key Exchange page](https://github.com/kareldonk/QuantumGate/wiki/Q
 
 ## Secondary Key Exchange
 
-Depending on the chosen secondary [`AsymmetricAlgorithm`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms), [ephemeral](https://en.wikipedia.org/wiki/Ephemeral_key) public key(s) is/are exchanged in order to arrive at a secondary shared secret. 
+Depending on the chosen secondary [asymmetric algorithm](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms), [ephemeral](https://en.wikipedia.org/wiki/Ephemeral_key) public key(s) is/are exchanged in order to arrive at a secondary shared secret. 
 
 Note that unless an eavesdropper was able to break the asymmetric algorithm used during the primary key exchange, they won't know the public keys being exchanged during this phase because of the encryption using the primary symmetric session keys.
 
