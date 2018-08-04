@@ -53,11 +53,19 @@ Below is a listing of the types used in the QuantumGate API.
 
 ***
 
-### [`QuantumGate::AsymmetricAlgorithm`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms)
+### [`QuantumGate::Algorithm::Asymmetric`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms)
 
 ***
 
-### [`QuantumGate::CompressionAlgorithm `](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms)
+### [`QuantumGate::Algorithm::Compression`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms)
+
+***
+
+### [`QuantumGate::Algorithm::Hash`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms)
+
+***
+
+### [`QuantumGate::Algorithm::Symmetric`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms)
 
 ***
 
@@ -80,10 +88,6 @@ Below is a listing of the types used in the QuantumGate API.
 | `QuantumGate::Console::Verbosity::Normal` | Errors, warnings and system messages are displayed. |
 | `QuantumGate::Console::Verbosity::Verbose` | Errors, warnings, system and info messages are displayed. |
 | `QuantumGate::Console::Verbosity::Debug` | Errors, warnings, system, info and debug messages are displayed. |
-
-***
-
-### [`QuantumGate::HashingAlgorithm`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms)
 
 ***
 
@@ -163,10 +167,6 @@ Below is a listing of the types used in the QuantumGate API.
 | `QuantumGate::ResultCode::ExtenderModuleAlreadyPresent` |
 | `QuantumGate::ResultCode::ExtenderModuleLoadFailure` |
 | `QuantumGate::ResultCode::ExtenderModuleNotFound` |
-
-***
-
-### [`QuantumGate::SymmetricAlgorithm`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms)
 
 ***
 
