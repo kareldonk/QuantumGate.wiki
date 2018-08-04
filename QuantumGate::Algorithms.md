@@ -5,11 +5,11 @@
 ```cpp
 struct Algorithms
 {
-    std::set<HashingAlgorithm> HashingAlgorithms;
-    std::set<AsymmetricAlgorithm> PrimaryAsymmetricAlgorithms;
-    std::set<AsymmetricAlgorithm> SecondaryAsymmetricAlgorithms;
-    std::set<SymmetricAlgorithm> SymmetricAlgorithms;
-    std::set<CompressionAlgorithm> CompressionAlgorithms;
+    std::set<Algorithm::Hash> Hash;
+    std::set<Algorithm::Asymmetric> PrimaryAsymmetric;
+    std::set<Algorithm::Asymmetric> SecondaryAsymmetric;
+    std::set<Algorithm::Symmetric> Symmetric;
+    std::set<Algorithm::Compression> Compression;
 };
 ```
 
@@ -17,31 +17,8 @@ struct Algorithms
 
 | Name | Description |
 | --- | --- |
-| `HashingAlgorithms` | A collection of hashing algorithms. |
-| `PrimaryAsymmetricAlgorithms` | A collection of asymmetric algorithms used during the primary key exchange phase of the connection handhake. |
-| `SecondaryAsymmetricAlgorithms` | A collection of asymmetric algorithms used during the secondary key exchange phase of the connection handshake. |
-| `SymmetricAlgorithms` | A collection of symmetric algorithms. |
-| `CompressionAlgorithms` | A collection of compression algorithms. |
-
-### Example
-
-```cpp
-
-QuantumGate::Algorithms algs;
-algs.HashingAlgorithms = {
-   QuantumGate::HashingAlgorithm::BLAKE2B512
-};
-algs.PrimaryAsymmetricAlgorithms = {
-   QuantumGate::AsymmetricAlgorithm::ECDH_X25519
-   QuantumGate::AsymmetricAlgorithm::ECDH_X448
-};
-algs.SecondaryAsymmetricAlgorithms = {
-   QuantumGate::AsymmetricAlgorithm::KEM_NTRUPRIME
-};
-algs.SymmetricAlgorithms = {
-   QuantumGate::SymmetricAlgorithm::CHACHA20_POLY1305
-};
-algs.CompressionAlgorithms = {
-   QuantumGate::CompressionAlgorithm::ZSTANDARD
-};
-```
+| `Hash` | A collection of hashing algorithms. |
+| `PrimaryAsymmetric` | A collection of asymmetric algorithms used during the primary key exchange phase of the connection handhake. |
+| `SecondaryAsymmetric` | A collection of asymmetric algorithms used during the secondary key exchange phase of the connection handshake. |
+| `Symmetric` | A collection of symmetric algorithms. |
+| `Compression` | A collection of compression algorithms. |
