@@ -2,10 +2,10 @@ The following algorithms are supported by QuantumGate. Please note that **suppor
 
 ## Hashing algorithms
 
-Hashing algorithms can be specified using the `QuantumGate::HashingAlgorithm` `enum` definition.
+Hashing algorithms can be specified using the `QuantumGate::Algorithm::Hash` `enum` definition.
 
 ```cpp
-enum class HashingAlgorithm : UInt16
+enum class Hash : UInt16
 {
     Unknown = 0,
     SHA256 = 100,
@@ -27,10 +27,10 @@ enum class HashingAlgorithm : UInt16
 
 ## Asymmetric algorithms
 
-Asymmetric algorithms can be specified using the `QuantumGate::AsymmetricAlgorithm` `enum` definition.
+Asymmetric algorithms can be specified using the `QuantumGate::Algorithm::Asymmetric` `enum` definition.
 
 ```cpp
-enum class AsymmetricAlgorithm : UInt16
+enum class Asymmetric : UInt16
 {
     Unknown = 0,
     ECDH_SECP521R1 = 100,
@@ -60,10 +60,10 @@ enum class AsymmetricAlgorithm : UInt16
 
 ## Symmetric algorithms
 
-Symmetric algorithms can be specified using the `QuantumGate::SymmetricAlgorithm` `enum` definition.
+Symmetric algorithms can be specified using the `QuantumGate::Algorithm::Symmetric` `enum` definition.
 
 ```cpp
-enum class SymmetricAlgorithm : UInt16
+enum class Symmetric : UInt16
 {
     Unknown = 0,
     AES256_GCM = 100,
@@ -81,10 +81,10 @@ enum class SymmetricAlgorithm : UInt16
 
 ## Compression algorithms
 
-Compression algorithms can be specified using the `QuantumGate::CompressionAlgorithm` `enum` definition.
+Compression algorithms can be specified using the `QuantumGate::Algorithm::Compression` `enum` definition.
 
 ```cpp
-enum class CompressionAlgorithm : UInt16
+enum class Compression : UInt16
 {
     Unknown = 0,
     DEFLATE = 100,
