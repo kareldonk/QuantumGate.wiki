@@ -44,7 +44,7 @@ Because peers can serve multiple relayed connections over the same normal connec
 
 The source and destination endpoints of a relayed connection are displayed in the following format: [IP Address]:[TCP Port Number]:[Relay Port Number], e.g. `192.168.1.10:999:748383123929`.
 
-## Example
+## Example 1
 
 To give you an idea of how a relayed connection is established here's an example.
 
@@ -78,3 +78,40 @@ As mentioned above, the peers A, B, C and D are able to handle additional relaye
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/relay_abcdef.jpg)
 
 Note that the normal connection between peers B and C is servicing 3 relayed connections simultaneously, while the normal connection between peers C and D is servicing 2 relayed connections simultaneously. And this is in addition to any private communications between peers B and C and between peers C and D.
+
+## Example 2
+
+In the first example above you'll note that the peers B and C both know the final destination (D) of the relay connection that A is trying to establish. But what if we don't want all the peers in between to know the final destination, and only know the address of the peer they are directly communicating with? That's also possible with QuantumGate, and is similar to the ["incremental or telescoping path-building" in TOR](https://svn.torproject.org/svn/projects/design-paper/tor-design.html).
+
+Here is how that works:
+
+![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/relay_abcde.jpg)
+
+| Peer | Action |
+|---|---|
+| **A** | Wants to connect to peer E via a 4 hop relay. It looks to see if it's connected to any peers and if so randomly selects one of the connections. If there are no existing connections, it will first have to connect to another peer and then select it. We'll refer to the selected peer as B. When the normal connection to B is established, it sends a request to B to establish a relayed connection to C over an additional hop. |
+| **B** | Receives the request from A and establishes a connection directly to C. If B was coincidentally already connected to C, that connection is used. It then sends C a request to establish a relayed connection. |
+| **C** | Receives the request from B, and if its local configuration allows it, tells B that it accepts the request. |
+| **B** | Tells A that the request was accepted. |
+| **A** | Begins the handshake with C and establishes the first relayed connection (yellow) to C. After the handshake is completed, A sends a request to C to establish a relayed connection to D over an additional hop. |
+| **C** | Receives the request from A and establishes a connection directly to D. If C was coincidentally already connected to D, that connection is used. It then sends D a request to establish a relayed connection. |
+| **D** | Receives the request from C, and if its local configuration allows it, tells C that it accepts the request. |
+| **C** | Tells A that the request was accepted. |
+| **A** | Begins the handshake with D and establishes the second relayed connection (blue) to D. After the handshake is completed, A sends a request to D to establish a relayed connection to E over an additional hop. |
+| **D** | Receives the request from A and establishes a connection directly to E. If D was coincidentally already connected to E, that connection is used. It then sends E a request to establish a relayed connection. |
+| **E** | Receives the request from D, and if its local configuration allows it, tells D that it accepts the request. |
+| **D** | Tells A that the request was accepted. |
+| **A** | Begins the handshake with E and establishes the third relayed connection (red) to E. |
+
+A few things to note:
+
+- Note that in this case, B only knows that A is communicating with C and it doesn't know the final destination.
+- C also doesn't know the final destination, and only knows that A is communicating through B with D.
+- D only knows that A is communicating with E through C.
+- E only knows that it's communicating with A through D.
+- The amount of processing required is a bit more compared to the first example above because:
+    - A has to apply 4 levels of encryption to data that it sends to E instead of just 2 in the first example.
+    - C has to apply 2 levels of encryption to data that it forwards from D to B, instead of just 1 in the first example.
+    - D has to apply 2 levels of encryption to data that it forwards from E to C.
+
+So while you gain some more privacy in this second example, you deal with some additional complexity and processing overhead which could cause additional latency. This is a trade-off you'll have to make depending on your situation.
