@@ -109,6 +109,7 @@ A few things to note:
 - C also doesn't know the final destination, and only knows that A is communicating through B with D.
 - D only knows that A is communicating with E through C.
 - E only knows that it's communicating with A through D.
+- It can take a bit longer to establish the relay to the final destination because of the additional relayed connections being established in between.  
 - The amount of processing required is a bit more compared to the first example above because:
     - A has to apply 4 levels of encryption to data that it sends to E instead of just 2 in the first example.
     - C has to apply 2 levels of encryption to data that it forwards from D to B, instead of just 1 in the first example.
