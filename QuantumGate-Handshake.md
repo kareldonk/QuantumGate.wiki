@@ -64,4 +64,4 @@ Communications by extenders running on both peers is [multiplexed](https://en.wi
 
 The symmetric session keys derived during the above described Secondary Key Exchange phase are periodically updated using the [key update](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Key-Update) procedure during the lifetime of the connection.
 
-It's important to note that each extender may implement its own handshake which can be initiated once it gets notification of a peer having been connected. Such a handshake may involve another layer of encryption and/or authentication. However, this is not required by QuantumGate.
+It's important to note that each extender may **additionally** implement its own handshake which can be initiated once it gets notification of a peer having been connected. Such a handshake may involve another layer of encryption and/or authentication. However, this is not required by QuantumGate.
