@@ -16,7 +16,7 @@ The key update procedure can be divided into 3 phases which are discussed in mor
 
 Depending on the chosen primary [asymmetric algorithm](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms), [ephemeral](https://en.wikipedia.org/wiki/Ephemeral_key) public key(s) is/are exchanged in order to arrive at a shared secret. 
 
-Once the peers have used the exchanged public key(s) to arrive at a primary shared secret, primary symmetric session keys are derived from the primary shared secret (combined with the Global Shared Secret if used), and **the peers begin encrypting communications from this point on using those keys.**
+Once the peers have used the exchanged public key(s) to arrive at a primary shared secret, primary symmetric session keys are derived from the primary shared secret (combined with the [Global Shared Secret](https://github.com/kareldonk/QuantumGate/wiki/Global-Shared-Secret) if used), and **the peers begin encrypting communications from this point on using those keys.**
 
 Refer to the [Key Exchange page](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Key-Exchange) for more details about what happens during a key exchange.
 
