@@ -46,7 +46,7 @@ During this phase peers will identify and authenticate each other. This is only 
 
 Even if this is not required, **authenticating a connection to a peer gives much more confidence that the connection is secure**, and these connections may be preferred above other connections where the peers were not authenticated. For two peers to authenticate each other, they will need to know each other's [`PeerUUID`s](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) (Universally Unique Identifier) and associated public keys in advance, and those will need to have been added via the `AddPeer` member function of the [Access Manager](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager).
 
-To authenticate each other, peers share each other's `PeerUUID`s and a unique Session ID for each peer, signed by private keys which are associated with their `PeerUUID`s. They use each other's public keys associated with their `PeerUUID`s to verify the signatures. Once that is done successfully, the peers have identified and authenticated each other.
+To authenticate each other, peers share each other's `PeerUUID`s and a unique Session ID for each peer. These get combined with the primary and secondary shared secret derived from the previous key exchange phases, and are signed by the private keys which are associated with their `PeerUUID`s. They use each other's public keys associated with their `PeerUUID`s to verify the signatures. Once that is done successfully, the peers have identified and authenticated each other.
 
 It's possible for only one peer to authenticate itself to the other if the peer itself doesn't require authentication.
 
