@@ -31,7 +31,7 @@ struct PeerDetails
 | `ConnectionType` | The connection type. See [QuantumGate Types](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more information. |
 | `IsAuthenticated` | Indicates whether the peer is authenticated. |
 | `IsRelayed` | Indicates whether the connection to the peer is relayed. |
-| `IsUsingGlobalSharedSecret` | Indicates whether the connection to the peer is using a global shared secret. |
+| `IsUsingGlobalSharedSecret` | Indicates whether the connection to the peer is using a [global shared secret](https://github.com/kareldonk/QuantumGate/wiki/Global-Shared-Secret). |
 | `LocalIPEndpoint` | The local endpoint of the peer. |
 | `PeerIPEndpoint` | The remote endpoint of the peer. |
 | `PeerProtocolVersion` | The QuantumGate protocol version of the peer. |
