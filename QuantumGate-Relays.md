@@ -1,5 +1,7 @@
 QuantumGate supports relayed connections between instances (nodes or peers) on the network. Relayed connections offer advantages and disadvantages. Some of the advantages of relayed connections are increased privacy and the possibility to evade restrictions (such as censorship and traffic analysis/shaping). A disadvantage is the decrease in efficiency, having to do with more bandwidth and processing overhead.
 
+A relayed connection uses the exact same communications protocol as a normal connection. All the data being sent and received is simply encapsulated and tunneled through another connection. Basically the [Message Transport](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Message-Transport) data that would normally be sent over the wire becomes the data in a [Message](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Message) which gets added to another Message Transport, comparable in concept to a [Russian Matryoshka doll](https://en.wikipedia.org/wiki/Matryoshka_doll).
+
 **When building your own applications** using the QuantumGate library and API, you can choose to enable or disable the relay functionality via the [Startup Parameters](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::StartupParameters) and member functions of the [Local](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local) instance. The relay functionality is disabled by default.
 
 Relayed connections to other peers can be made over a variable number of hops, starting with just a single hop.
@@ -109,9 +111,9 @@ A few things to note:
 - C also doesn't know the final destination, and only knows that A is communicating through B with D.
 - D only knows that A is communicating with E through C.
 - E only knows that it's communicating with A through D.
-- It can take a bit longer to establish the relay to the final destination because of the additional relayed connections being established in between.  
-- The amount of processing required is a bit more compared to the first example above because:
-    - A has to apply 4 levels of encryption to data that it sends to E instead of just 2 in the first example.
+- It can take a bit longer to establish the relay to the final destination because of the additional relayed connections being established in between. Each of those connections will have to go through a complete handshake. 
+- The amount of processing required is a fair bit more compared to the first example above because:
+    - A has to apply 4 levels of encryption (one for each connection) to data that it sends to E instead of just 2 in the first example. The 3 additional connections, apart from the final relay connection to E, add processing and data overhead which can add up depending on the settings used.
     - C has to apply 2 levels of encryption to data that it forwards from D to B, instead of just 1 in the first example.
     - D has to apply 2 levels of encryption to data that it forwards from E to C.
 
