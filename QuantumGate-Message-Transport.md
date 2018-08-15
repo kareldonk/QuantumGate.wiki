@@ -27,7 +27,7 @@ The size of the Message Transport uses only 20 bits of the first 4 bytes, while 
 
 ### Nonce Seed
 
-The nonce seed is a unique number used for every Message Transport that is sent, and serves to derive a nonce or initialization vector (IV) for encryption and decryption of the inner header and message data. During the initial phase of the [handshake](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Handshake), **before the primary symmetric session keys have been derived by both peers**, this number is also used to derive a "secret" that can be used to generate keys to "encrypt/decrypt" the inner header and message data. The purpose of this is to obfuscate the data and make it appear to be random in order to make traffic analysis more difficult. As soon as the primary symmetric session keys have been derived during the handshake, they are used to encrypt the inner header and message data.
+The nonce seed is a random number used for every Message Transport that is sent, and serves to derive a nonce or initialization vector (IV) for encryption and decryption of the inner header and message data. If a [global shared secret](https://github.com/kareldonk/QuantumGate/wiki/Global-Shared-Secret) **is not being used**, then during the initial phase of the [handshake](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Handshake), **before the primary symmetric session keys have been derived by both peers**, this number is also used to derive a "secret" that can be used to generate keys to "encrypt/decrypt" the inner header and message data. The purpose of this is to obfuscate the data and make it appear to be random in order to make traffic analysis more difficult. As soon as the primary symmetric session keys have been derived during the handshake, they are used to encrypt the inner header and message data. If a [global shared secret](https://github.com/kareldonk/QuantumGate/wiki/Global-Shared-Secret) is being used obfuscation isn't necessary because all communications are securely encrypted from the very beginning using symmetric keys derived from it.
 
 ### Message Authentication Code (HMAC)
 
@@ -41,7 +41,7 @@ The structure of the inner header of the Message Transport is as follows:
 
 ### Counter
 
-The counter is used as a sequence number (0-255) to assist in detecting when there's been tampering with communications between two peers and to prevent replay attacks. If messages have been dropped or added, peers will be able to detect this because they'll know which sequence number to expect next. The start of the sequence number is randomly chosen between 0 and 255 for every session between two peers, is increased with 1 with every Message Transport being sent, and when it reaches 255 it wraps back to 0.
+The counter is used as a sequence number (0-255) to assist in detecting when there's been tampering with communications between two peers and to prevent replay attacks. The start of the sequence number is randomly chosen between 0 and 255 for every session between two peers during the Session Init phase of the connection [handshake](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Handshake), is increased with 1 with every Message Transport being sent, and when it reaches 255 it wraps back to 0. If messages have been dropped or added, peers will be able to detect this because they'll know which sequence number to expect next.
 
 ### Time
 
