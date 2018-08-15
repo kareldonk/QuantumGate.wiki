@@ -12,6 +12,8 @@
 
 ## Developers
 
+- [Examples](https://github.com/kareldonk/QuantumGate/wiki/Examples)
+
 ### General
 - [Callbacks](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Callbacks)
 - [Extender Modules](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Extender-Modules)
