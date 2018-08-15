@@ -44,7 +44,7 @@ QuantumGate provides a few configurable options for padding data being sent over
 
 QuantumGate supports [relayed connections](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) and can route messages through a variable number of other (randomly chosen) nodes before reaching its destination. Relayed connections can even be established through (a combination of) other relayed connections. This helps to ensure that it will be very difficult to determine the original source and destination of information. Nodes pass along messages on the network without knowing exactly where it came from, and without knowing exactly where its final destination is. This leads to more privacy, and if desired, anonymity.‡
 
-![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/relay_abcdef.jpg)
+![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/relay_realitynsa.jpg)
 
 ### Routing Gateways
 
