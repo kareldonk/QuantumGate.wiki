@@ -38,7 +38,7 @@ Except for the initial phases of the connection [handshake](https://github.com/k
 
 ### Authentication
 
-QuantumGate provides two ways for authenticating peers. As part of the connection handshake, QuantumGate has an authentication phase where nodes can authenticate each other based on their peer UUIDs (Universally Unique Identifier) and associated public key. Secondly, QuantumGate also supports using a [Global Shared Secret](https://github.com/kareldonk/QuantumGate/wiki/Global-Shared-Secret) requiring connecting peers to know this secret before they can successfully connect to the local instance. These options can be used separately or together for best security.
+QuantumGate provides two ways for authenticating peers. As part of the connection [handshake](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Handshake), QuantumGate has an authentication phase where nodes can authenticate each other based on their peer UUIDs (Universally Unique Identifier) and associated public key. Secondly, QuantumGate also supports using a [Global Shared Secret](https://github.com/kareldonk/QuantumGate/wiki/Global-Shared-Secret) requiring connecting peers to know this secret before they can successfully connect to the local instance. These options can be used separately or together for best security.
 
 ### Padding and Cover Traffic
 
