@@ -18,6 +18,10 @@ The message type takes up 11 bits of the first 4 bytes. Based on the message typ
 
 The size of the data following the message header is stored in 21 bits of the first 4 bytes. 
 
+### Flags
+
+Several flags to indicate whether the message is compressed and whether it is a fragment of a larger message.
+
 ### Extender UUID
 
 Depending on the message type, an extender UUID (Universally Unique Identifier) can be included identifying the extender that sent the message data at the remote endpoint, and the extender that will need to process the data at the local endpoint.
