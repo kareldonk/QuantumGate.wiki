@@ -30,7 +30,7 @@ A QuantumGate node consists of the following main components:
 
 ### Compression
 
-By default QuantumGate compresses communications between nodes on the network. Developers of extenders can choose to disable compression when it makes more sense for their particular service (for example when the data that such an extender sends over the network is already compressed). 
+By default QuantumGate compresses communications between nodes on the network. Developers of extenders can choose to disable compression when it makes more sense for their particular service (for example when the data that such an extender sends over the network is already compressed, or, when speed is more important). 
 
 ### Encryption
 
