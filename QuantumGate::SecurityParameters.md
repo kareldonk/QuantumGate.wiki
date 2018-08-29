@@ -105,7 +105,9 @@ struct SecurityParameters
 | `Message::MinInternalRandomDataSize` | The minimum size in bytes of random data sent with each message. This is used for message padding in order to mask the actual length of a message. |
 | `Message::MaxInternalRandomDataSize` | The maximum size in bytes of random data sent with each message. This is used for message padding in order to mask the actual length of a message. |
 
-For every [message transport](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Message-Transport) sent, QuantumGate will add a prefix of random data, the size of which is randomly chosen between the specified minimum and maximum values. Also for every message transport sent, QuantumGate will add random data internally, the size of which is also randomly chosen between the specified minimum and maximum values. 
+For every [message transport](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Message-Transport) sent, QuantumGate will add a prefix of random data, the size of which is randomly chosen between the specified minimum and maximum values. However, there is a special case: when a [global shared secret](https://github.com/kareldonk/QuantumGate/wiki/Global-Shared-Secret) is being used, the first message transport being sent by both peers in a connection will always contain a prefix of random data, the length of which depends on the global shared secret being used.
+
+Also for every message transport sent, QuantumGate will add random data internally, the size of which is also randomly chosen between the specified minimum and maximum values. 
 
 #### Noise 
 
