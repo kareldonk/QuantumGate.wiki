@@ -13,7 +13,7 @@ The Message Transport can optionally be preceded by random data. The purpose of 
 - to make it difficult for eavesdroppers to know precisely where the outer header of the Message Transport begins, making it more difficult to read its contents and
 - to make traffic analysis more difficult because of the random data increasing the difficulty to recognize the protocol being used.
 
-The length of the random data is randomly chosen for every Message Transport being sent. Peers communicate the length of this data to each other through the inner header of the Message Transport for every following Message Transport that they send so that they know what to expect.
+The length of the random data is randomly chosen for every Message Transport being sent. Peers communicate the length of this data to each other through the inner header of the Message Transport for every following Message Transport that they send so that they know what to expect. When a [global shared secret](https://github.com/kareldonk/QuantumGate/wiki/Global-Shared-Secret) is being used, the first Message Transport being sent by both peers always contains random prefix data, the length of which depends on the global shared secret being used. Whether random prefix data is sent with following Message Transports depends on the security settings which can be configured through the [`QuantumGate::Local::SetSecurityLevel`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::SetSecurityLevel) function.
 
 ## Outer Header
 
