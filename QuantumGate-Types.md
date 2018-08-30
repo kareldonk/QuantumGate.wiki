@@ -1,4 +1,4 @@
-Below is a listing of the types used in the QuantumGate API.
+Below is a listing of the types used in the QuantumGate API. To work with these types in your project simply `#include` the `QuantumGate.h` file located in the `QuantumGateLib\API` subfolder.
 
 ## Classes
 
