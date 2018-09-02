@@ -11,7 +11,7 @@
 | [`GetErrorCategory`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::GetErrorCategory) | Returns the error category. |
 | [`GetErrorString`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::GetErrorString) | Returns a formatted string of the error code, error description and error category. |
 | [`HasValue`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::HasValue) | Returns whether the object holds a value. |
-| [`GetValue`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Value) | Returns a reference to the value. |
+| [`GetValue`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::GetValue) | Returns a reference to the value. |
 | `operator*`, `operator->` | Returns a reference or pointer to the value. |
 | [`Succeeded`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Succeeded) | Returns whether the operation succeeded or executes a lambda function. |
 | [`Failed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result::Failed) | Returns whether the operation failed or executes a lambda function. |
