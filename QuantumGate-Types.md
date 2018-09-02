@@ -159,6 +159,7 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | `QuantumGate::ResultCode::PeerAlreadyExists` |
 | `QuantumGate::ResultCode::AddressInvalid` |
 | `QuantumGate::ResultCode::AddressMaskInvalid` |
+| `QuantumGate::ResultCode::AddressNotFound` |
 | `QuantumGate::ResultCode::ExtenderNotFound` |
 | `QuantumGate::ResultCode::ExtenderAlreadyPresent` |
 | `QuantumGate::ResultCode::ExtenderObjectDifferent` |
