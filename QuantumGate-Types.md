@@ -33,6 +33,7 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | [`QuantumGate::ConnectParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ConnectParameters) | Contains parameters used to connect to another peer. |
 | [`QuantumGate::EthernetInterface`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::EthernetInterface) | Contains details about an Ethernet interface. |
 | [`QuantumGate::IPFilter`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPFilter) | Contains details about an IP filter used to configure access. |
+| [`QuantumGate::IPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPReputation) | Contains details about the reputation of an IP address. |
 | [`QuantumGate::IPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPSubnetLimit) | Contains details about an IP subnet limit used to configure access. |
 | [`QuantumGate::PeerAccessSettings`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerAccessSettings) | Contains access settings for a peer. |
 | [`QuantumGate::PeerDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerDetails) | Contains details about a peer. |
