@@ -3,8 +3,8 @@ Returns a reference to the value. This function doesn't first check if there is 
 ### Signature
 
 ```cpp
-T& Value() noexcept;
-const T& Value() const noexcept;
+T& GetValue() noexcept;
+const T& GetValue() const noexcept;
 ```
 
 ### Return values
