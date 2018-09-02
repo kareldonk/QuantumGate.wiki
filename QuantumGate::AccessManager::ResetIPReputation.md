@@ -4,6 +4,8 @@ Resets the reputation score for an IP address to the maximum positive value (`Qu
 
 ```cpp
 Result<> ResetIPReputation(const String& ip) noexcept;
+```
+```cpp
 Result<> ResetIPReputation(const IPAddress& ip) noexcept;
 ```
 
