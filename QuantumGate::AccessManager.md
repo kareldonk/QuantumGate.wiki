@@ -28,6 +28,15 @@ QuantumGate::Local::GetAccessManager`](https://github.com/kareldonk/QuantumGate/
 | [`RemoveIPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::RemoveIPSubnetLimit) | Removes an IP subnet limit from the instance. |
 | [`GetAllIPSubnetLimits`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::GetAllIPSubnetLimits) | Returns a collection of all IP subnet limits on the instance. |
 
+#### IP Reputations
+
+| Name | Description |
+| --- | --- |
+| [`SetIPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::SetIPReputation) | Sets the reputation details for an IP address. |
+| [`ResetIPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::ResetIPReputation) | Resets the reputation for an IP address to the maximum positive score. |
+| [`ResetAllIPReputations`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::ResetAllIPReputations) | Resets the reputations of all IP addresses to the maximum positive score. |
+| [`GetAllIPReputations`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::GetAllIPReputations) | Returns a collection of all IP reputations. |
+
 #### Peers
 
 | Name | Description |
