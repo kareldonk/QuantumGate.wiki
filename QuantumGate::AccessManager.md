@@ -30,6 +30,8 @@ QuantumGate::Local::GetAccessManager`](https://github.com/kareldonk/QuantumGate/
 
 #### IP Reputations
 
+QuantumGate automatically adds IP addresses and maintains their reputation as soon as a peer connects to the local instance. Use these functions to add, set and retrieve reputations for IP addresses.
+
 | Name | Description |
 | --- | --- |
 | [`SetIPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::SetIPReputation) | Sets the reputation details for an IP address. |
