@@ -1,4 +1,4 @@
-Sets the reputation details for an IP address.
+Sets the reputation details for an IP address. If the reputation for the IP address is not (yet) being maintained by the local instance, it gets added. If the local instance was already maintaining the reputation of the IP address, the reputation gets updated. QuantumGate automatically adds IP addresses and maintains their reputation as soon as a peer connects to the local instance.
 
 ### Signature
 
