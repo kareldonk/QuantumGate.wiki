@@ -7,7 +7,7 @@ constexpr const bool Failed() const noexcept;
 ```
 ```cpp
 template<typename F>
-void Failed(F&& function) const noexcept;
+void Failed(F&& function) const;
 ```
 
 ### Parameters
