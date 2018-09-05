@@ -8,12 +8,6 @@ T& GetValue() noexcept;
 ```cpp
 const T& GetValue() const noexcept;
 ```
-```cpp
-T&& GetValue() noexcept;
-```
-```cpp
-const T&& GetValue() const noexcept;
-```
 
 ### Return values
 
