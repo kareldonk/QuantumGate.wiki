@@ -4,7 +4,15 @@ Returns a reference to the value. This function doesn't first check if there is 
 
 ```cpp
 T& GetValue() noexcept;
+```
+```cpp
 const T& GetValue() const noexcept;
+```
+```cpp
+T&& GetValue() noexcept;
+```
+```cpp
+const T&& GetValue() const noexcept;
 ```
 
 ### Return values
