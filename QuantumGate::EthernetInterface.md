@@ -9,7 +9,7 @@ struct EthernetInterface
     String Description;
     String MACAddress;
     bool Operational{ false };
-    std::vector<IPAddress> IPAdresses;
+    std::vector<IPAddress> IPAddresses;
 };
 ```
 
@@ -21,4 +21,4 @@ struct EthernetInterface
 | `Description` | A description of the interface. |
 | `MACAddress` | The MAC address of the interface. |
 | `Operational` | Indicates whether the interface is operational or not. |
-| `IPAdresses` | A collection of IP addresses assigned to the interface. |
+| `IPAddresses` | A collection of IP addresses assigned to the interface. |
