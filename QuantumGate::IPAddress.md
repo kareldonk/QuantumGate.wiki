@@ -13,6 +13,7 @@
 | `operator<<` | Outputs the `IPAddress` to the stream. |
 | [`TryParse`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::TryParse) | Attempts to parse an IP address from a string. |
 | [`TryParseMask`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::TryParseMask) | Attempts to parse an IP address mask from a string. |
+| [`CreateMask`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::CreateMask) | Creates an IP address mask given the CIDR leading bits. |
 | [`AnyIPv4`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::AnyIPv4) | Returns the IPv4 any address. |
 | [`AnyIPv6`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::AnyIPv6) | Returns the IPv6 any address. |
 | [`LoopbackIPv4`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::LoopbackIPv4) | Returns the IPv4 loopback address. |
