@@ -17,4 +17,3 @@
 | [`AnyIPv6`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::AnyIPv6) | Returns the IPv6 any address. |
 | [`LoopbackIPv4`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::LoopbackIPv4) | Returns the IPv4 loopback address. |
 | [`LoopbackIPv6`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::LoopbackIPv6) | Returns the IPv6 loopback address. |
-| [`Broadcast`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::Broadcast) | Returns the IPv4 broadcast address. |
