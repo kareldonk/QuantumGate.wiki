@@ -6,7 +6,7 @@ Constructs a `QuantumGate::IPAddress` object.
 constexpr IPAddress() noexcept;
 ```
 ```cpp
-constexpr IPAddress(const String& ipaddr_str);
+IPAddress(const String& ipaddr_str);
 ```
 ```cpp
 constexpr IPAddress(const sockaddr_storage* saddr);
