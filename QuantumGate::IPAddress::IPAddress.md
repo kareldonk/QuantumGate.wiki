@@ -3,19 +3,19 @@ Constructs a `QuantumGate::IPAddress` object.
 ### Signature
 
 ```cpp
-IPAddress() noexcept;
+constexpr IPAddress() noexcept;
 ```
 ```cpp
-IPAddress(const String& ipaddr_str);
+constexpr IPAddress(const String& ipaddr_str);
 ```
 ```cpp
-IPAddress(const sockaddr_storage* saddr);
+constexpr IPAddress(const sockaddr_storage* saddr);
 ```
 ```cpp
-IPAddress(const sockaddr* saddr);
+constexpr IPAddress(const sockaddr* saddr);
 ```
 ```cpp
-IPAddress(const BinaryIPAddress& bin_ipaddr);
+constexpr IPAddress(const BinaryIPAddress& bin_ipaddr);
 ```
 
 ### Parameters
