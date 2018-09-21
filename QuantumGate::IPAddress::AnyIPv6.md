@@ -3,7 +3,7 @@ Returns the IPv6 any address.
 ### Signature
 
 ```cpp
-static const IPAddress AnyIPv6() noexcept;
+static constexpr const IPAddress AnyIPv6() noexcept;
 ```
 
 ### Return values
