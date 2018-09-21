@@ -3,7 +3,7 @@ Returns the IPv4 loopback address.
 ### Signature
 
 ```cpp
-static const IPAddress LoopbackIPv4() noexcept;
+static constexpr const IPAddress LoopbackIPv4() noexcept;
 ```
 
 ### Return values
