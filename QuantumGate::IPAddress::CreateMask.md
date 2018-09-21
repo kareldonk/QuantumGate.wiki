@@ -3,8 +3,8 @@ Creates an IP address mask given the CIDR leading bits.
 ### Signature
 
 ```cpp
-static const bool CreateMask(const IPAddressFamily af,
-    UInt8 cidr_lbits, IPAddress& ipaddr) noexcept;
+static constexpr const bool CreateMask(const IPAddressFamily af,
+    UInt8 cidr_lbits, IPAddress& ipmask) noexcept;
 ```
 
 ### Parameters
@@ -13,7 +13,7 @@ static const bool CreateMask(const IPAddressFamily af,
 | --- | --- |
 | `af` | The address family. See [`QuantumGate::IPAddressFamily `](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more details. |
 | `cidr_lbits` | The number of CIDR leading bits in the mask. |
-| `ipaddr` | A [`QuantumGate::IPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress) object to store the mask in. |
+| `ipmask` | A [`QuantumGate::IPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress) object to store the mask in. |
 
 ### Return values
 
