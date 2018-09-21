@@ -17,4 +17,4 @@ static constexpr const bool CreateMask(const IPAddressFamily af,
 
 ### Return values
 
-Returns `true` if the operation succeeded, otherwise `false`. Upon successful completion the mask will be stored in the `ipaddr` parameter.
+Returns `true` if the operation succeeded, otherwise `false`. Upon successful completion the mask will be stored in the `ipmask` parameter.
