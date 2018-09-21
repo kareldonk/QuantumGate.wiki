@@ -6,13 +6,18 @@
 struct BinaryIPAddress
 {
     IPAddressFamily AddressFamily{ IPAddressFamily::Unknown };
-
     union
     {
-        Byte Bytes[16];
+        Byte Bytes[16]
+        {
+            Byte{ 0 }, Byte{ 0 }, Byte{ 0 }, Byte{ 0 },
+            Byte{ 0 }, Byte{ 0 }, Byte{ 0 }, Byte{ 0 },
+            Byte{ 0 }, Byte{ 0 }, Byte{ 0 }, Byte{ 0 },
+            Byte{ 0 }, Byte{ 0 }, Byte{ 0 }, Byte{ 0 }
+        };
         UInt16 UInt16s[8];
         UInt32 UInt32s[4];
-        UInt64 UInt64s[2]{ 0, 0 };
+        UInt64 UInt64s[2];
     }
 };
 ```
