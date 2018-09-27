@@ -19,9 +19,11 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | `QuantumGate::PeerUUID` | A typedef for `QuantumGate::UUID`. |
 | [`QuantumGate::ProtectedBuffer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer) | Represents a buffer of sensitive data and uses a special memory allocator which locks memory and prevents it from being swapped to disk, while also erasing memory after being used. |
 | [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) | Represents a return value from a function or operation.  |
+| `QuantumGate::Set` | A typedef for `std::set`. |
 | `QuantumGate::String` | A typedef for `std::wstring`. |
 | `QuantumGate::StringView` | A typedef for `std::wstring_view`. |
 | [`QuantumGate::UUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::UUID) | Represents a Universally Unique Identifier on the QuantumGate network. |
+| `QuantumGate::Vector` | A typedef for `std::vector`. |
 
 ## Structs
 
