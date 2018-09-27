@@ -3,11 +3,11 @@ QuantumGate Extender Modules are special dynamic link libraries (DLLs) containin
 Apart from the extender class definitions, a QuantumGate Extender Module should also contain a special function that will get called by a [`QuantumGate::Local`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local) instance when the module gets loaded. The signature of that function is as follows:
 
 ```cpp
-QuantumGate::Result<std::vector<std::shared_ptr<QuantumGate::Extender>>>
+QuantumGate::Result<Vector<std::shared_ptr<QuantumGate::Extender>>>
     MakeQuantumGateExtenders();
 ```
 
-The function should return a `std::vector` collection of `std::shared_ptr`s to instances of `QuantumGate::Extender` objects. Once the function gets called, you are responsible for instantiating these extender objects, adding them to the collection and returning that collection. Upon failure a `std::error_code` can be returned indicating failure.
+The function should return a `QuantumGate::Vector` collection of `std::shared_ptr`s to instances of `QuantumGate::Extender` objects. Once the function gets called, you are responsible for instantiating these extender objects, adding them to the collection and returning that collection. Upon failure a `std::error_code` can be returned indicating failure.
 
 The `MakeQuantumGateExtenders` function should be exported from the module file, for example, by using a `.def` file when linking. If this function isn't exported, the QuantumGate instance will fail to load the extenders from the module.
 
