@@ -5,11 +5,11 @@
 ```cpp
 struct Algorithms
 {
-    std::set<Algorithm::Hash> Hash;
-    std::set<Algorithm::Asymmetric> PrimaryAsymmetric;
-    std::set<Algorithm::Asymmetric> SecondaryAsymmetric;
-    std::set<Algorithm::Symmetric> Symmetric;
-    std::set<Algorithm::Compression> Compression;
+    Set<Algorithm::Hash> Hash;
+    Set<Algorithm::Asymmetric> PrimaryAsymmetric;
+    Set<Algorithm::Asymmetric> SecondaryAsymmetric;
+    Set<Algorithm::Symmetric> Symmetric;
+    Set<Algorithm::Compression> Compression;
 };
 ```
 
