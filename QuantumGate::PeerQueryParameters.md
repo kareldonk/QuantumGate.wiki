@@ -33,7 +33,7 @@ struct PeerQueryParameters
                NoneOf, AllOf, OneOf
           };
 
-          std::set<ExtenderUUID> UUIDs;
+          Set<ExtenderUUID> UUIDs;
           IncludeOption Include{ IncludeOptions::NoneOf };
      } Extenders;
 };
