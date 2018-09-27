@@ -3,7 +3,7 @@ Returns a collection of peers on the instance based on custom criteria.
 ### Signature
 
 ```cpp
-Result<std::vector<PeerLUID>>
+Result<Vector<PeerLUID>>
     QueryPeers(const PeerQueryParameters& params) const noexcept;
 ```
 
@@ -15,7 +15,7 @@ Result<std::vector<PeerLUID>>
 
 ### Return values
 
-Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object containing, upon successful completion, a `std::vector` collection of `QuantumGate::PeerLUID`s of the peers that match the query parameters. The `QuantumGate::Result` object will equal one of the following `QuantumGate::ResultCode`s:
+Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) object containing, upon successful completion, a `QuantumGate::Vector` collection of `QuantumGate::PeerLUID`s of the peers that match the query parameters. The `QuantumGate::Result` object will equal one of the following `QuantumGate::ResultCode`s:
 
 | Value | Description |
 | --- | --- |
