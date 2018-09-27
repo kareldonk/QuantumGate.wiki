@@ -3,7 +3,7 @@ Returns a collection of all IP subnet limits on the instance.
 ### Signature
 
 ```cpp
-Result<std::vector<IPSubnetLimit>> GetAllIPSubnetLimits() const noexcept;
+Result<Vector<IPSubnetLimit>> GetAllIPSubnetLimits() const noexcept;
 ```
 
 ### Return values
@@ -15,4 +15,4 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. |
 
-Upon successful completion the result also contains a `std::vector` with a collection of `QuantumGate::IPSubnetLimit`s. See [`QuantumGate::IPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPSubnetLimit) for more details.
+Upon successful completion the result also contains a `QuantumGate::Vector` with a collection of `QuantumGate::IPSubnetLimit`s. See [`QuantumGate::IPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPSubnetLimit) for more details.
