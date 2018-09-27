@@ -9,7 +9,7 @@ struct EthernetInterface
     String Description;
     String MACAddress;
     bool Operational{ false };
-    std::vector<IPAddress> IPAddresses;
+    Vector<IPAddress> IPAddresses;
 };
 ```
 
