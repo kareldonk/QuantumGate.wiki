@@ -3,7 +3,7 @@ Preallocates memory for the buffer.
 ### Signature
 
 ```cpp
-constexpr void Preallocate(const Size size);
+void Preallocate(const Size size);
 ```
 
 ### Parameters
