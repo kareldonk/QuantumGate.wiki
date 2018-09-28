@@ -3,7 +3,7 @@ Returns the size of the data in the buffer in bytes.
 ### Signature
 
 ```cpp
-constexpr Size GetSize() const noexcept;
+Size GetSize() const noexcept;
 ```
 
 ### Return values
