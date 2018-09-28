@@ -3,16 +3,16 @@ Constructs a `QuantumGate::Buffer` object.
 ### Signature
 
 ```cpp
-constexpr Buffer() noexcept;
+Buffer() noexcept;
 ```
 ```cpp
-constexpr Buffer(VectorType&& buffer) noexcept;
+Buffer(VectorType&& buffer) noexcept;
 ```
 ```cpp
-constexpr Buffer(const Size size);
+Buffer(const Size size);
 ```
 ```cpp
-constexpr Buffer(const Byte* data, const Size data_size);
+Buffer(const Byte* data, const Size data_size);
 ```
 
 ### Parameters
