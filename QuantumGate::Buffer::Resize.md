@@ -3,7 +3,7 @@ Resizes the buffer. If the buffer gets larger more memory is allocated.
 ### Signature
 
 ```cpp
-constexpr void Resize(const Size new_size);
+void Resize(const Size new_size);
 ```
 
 ### Parameters
