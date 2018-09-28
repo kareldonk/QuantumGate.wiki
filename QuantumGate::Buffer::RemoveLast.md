@@ -3,7 +3,7 @@ Removes the last specified number of bytes from the buffer.
 ### Signature
 
 ```cpp
-constexpr void RemoveLast(const Size num) noexcept;
+void RemoveLast(const Size num) noexcept;
 ```
 
 ### Parameters
