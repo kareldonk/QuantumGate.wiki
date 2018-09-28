@@ -3,10 +3,10 @@ Returns a `QuantumGate::Byte` pointer to the data contained in the buffer. Enabl
 ### Signature
 
 ```cpp
-constexpr Byte* GetBytes() noexcept;
+Byte* GetBytes() noexcept;
 ```
 ```cpp
-constexpr const Byte* GetBytes() const noexcept;
+const Byte* GetBytes() const noexcept;
 ```
 
 ### Return values
