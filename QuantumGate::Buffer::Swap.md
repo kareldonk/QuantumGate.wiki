@@ -3,10 +3,10 @@ Swaps the contents of two buffer objects.
 ### Signature
 
 ```cpp
-constexpr void Swap(VectorType& other) noexcept;
+void Swap(VectorType& other) noexcept;
 ```
 ```cpp
-constexpr void Swap(Buffer& other) noexcept;
+void Swap(Buffer& other) noexcept;
 ```
 
 ### Parameters
