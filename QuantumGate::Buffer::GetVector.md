@@ -3,10 +3,10 @@ Returns a reference to the underlying `std::vector` object with the buffer data.
 ### Signature
 
 ```cpp
-constexpr VectorType& GetVector() noexcept;
+VectorType& GetVector() noexcept;
 ```
 ```cpp
-constexpr const VectorType& GetVector() const noexcept;
+const VectorType& GetVector() const noexcept;
 ```
 
 ### Return values
