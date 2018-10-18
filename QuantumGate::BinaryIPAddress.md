@@ -8,16 +8,10 @@ struct BinaryIPAddress
     BinaryIPAddress::Family AddressFamily{ BinaryIPAddress::Family::Unspecified};
     union
     {
-        Byte Bytes[16]
-        {
-            Byte{ 0 }, Byte{ 0 }, Byte{ 0 }, Byte{ 0 },
-            Byte{ 0 }, Byte{ 0 }, Byte{ 0 }, Byte{ 0 },
-            Byte{ 0 }, Byte{ 0 }, Byte{ 0 }, Byte{ 0 },
-            Byte{ 0 }, Byte{ 0 }, Byte{ 0 }, Byte{ 0 }
-        };
+        Byte Bytes[16];
         UInt16 UInt16s[8];
         UInt32 UInt32s[4];
-        UInt64 UInt64s[2];
+        UInt64 UInt64s[2]{ 0, 0 };
     }
 };
 ```
