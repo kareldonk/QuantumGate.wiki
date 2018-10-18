@@ -96,15 +96,6 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 
 ***
 
-### `QuantumGate::IPAddressFamily`
-| Value | Description |
-| --- | --- |
-| `QuantumGate::IPAddressFamily::Unknown` | Indicates an unknown address type. |
-| `QuantumGate::IPAddressFamily::IPv4` | Indicates an IP version 4 address. |
-| `QuantumGate::IPAddressFamily::IPv6` | Indicates an IP version 6 address. |
-
-***
-
 ### `QuantumGate::IPFilterType`
 | Value | Description |
 | --- | --- |
