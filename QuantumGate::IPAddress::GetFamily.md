@@ -3,9 +3,9 @@ Returns the address family.
 ### Signature
 
 ```cpp
-constexpr const IPAddressFamily GetFamily() const noexcept;
+constexpr const IPAddress::Family GetFamily() const noexcept;
 ```
 
 ### Return values
 
-Returns the IP address family as a [`QuantumGate::IPAddressFamily`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types).
+Returns the IP address family as a [`QuantumGate::IPAddress::Family`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types).
