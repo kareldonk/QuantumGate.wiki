@@ -5,7 +5,7 @@
 ```cpp
 struct IPFilter
 {
-    IPFilterID FilterID{ 0 };
+    IPFilterID ID{ 0 };
     IPFilterType Type{ IPFilterType::Blocked };
     IPAddress Address;
     IPAddress Mask;
@@ -16,7 +16,7 @@ struct IPFilter
 
 | Name | Description |
 | --- | --- |
-| `FilterID` | The ID of the filter. |
+| `ID` | The ID of the filter. |
 | `Type` | The type of the filter. See [`QuantumGate::IPFilterType`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more details. |
 | `Address` | The IP address. |
 | `Mask` | The address mask. |
