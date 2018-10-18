@@ -3,7 +3,7 @@ Attempts to parse an IP address mask from a string.
 ### Signature
 
 ```cpp
-static const bool TryParseMask(const IPAddressFamily af,
+static const bool TryParseMask(const IPAddress::Family af,
     const String& mask_str, IPAddress& ipmask) noexcept;
 ```
 
@@ -11,7 +11,7 @@ static const bool TryParseMask(const IPAddressFamily af,
 
 | Name | Description |
 | --- | --- |
-| `af` | The address family. See [`QuantumGate::IPAddressFamily `](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more details. |
+| `af` | The address family. See [`QuantumGate::IPAddress::Family `](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more details. |
 | `mask_str` | A [`QuantumGate::String`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) containing the IP address mask in string format. The mask can either be in IP address format (e.g. `"255.255.0.0"`) or just the CIDR leading bits (e.g. `"/24"`). |
 | `ipmask` | A [`QuantumGate::IPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress) object to store the mask in. |
 
