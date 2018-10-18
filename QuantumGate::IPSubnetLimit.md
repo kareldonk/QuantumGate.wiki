@@ -5,7 +5,7 @@
 ```cpp
 struct IPSubnetLimit
 {
-    IPAddressFamily AddressFamily{ IPAddressFamily::Unknown };
+    IPAddress::Family AddressFamily{ IPAddress::Family::Unknown };
     String CIDRLeadingBits;
     Size MaximumConnections{ 0 };
 };
@@ -15,6 +15,6 @@ struct IPSubnetLimit
 
 | Name | Description |
 | --- | --- |
-| `AddressFamily` | The address family of the subnet limit. See [`QuantumGate::IPAddressFamily `](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more details. |
+| `AddressFamily` | The address family of the subnet limit. See [`QuantumGate::IPAddress::Family`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more details. |
 | `CIDRLeadingBits` | The CIDR leading bits of the subnet. |
 | `MaximumConnections` | The maximum number of allowed connections. |
