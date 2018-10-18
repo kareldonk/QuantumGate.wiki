@@ -3,7 +3,7 @@ Adds an IP subnet limit to the instance. An IP subnet limit can be used to set a
 ### Signature
 
 ```cpp
-Result<> AddIPSubnetLimit(const IPAddressFamily af,
+Result<> AddIPSubnetLimit(const IPAddress::Family af,
                           const String& cidr_lbits,
                           const Size max_con) noexcept;
 ```
@@ -12,7 +12,7 @@ Result<> AddIPSubnetLimit(const IPAddressFamily af,
 
 | Name | Description |
 | --- | --- |
-| `af` | The address family for which to add the subnet limit. See [`QuantumGate::IPAddressFamily`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more details. |
+| `af` | The address family for which to add the subnet limit. See [`QuantumGate::IPAddress::Family`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more details. |
 | `cidr_lbits` | The CIDR leading bits to use for the subnet e.g. "/24". |
 | `max_con` | The maximum number of allowed connections. |
 
