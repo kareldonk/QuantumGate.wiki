@@ -5,7 +5,7 @@
 ```cpp
 struct BinaryIPAddress
 {
-    IPAddressFamily AddressFamily{ IPAddressFamily::Unknown };
+    BinaryIPAddress::Family AddressFamily{ BinaryIPAddress::Family::Unspecified};
     union
     {
         Byte Bytes[16]
@@ -26,7 +26,7 @@ struct BinaryIPAddress
 
 | Name | Description |
 | --- | --- |
-| `AddressFamily` | The address family. See [`QuantumGate::IPAddressFamily `](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more details. |
+| `AddressFamily` | The address family. See [`QuantumGate::IPAddress::Family `](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more details. |
 | `Bytes` | The bytes making up the IP address. |
 
 ### Member functions
