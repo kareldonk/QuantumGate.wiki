@@ -3,6 +3,9 @@ Sets the value of a UUID object from a given string.
 ### Signature
 
 ```cpp
+void Set(const WChar* uuid);
+```
+```cpp
 void Set(const String& uuid);
 ```
 
