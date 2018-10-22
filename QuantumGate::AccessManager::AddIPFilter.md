@@ -4,12 +4,17 @@ Adds an IP filter to the instance. An IP filter can be used to allow or block a 
 
 ```cpp
 Result<IPFilterID>
-    AddIPFilter(const String& ip_cidr,
+    AddIPFilter(const WChar* ip_cidr,
                 const IPFilterType type) noexcept;
 ```
 ```cpp
 Result<IPFilterID>
-    AddIPFilter(const String& ip, const String& mask,
+    AddIPFilter(const WChar* ip_str, const String& mask_str,
+                const IPFilterType type) noexcept;
+```
+```cpp
+Result<IPFilterID>
+    AddIPFilter(const String& ip_str, const String& mask_str,
                 const IPFilterType type) noexcept;
 ```
 ```cpp
@@ -23,8 +28,10 @@ Result<IPFilterID>
 | Name | Description |
 | --- | --- |
 | `ip_cidr` | A [`QuantumGate::String`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) containing the IP address and mask in CIDR notation e.g. "192.168.1.0/24". |
-| `ip` | A [`QuantumGate::String`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) or [`QuantumGate::IPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress) containing the IP address. |
-| `mask` | A [`QuantumGate::String`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) or [`QuantumGate::IPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress) containing the IP mask. The mask may be in IP address notation ("255.255.255.0") or CIDR notation ("/24"). |
+| `ip_str` | A [`QuantumGate::String`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) or pointer to [`QuantumGate::WChar`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) string containing the IP address. |
+| `ip` | A [`QuantumGate::IPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress) containing the IP address. |
+| `mask_str` | A [`QuantumGate::String`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) or pointer to [`QuantumGate::WChar`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) string containing the IP mask. The mask may be in IP address notation ("255.255.255.0") or CIDR notation ("/24"). |
+| `mask` | A [`QuantumGate::IPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress) containing the IP address mask. |
 | `type` | The type of the filter. See [`QuantumGate::IPFilterType`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for details. |
 
 ### Return values
