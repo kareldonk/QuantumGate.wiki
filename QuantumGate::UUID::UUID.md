@@ -6,6 +6,9 @@ Constructs a `QuantumGate::UUID` object. The default constructor creates an empt
 constexpr UUID() noexcept;
 ```
 ```cpp
+UUID(const WChar* uuid);
+```
+```cpp
 UUID(const String& uuid);
 ```
 
