@@ -3,6 +3,9 @@ Attempts to parse a UUID from a given string.
 ### Signature
 
 ```cpp
+static const bool TryParse(const WChar* str, UUID& uuid) noexcept;
+```
+```cpp
 static const bool TryParse(const String& str, UUID& uuid) noexcept;
 ```
 
