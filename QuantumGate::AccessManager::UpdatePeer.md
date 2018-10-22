@@ -3,7 +3,7 @@ Updates the access settings for a peer on the instance.
 ### Signature
 
 ```cpp
-Result<> UpdatePeer(const PeerAccessSettings&& pas) noexcept;
+Result<> UpdatePeer(PeerAccessSettings&& pas) noexcept;
 ```
 
 ### Parameters
