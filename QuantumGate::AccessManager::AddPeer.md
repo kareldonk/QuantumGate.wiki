@@ -3,7 +3,7 @@ Adds access settings for a peer to the instance. Peer access settings are used t
 ### Signature
 
 ```cpp
-Result<> AddPeer(const PeerAccessSettings&& pas) noexcept;
+Result<> AddPeer(PeerAccessSettings&& pas) noexcept;
 ```
 
 ### Parameters
