@@ -3,7 +3,10 @@ Resets the reputation score for an IP address to the maximum positive value (`Qu
 ### Signature
 
 ```cpp
-Result<> ResetIPReputation(const String& ip) noexcept;
+Result<> ResetIPReputation(const WChar* ip_str) noexcept;
+```
+```cpp
+Result<> ResetIPReputation(const String& ip_str) noexcept;
 ```
 ```cpp
 Result<> ResetIPReputation(const IPAddress& ip) noexcept;
@@ -13,7 +16,8 @@ Result<> ResetIPReputation(const IPAddress& ip) noexcept;
 
 | Name | Description |
 | --- | --- |
-| `ip` | A [`QuantumGate::String`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) or [`QuantumGate::IPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress) containing the IP address for which to reset the reputation score. |
+| `ip_str` | A [`QuantumGate::String`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) or pointer to [`QuantumGate::WChar`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) string containing the IP address for which to reset the reputation score. |
+| `ip` | A [`QuantumGate::IPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress) containing the IP address for which to reset the reputation score. |
 
 ### Return values
 
