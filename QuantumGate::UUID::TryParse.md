@@ -13,7 +13,7 @@ static const bool TryParse(const String& str, UUID& uuid) noexcept;
 
 | Name | Description |
 | --- | --- |
-| `str` | A reference to the string containing a UUID, e.g. `c3f306bf-5f50-9986-cbc9-7e4fa7c362a8`. |
+| `str` | The string containing a UUID, e.g. `c3f306bf-5f50-9986-cbc9-7e4fa7c362a8`. |
 | `uuid` | A reference to the `QuantumGate::UUID` object to store the result into. |
 
 ### Return values
