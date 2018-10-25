@@ -26,4 +26,5 @@
 | [`IsClassE`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::IsClassE) | Checks whether the IP address is a class E address. |
 | [`IsLocal`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::IsLocal) | Checks whether the IP address is in a local address space. |
 | [`IsMulticast`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::IsMulticast) | Checks whether the IP address is in a multicast address space. |
+| [`IsPublic`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::IsPublic) | Checks whether the IP address is in the public address space. |
 | [`IsReserved`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::IsReserved) | Checks whether the IP address is in a reserved address space. |
