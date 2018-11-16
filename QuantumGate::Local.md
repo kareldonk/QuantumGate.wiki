@@ -6,7 +6,7 @@
 
 | Name | Description |
 | --- | --- |
-| Constructor | Constructs a `QuantumGate::Local` object. |
+| [`Constructor`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Local) | Constructs a `QuantumGate::Local` object. |
 | [`GetVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetVersion) | Gets the QuantumGate module version. |
 | [`GetVersionString`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetVersionString) | Gets the QuantumGate module version in string format. |
 | [`GetProtocolVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetProtocolVersion) | Gets the QuantumGate protocol version. |
