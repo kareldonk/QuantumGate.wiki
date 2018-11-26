@@ -1,4 +1,4 @@
-`QuantumGate::LocalEnvironment` is a class that allows you to retrieve details about the local environment. An instance of this class can be retrieved via the [`QuantumGate::Local::GetEnvironment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetEnvironment) member function.
+`QuantumGate::Local::Environment` is a class that allows you to retrieve details about the local environment. An instance of this class can be retrieved via the [`QuantumGate::Local::GetEnvironment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetEnvironment) member function.
 
 ### Member functions
 
