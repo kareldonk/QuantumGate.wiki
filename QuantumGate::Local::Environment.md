@@ -4,7 +4,7 @@
 
 | Name | Description |
 | --- | --- |
-| [`GetHostname`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::LocalEnvironment::GetHostname) | Gets the host name of the system. |
-| [`GetUsername`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::LocalEnvironment::GetUsername) | Gets the user name that the QuantumGate local instance is running under. |
-| [`GetIPAddresses`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::LocalEnvironment::GetIPAddresses) | Gets details about the IP addresses for the local instance. |
-| [`GetEthernetInterfaces`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::LocalEnvironment::GetEthernetInterfaces) | Gets details about the Ethernet interfaces on the system, including their IP- and MAC addresses. |
+| [`GetHostname`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Environment::GetHostname) | Gets the host name of the system. |
+| [`GetUsername`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Environment::GetUsername) | Gets the user name that the QuantumGate local instance is running under. |
+| [`GetIPAddresses`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Environment::GetIPAddresses) | Gets details about the IP addresses for the local instance. |
+| [`GetEthernetInterfaces`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Environment::GetEthernetInterfaces) | Gets details about the Ethernet interfaces on the system, including their IP- and MAC addresses. |
