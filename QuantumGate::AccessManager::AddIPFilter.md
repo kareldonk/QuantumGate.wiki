@@ -1,4 +1,4 @@
-Adds an IP filter to the instance. An IP filter can be used to allow or block a specific IP address or a range of IP addresses. Filters that allow an IP address through take precedence over those that block an IP address or a range of IP addresses.
+Adds an IP filter to the instance. An IP filter can be used to allow or block a specific IP address or a range of IP addresses. **By default all IP addresses are blocked. Filters that block an IP address take precedence over those that allow an IP address or a range of IP addresses through.**
 
 ### Signature
 
