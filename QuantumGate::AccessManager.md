@@ -43,6 +43,8 @@ QuantumGate automatically adds IP addresses and maintains their reputation as so
 
 #### Peers
 
+By default no peers are allowed unless they have explicitly been added, and/or, unless the Peer Access Default is configured to allow peers to connect by default.
+
 | Name | Description |
 | --- | --- |
 | [`AddPeer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::AddPeer) | Adds access settings for a peer to the instance. |
