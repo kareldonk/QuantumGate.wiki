@@ -24,6 +24,8 @@ By default all IP addresses are blocked on the local instance unless a range (or
 
 #### IP Subnet Limits
 
+By default there are no IP subnet limits.
+
 | Name | Description |
 | --- | --- |
 | [`AddIPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::AddIPSubnetLimit) | Adds an IP subnet limit to the instance. |
