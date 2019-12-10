@@ -3,7 +3,7 @@ Returns whether the listeners are enabled for the instance.
 ### Signature
 
 ```cpp
-const bool AreListenersEnabled() const noexcept;
+bool AreListenersEnabled() const noexcept;
 ```
 
 ### Return values
