@@ -3,7 +3,7 @@ Gets a [`QuantumGate::Local::Environment`](https://github.com/kareldonk/QuantumG
 ### Signature
 
 ```cpp
-const Local::Environment GetEnvironment() const noexcept;
+Local::Environment GetEnvironment() const noexcept;
 ```
 
 ### Return values
