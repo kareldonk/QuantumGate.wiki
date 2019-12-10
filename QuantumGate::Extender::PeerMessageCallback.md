@@ -14,7 +14,7 @@ Callback<PeerEvent::Result(PeerEvent&&)>;
 
 ### Return values
 
-The extender should return a `QuantumGate::Extender::PeerEvent::Result` `struct` containing two `bool` values.
+The extender should return a [`QuantumGate::Extender::PeerEvent::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::PeerEvent::Result) `struct` containing two `bool` values.
 
 - The first `Handled` value should indicate **whether or not the message was recognized and handled** (`true` if so, otherwise `false`).
 - The second `Success` value should indicate **whether the message was successfully handled** or not (`true` if so, otherwise `false`).
