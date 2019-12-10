@@ -23,6 +23,7 @@
 ### API
 - [Types Overview](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types)
 - [QuantumGate::Local](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local)
+- [QuantumGate::Peer](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer)
 - [QuantumGate::Extender](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender)
 - [QuantumGate::AccessManager](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager)
 - [QuantumGate::Console](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Console)
