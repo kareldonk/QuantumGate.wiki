@@ -3,7 +3,7 @@ This callback function gets called by the QuantumGate instance to notify an [ext
 ### Declaration
 
 ```cpp
-Callback<const bool(void)>;
+Callback<bool(void)>;
 ```
 
 ### Return values
