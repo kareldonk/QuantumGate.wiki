@@ -2,9 +2,12 @@ Constructs a QuantumGate::Local object.
 
 ### Signature
 
-```cpp
-Local();
-```
+1) ```cpp
+   Local();
+   ```
+2) ```cpp
+   Local(Local&&) noexcept;
+   ```
 
 ### Exceptions
 
