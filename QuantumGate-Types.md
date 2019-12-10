@@ -97,6 +97,16 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 
 ***
 
+### `QuantumGate::Extender::PeerEvent::Type`
+| Value | Description |
+| --- | --- |
+| `QuantumGate::Extender::PeerEvent::Type::Unknown` | Indicates an unknown event. |
+| `QuantumGate::Extender::PeerEvent::Type::Connected` | Indicates a connect event. |
+| `QuantumGate::Extender::PeerEvent::Type::Disconnected` | Indicates a disconnect event. |
+| `QuantumGate::Extender::PeerEvent::Type::Message` | Indicates a message event. |
+
+***
+
 ### `QuantumGate::IPAddress::Family`
 | Value | Description |
 | --- | --- |
@@ -128,16 +138,6 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | `QuantumGate::PeerConnectionType::Unknown` | Indicates an unknown connection type. |
 | `QuantumGate::PeerConnectionType::Inbound` | Indicates an inbound connection. |
 | `QuantumGate::PeerConnectionType::Outbound` | Indicates an outbound connection. |
-
-***
-
-### `QuantumGate::PeerEventType`
-| Value | Description |
-| --- | --- |
-| `QuantumGate::PeerEventType::Unknown` | Indicates an unknown event. |
-| `QuantumGate::PeerEventType::Connected` | Indicates a connect event. |
-| `QuantumGate::PeerEventType::Disconnected` | Indicates a disconnect event. |
-| `QuantumGate::PeerEventType::Message` | Indicates a message event. |
 
 ***
 
