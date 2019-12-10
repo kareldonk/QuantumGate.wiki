@@ -3,7 +3,7 @@ Returns whether extenders are enabled for the instance.
 ### Signature
 
 ```cpp
-const bool AreExtendersEnabled() const noexcept;
+bool AreExtendersEnabled() const noexcept;
 ```
 
 ### Return values
