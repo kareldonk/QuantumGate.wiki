@@ -15,10 +15,10 @@ Certain often used callback function types are declared with `using` statements 
 
 | Type |
 | --- | 
-| [`QuantumGate::ExtenderStartupCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ExtenderStartupCallback) |
-| [`QuantumGate::ExtenderPostStartupCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ExtenderPostStartupCallback) |
-| [`QuantumGate::ExtenderPreShutdownCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ExtenderPreShutdownCallback) |
-| [`QuantumGate::ExtenderShutdownCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ExtenderShutdownCallback) |
-| [`QuantumGate::ExtenderPeerEventCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ExtenderPeerEventCallback) |
-| [`QuantumGate::ExtenderPeerMessageCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ExtenderPeerMessageCallback) | Represents a buffer of data. |
+| [`QuantumGate::Extender::StartupCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::StartupCallback) |
+| [`QuantumGate::Extender::PostStartupCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::PostStartupCallback) |
+| [`QuantumGate::Extender::PreShutdownCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::PreShutdownCallback) |
+| [`QuantumGate::Extender::ShutdownCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::ShutdownCallback) |
+| [`QuantumGate::Extender::PeerEventCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::PeerEventCallback) |
+| [`QuantumGate::Extender::PeerMessageCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::PeerMessageCallback) | Represents a buffer of data. |
 
