@@ -1,4 +1,4 @@
-`QuantumGate::PeerEvent` is a class that represents a peer event. Peer events are sent by a QuantumGate [local](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local) instance to its [extenders](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender) through their callback functions. In this way extenders are notified when peers connect to, or disconnect from, the instance, and when messages are received.
+`QuantumGate::Extender::PeerEvent` is a class that represents a peer event. Peer events are sent by a QuantumGate [local](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local) instance to its [extenders](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender) through their callback functions. In this way extenders are notified when peers connect to, or disconnect from, the instance, and when messages are received.
 
 ### Member functions
 
