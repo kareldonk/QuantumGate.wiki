@@ -3,7 +3,7 @@ Returns whether relayed connections are enabled for the instance. When relayed c
 ### Signature
 
 ```cpp
-const bool AreRelaysEnabled() const noexcept;
+bool AreRelaysEnabled() const noexcept;
 ```
 
 ### Return values
