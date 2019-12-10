@@ -1,9 +1,9 @@
-`QuantumGate::PeerDetails` is a `struct` that contains details about a peer.
+`QuantumGate::Peer::Details` is a `struct` that contains details about a peer.
 
 ### Definition
 
 ```cpp
-struct PeerDetails
+struct Details
 {
     PeerUUID PeerUUID;
     PeerConnectionType ConnectionType{ PeerConnectionType::Unknown };
