@@ -1,10 +1,14 @@
-Constructs a `QuantumGate::Extender` object. All constructors from derived classes should call this constructor during initialization.
+Constructs a `QuantumGate::Extender` object. All constructors from derived classes should call the primary constructor (1)  during initialization.
 
 ### Signature
 
-```cpp
-Extender(const ExtenderUUID& uuid, const String& name) noexcept;
-```
+1) ```cpp
+   Extender(const ExtenderUUID& uuid, const String& name) noexcept;
+   ```
+2) ```cpp
+   Extender(Extender&&) noexcept;
+   ```
+
 ### Parameters
 
 | Name | Description |
