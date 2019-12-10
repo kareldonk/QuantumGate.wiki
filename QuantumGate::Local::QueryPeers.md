@@ -2,14 +2,14 @@ Returns a collection of peers on the instance based on custom criteria.
 
 ### Signature
 
-```cpp
-Result<Vector<PeerLUID>>
-    QueryPeers(const PeerQueryParameters& params) const noexcept;
-```
-```cpp
-Result<> QueryPeers(const PeerQueryParameters& params,
-    Vector<PeerLUID>& pluids) const noexcept;
-```
+1) ```cpp
+   Result<Vector<PeerLUID>>
+       QueryPeers(const PeerQueryParameters& params) const noexcept;
+   ```
+2) ```cpp
+   Result<> QueryPeers(const PeerQueryParameters& params,
+       Vector<PeerLUID>& pluids) const noexcept;
+   ```
 
 ### Parameters
 
