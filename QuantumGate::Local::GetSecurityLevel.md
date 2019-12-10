@@ -3,7 +3,7 @@ Returns the current security level for the instance.
 ### Signature
 
 ```cpp
-const SecurityLevel GetSecurityLevel() const noexcept;
+SecurityLevel GetSecurityLevel() const noexcept;
 ```
 
 ### Return values
