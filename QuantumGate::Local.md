@@ -49,7 +49,7 @@
 | [`ConnectTo`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::ConnectTo) | Initiates a connection to a peer on the network. |
 | [`DisconnectFrom`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::DisconnectFrom) | Initiates disconnection from a peer on the network. |
 | [`QueryPeers`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::QueryPeers) | Returns a collection of peers on the instance based on custom criteria. |
-| [`GetPeerDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetPeerDetails) | Returns details for a specific peer on the instance. |
+| [`GetPeer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetPeer) | Returns a peer on the local instance. |
 
 #### Access and Security
 
