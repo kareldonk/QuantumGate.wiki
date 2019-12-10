@@ -7,14 +7,14 @@ It's not required to set this callback function.
 ### Signature
 
 ```cpp
-Result<> SetShutdownCallback(ExtenderShutdownCallback&& function) noexcept;
+Result<> SetShutdownCallback(ShutdownCallback&& function) noexcept;
 ```
 
 ### Parameters
 
 | Name | Description |
 | --- | --- |
-| `function` | A `QuantumGate::ExtenderShutdownCallback` object containing the function that should be called. See [QuantumGate Callbacks](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Callbacks) for more information. |
+| `function` | A `QuantumGate::Extender::ShutdownCallback` object containing the function that should be called. See [QuantumGate Callbacks](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Callbacks) for more information. |
 
 ### Return values
 
