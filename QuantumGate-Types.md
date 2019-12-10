@@ -39,7 +39,7 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | [`QuantumGate::IPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPReputation) | Contains details about the reputation of an IP address. |
 | [`QuantumGate::IPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPSubnetLimit) | Contains details about an IP subnet limit used to configure access. |
 | [`QuantumGate::PeerAccessSettings`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerAccessSettings) | Contains access settings for a peer. |
-| [`QuantumGate::PeerDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerDetails) | Contains details about a peer. |
+| [`QuantumGate::Peer::Details`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::Details) | Contains details about a peer. |
 | [`QuantumGate::PeerKeys`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerKeys) | Contains a public and private key-pair for a peer. |
 | [`QuantumGate::PeerQueryParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerQueryParameters) | Used to query a QuantumGate instance for peers. |
 | [`QuantumGate::PublicIPAddressDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PublicIPAddressDetails) | Contains public details for an IP address. |
