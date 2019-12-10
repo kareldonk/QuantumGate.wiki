@@ -10,7 +10,7 @@ Callback<void(PeerEvent&&)>;
 
 | Type | Description |
 | --- | --- |
-| `PeerEvent&&` | A [`QuantumGate::PeerEvent`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerEvent) object containing details about the event. |
+| `PeerEvent&&` | A [`QuantumGate::Extender::PeerEvent`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::PeerEvent) object containing details about the event. |
 
 ### Thread safety
 
