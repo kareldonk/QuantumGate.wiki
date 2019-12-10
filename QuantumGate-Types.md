@@ -176,6 +176,15 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 
 ***
 
+### `QuantumGate::SendParameters::PriorityOption`
+| Value | Description |
+| --- | --- |
+| `QuantumGate::SendParameters::PriorityOption::Normal` | Normal send priority. |
+| `QuantumGate::SendParameters::PriorityOption::Expedited` | Expedited send priority. |
+| `QuantumGate::SendParameters::PriorityOption::Delayed` | Delayed send priority. |
+
+***
+
 ### `QuantumGate::UUID::SignAlgorithm`
 | Value | Description |
 | --- | --- |
