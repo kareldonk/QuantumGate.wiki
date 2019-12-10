@@ -46,6 +46,7 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | [`QuantumGate::PeerQueryParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerQueryParameters) | Used to query a QuantumGate instance for peers. |
 | [`QuantumGate::PublicIPAddressDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PublicIPAddressDetails) | Contains public details for an IP address. |
 | [`QuantumGate::SecurityParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::SecurityParameters) | Used to change or retrieve the security settings of a QuantumGate instance. |
+| [`QuantumGate::SendParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::SendParameters) | Contains settings for sending data to another peer on the network. |
 | [`QuantumGate::StartupParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::StartupParameters) | Contains parameters used to start a local instance of QuantumGate. |
 
 ## Enums
