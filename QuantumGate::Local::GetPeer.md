@@ -6,6 +6,12 @@ Gets a `QuantumGate::Peer` object representing a (connected) peer on the local i
 Result<Peer> GetPeer(const PeerLUID pluid) const noexcept;
 ```
 
+### Parameters
+
+| Name | Description |
+| --- | --- |
+| `pluid` | The `QuantumGate::PeerLUID` (Locally Unique Identifier) of the peer. |
+
 ### Return values
 
 Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) indicating whether the operation was successful and containing a `QuantumGate::Peer` when successful. The following `Result`s are possible:
