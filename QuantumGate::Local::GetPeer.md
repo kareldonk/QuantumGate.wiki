@@ -14,7 +14,7 @@ Result<Peer> GetPeer(const PeerLUID pluid) const noexcept;
 
 ### Return values
 
-Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) indicating whether the operation was successful and containing a `QuantumGate::Peer` when successful. The following `Result`s are possible:
+Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) indicating whether the operation was successful and containing a [`QuantumGate::Peer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer) when successful. The following `Result`s are possible:
 
 | Value | Description |
 | --- | --- |
