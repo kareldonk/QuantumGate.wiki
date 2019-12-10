@@ -2,18 +2,31 @@ Sends data to a peer on the network.
 
 ### Signature
 
-```cpp
-Result<> SendMessageTo(const PeerLUID pluid, Buffer&& buffer,
-                       const bool compress = true) const;
-```
-
+1) ```cpp
+   Result<> SendMessageTo(const PeerLUID pluid, Buffer&& buffer,
+                          const bool compress = true) const noexcept;
+   ```
+2) ```cpp
+   Result<> SendMessageTo(const PeerLUID pluid, Buffer&& buffer,
+                          const SendParameters& params) const noexcept;
+   ```
+3) ```cpp
+   Result<> SendMessageTo(Peer& peer, Buffer&& buffer,
+                          const bool compress = true) const noexcept;
+   ```
+4) ```cpp
+   Result<> SendMessageTo(Peer& peer, Buffer&& buffer,
+                          const SendParameters& params) const noexcept;
+   ```
 ### Parameters
 
 | Name | Description |
 | --- | --- |
 | `pluid` | A [`QuantumGate::PeerLUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) with the Locally Unique Identifier of the connected peer. |
-| `buffer` | A [`QuantumGate::Buffer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) object containing the data to send. The size of the buffer should not be greater than the value returned by the [`QuantumGate::Extender::GetMaximumMessageDataSize`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetMaximumMessageDataSize) function. |
+| `peer` | A [`QuantumGate::Peer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer) object representing the connected peer. |
+| `buffer` | A [`QuantumGate::Buffer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer) object containing the data to send. The size of the buffer should not be greater than the value returned by the [`QuantumGate::Extender::GetMaximumMessageDataSize`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetMaximumMessageDataSize) function. |
 | `compress` | Indicates whether to compress the data in the buffer or not. The default value is `true`. |
+| `params` | A [`QuantumGate::SendParameters`]() object containing the parameters to use when sending. |
 
 ### Return values
 
