@@ -27,7 +27,7 @@ All extenders written for QuantumGate should derive from this class. A single in
 | [`SendMessageTo`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::SendMessageTo) | Sends data to a peer on the network. |
 | [`GetMaximumMessageDataSize`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetMaximumMessageDataSize) | Gets the maximum size of data that can be sent with a single call to the `SendMessageTo` function. |
 | [`QueryPeers`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::QueryPeers) | Returns a collection of peers on the QuantumGate instance hosting the extender based on custom criteria. |
-| [`GetPeerDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetPeerDetails) | Returns details for a specific peer on the QuantumGate instance hosting the extender. |
+| [`GetPeer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::GetPeer) | Returns a peer on the local instance. |
 
 
 #### Callbacks
