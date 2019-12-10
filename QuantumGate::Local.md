@@ -12,7 +12,9 @@
 | [`GetProtocolVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetProtocolVersion) | Gets the QuantumGate protocol version. |
 | [`GetProtocolVersionString`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetProtocolVersionString) | Gets the QuantumGate protocol version in string format. |
 | [`GetUUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetUUID) | Gets the peer UUID of the local node. |
-| [`GetEnvironment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetEnvironment) | Gets details about the local environment. |
+| [`GetEnvironment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetEnvironment) | Gets details 
+about the local environment. |
+| [`FreeUnusedMemory`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::FreeUnusedMemory) | Releases unused memory from the memory pools used by the instance. |
 
 #### Control
 
