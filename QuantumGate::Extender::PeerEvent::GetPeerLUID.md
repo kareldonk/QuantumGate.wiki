@@ -3,7 +3,7 @@ Returns the Locally Unique Identifier of the peer causing the event.
 ### Signature
 
 ```cpp
-const PeerLUID GetPeerLUID() const noexcept;
+PeerLUID GetPeerLUID() const noexcept;
 ```
 
 ### Return values
