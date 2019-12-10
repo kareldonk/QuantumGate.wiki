@@ -9,13 +9,13 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | [`QuantumGate::Callback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Callback) | Represents a callback function. |
 | [`QuantumGate::Console`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Console) | Represents the console of a QuantumGate instance. |
 | [`QuantumGate::Extender`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender) | Represents a QuantumGate extender. |
+| [`QuantumGate::Extender::PeerEvent`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::PeerEvent) | Represents a peer event for an extender. |
 | `QuantumGate::ExtenderUUID` | A typedef for `QuantumGate::UUID`. |
 | [`QuantumGate::IPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress) | Represents an IP address. |
 | [`QuantumGate::IPEndpoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPEndpoint) | Represents an IP endpoint. |
 | [`QuantumGate::Local`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local) | Represents a local QuantumGate instance. |
 | [`QuantumGate::Local::Environment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Environment) | Represents the local running environment of a QuantumGate instance. |
 | `QuantumGate::Path` | A typedef for `std::filesystem::path`. |
-| [`QuantumGate::PeerEvent`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerEvent) | Represents a peer event for an extender. |
 | `QuantumGate::PeerUUID` | A typedef for `QuantumGate::UUID`. |
 | [`QuantumGate::ProtectedBuffer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer) | Represents a buffer of sensitive data and uses a special memory allocator which locks memory and prevents it from being swapped to disk, while also erasing memory after being used. |
 | [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) | Represents a return value from a function or operation.  |
