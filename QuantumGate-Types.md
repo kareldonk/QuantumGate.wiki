@@ -16,6 +16,7 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | [`QuantumGate::Local`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local) | Represents a local QuantumGate instance. |
 | [`QuantumGate::Local::Environment`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Environment) | Represents the local running environment of a QuantumGate instance. |
 | `QuantumGate::Path` | A typedef for `std::filesystem::path`. |
+| [`QuantumGate::Peer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer) | Represents a peer on the local QuantumGate instance. |
 | `QuantumGate::PeerUUID` | A typedef for `QuantumGate::UUID`. |
 | [`QuantumGate::ProtectedBuffer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer) | Represents a buffer of sensitive data and uses a special memory allocator which locks memory and prevents it from being swapped to disk, while also erasing memory after being used. |
 | [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Result) | Represents a return value from a function or operation.  |
