@@ -1,4 +1,4 @@
-`QuantumGate::IPReputation` is a `struct` that contains details about the reputation of an IP address.
+`QuantumGate::Access::IPReputation` is a `struct` that contains details about the reputation of an IP address.
 
 ### Definition
 
