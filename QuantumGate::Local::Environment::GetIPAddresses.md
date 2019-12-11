@@ -15,4 +15,4 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. |
 
-Upon successful completion the result also contains a `QuantumGate::Vector` containing [`QuantumGate::IPAddressDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddressDetails) objects with details about the IP addresses.
+Upon successful completion the result also contains a `QuantumGate::Vector` containing [`QuantumGate::Local::Environment::IPAddressDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Environment::IPAddressDetails) objects with details about the IP addresses.
