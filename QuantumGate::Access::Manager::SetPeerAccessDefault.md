@@ -10,5 +10,5 @@ void SetPeerAccessDefault(const PeerAccessDefault pad) noexcept;
 
 | Name | Description |
 | --- | --- |
-| `pad` | The default access setting. See [`QuantumGate::PeerAccessDefault`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more details. |
+| `pad` | The default access setting. See [`QuantumGate::Access::PeerAccessDefault`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more details. |
 
