@@ -51,13 +51,13 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 
 ## Enums
 
-### `QuantumGate::AccessCheck`
+### `QuantumGate::Access::CheckType`
 | Value | Description |
 | --- | --- |
-| `QuantumGate::AccessCheck::IPFilters` | Checks access based on the configured IP filters. |
-| `QuantumGate::AccessCheck::IPReputations` | Checks access based on the IP reputation. |
-| `QuantumGate::AccessCheck::IPSubnetLimits` | Checks access based on the configured subnet limits. |
-| `QuantumGate::AccessCheck::All` | Checks access based on all the above. |
+| `QuantumGate::Access::CheckType::IPFilters` | Checks access based on the configured IP filters. |
+| `QuantumGate::Access::CheckType::IPReputations` | Checks access based on the IP reputation. |
+| `QuantumGate::Access::CheckType::IPSubnetLimits` | Checks access based on the configured subnet limits. |
+| `QuantumGate::Access::CheckType::All` | Checks access based on all the above. |
 
 ***
 
