@@ -1,4 +1,4 @@
-`QuantumGate::PeerAccessSettings` is a `struct` containing access settings for a peer.
+`QuantumGate::Access::PeerAccessSettings` is a `struct` containing access settings for a peer.
 
 ### Definition
 
