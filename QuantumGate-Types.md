@@ -154,6 +154,7 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | `QuantumGate::ResultCode::NotAllowed` |
 | `QuantumGate::ResultCode::TimedOut` |
 | `QuantumGate::ResultCode::Aborted` |
+| `QuantumGate::ResultCode::OutOfMemory` |
 | `QuantumGate::ResultCode::FailedListenerManagerStartup` |
 | `QuantumGate::ResultCode::FailedPeerManagerStartup` |
 | `QuantumGate::ResultCode::FailedRelayManagerStartup` |
@@ -164,6 +165,7 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | `QuantumGate::ResultCode::PeerNotReady` | 
 | `QuantumGate::ResultCode::PeerNoExtender` |
 | `QuantumGate::ResultCode::PeerAlreadyExists` |
+| `QuantumGate::ResultCode::PeerSendBufferFull` |
 | `QuantumGate::ResultCode::AddressInvalid` |
 | `QuantumGate::ResultCode::AddressMaskInvalid` |
 | `QuantumGate::ResultCode::AddressNotFound` |
