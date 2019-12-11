@@ -61,6 +61,23 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 
 ***
 
+### `QuantumGate::Access::IPFilterType`
+| Value | Description |
+| --- | --- |
+| `QuantumGate::Access::IPFilterType::Allowed` | Indicates that the filter allows access. |
+| `QuantumGate::Access::IPFilterType::Blocked` | Indicates that the filter blocks access. |
+
+***
+
+### `QuantumGate::Access::PeerAccessDefault`
+| Value | Description |
+| --- | --- |
+| `QuantumGate::Access::PeerAccessDefault::Allowed` | Indicates that peers should be allowed access by default. |
+| `QuantumGate::Access::PeerAccessDefault::NotAllowed` | Indicates that peers should be denied access by default. |
+
+
+***
+
 ### [`QuantumGate::Algorithm::Asymmetric`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms)
 
 ***
@@ -115,22 +132,6 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | `QuantumGate::IPAddress::Family::Unspecified` | Indicates an unspecified address type. |
 | `QuantumGate::IPAddress::Family::IPv4` | Indicates an IP version 4 address. |
 | `QuantumGate::IPAddress::Family::IPv6` | Indicates an IP version 6 address. |
-
-***
-
-### `QuantumGate::IPFilterType`
-| Value | Description |
-| --- | --- |
-| `QuantumGate::IPFilterType::Allowed` | Indicates that the filter allows access. |
-| `QuantumGate::IPFilterType::Blocked` | Indicates that the filter blocks access. |
-
-***
-
-### `QuantumGate::PeerAccessDefault`
-| Value | Description |
-| --- | --- |
-| `QuantumGate::PeerAccessDefault::Allowed` | Indicates that peers should be allowed access by default. |
-| `QuantumGate::PeerAccessDefault::NotAllowed` | Indicates that peers should be denied access by default. |
 
 ***
 
