@@ -1,4 +1,4 @@
-`QuantumGate::PublicIPAddressDetails` is a `struct` containing details about a publicly visible IP address.
+`QuantumGate::Local::Environment::PublicIPAddressDetails` is a `struct` containing details about a publicly visible IP address.
 
 ### Definition
 
