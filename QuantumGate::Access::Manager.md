@@ -9,7 +9,7 @@ QuantumGate::Local::GetAccessManager`](https://github.com/kareldonk/QuantumGate/
 
 | Name | Description |
 | --- | --- |
-| [`IsIPAllowed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::IsIPAllowed) | Checks whether or not an IP address is allowed to connect to the instance. |
+| [`IsIPAllowed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::IsIPAllowed) | Checks whether or not an IP address is allowed to connect to the instance. |
 
 #### IP Filters
 
@@ -17,10 +17,10 @@ By default all IP addresses are blocked on the local instance unless a range (or
 
 | Name | Description |
 | --- | --- |
-| [`AddIPFilter`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::AddIPFilter) | Adds an IP filter to the instance. |
-| [`RemoveIPFilter`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::RemoveFilter) | Removes an IP filter from the instance. |
-| [`RemoveAllIPFilters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::RemoveAllIPFilters) | Removes all IP filters from the instance. |
-| [`GetAllIPFilters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::GetAllIPFilters) | Returns a collection of all IP filters on the instance. |
+| [`AddIPFilter`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::AddIPFilter) | Adds an IP filter to the instance. |
+| [`RemoveIPFilter`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::RemoveFilter) | Removes an IP filter from the instance. |
+| [`RemoveAllIPFilters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::RemoveAllIPFilters) | Removes all IP filters from the instance. |
+| [`GetAllIPFilters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::GetAllIPFilters) | Returns a collection of all IP filters on the instance. |
 
 #### IP Subnet Limits
 
@@ -28,9 +28,9 @@ By default there are no IP subnet limits.
 
 | Name | Description |
 | --- | --- |
-| [`AddIPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::AddIPSubnetLimit) | Adds an IP subnet limit to the instance. |
-| [`RemoveIPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::RemoveIPSubnetLimit) | Removes an IP subnet limit from the instance. |
-| [`GetAllIPSubnetLimits`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::GetAllIPSubnetLimits) | Returns a collection of all IP subnet limits on the instance. |
+| [`AddIPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::AddIPSubnetLimit) | Adds an IP subnet limit to the instance. |
+| [`RemoveIPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::RemoveIPSubnetLimit) | Removes an IP subnet limit from the instance. |
+| [`GetAllIPSubnetLimits`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::GetAllIPSubnetLimits) | Returns a collection of all IP subnet limits on the instance. |
 
 #### IP Reputations
 
@@ -38,10 +38,10 @@ QuantumGate automatically adds IP addresses and maintains their reputation as so
 
 | Name | Description |
 | --- | --- |
-| [`SetIPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::SetIPReputation) | Sets the reputation details for an IP address. |
-| [`ResetIPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::ResetIPReputation) | Resets the reputation for an IP address to the maximum positive score. |
-| [`ResetAllIPReputations`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::ResetAllIPReputations) | Resets the reputations of all IP addresses to the maximum positive score. |
-| [`GetAllIPReputations`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::GetAllIPReputations) | Returns a collection of all IP reputations. |
+| [`SetIPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::SetIPReputation) | Sets the reputation details for an IP address. |
+| [`ResetIPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::ResetIPReputation) | Resets the reputation for an IP address to the maximum positive score. |
+| [`ResetAllIPReputations`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::ResetAllIPReputations) | Resets the reputations of all IP addresses to the maximum positive score. |
+| [`GetAllIPReputations`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::GetAllIPReputations) | Returns a collection of all IP reputations. |
 
 #### Peers
 
@@ -49,11 +49,11 @@ By default no peers are allowed unless they have explicitly been added, and/or, 
 
 | Name | Description |
 | --- | --- |
-| [`AddPeer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::AddPeer) | Adds access settings for a peer to the instance. |
-| [`UpdatePeer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::UpdatePeer) | Updates the access settings for a peer on the instance. |
-| [`RemovePeer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::RemovePeer) | Removes access settings for a peer from the instance. |
-| [`RemoveAllPeers`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::RemoveAllPeers) | Removes all peer access settings from the instance. |
-| [`IsPeerAllowed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::IsPeerAllowed) | Returns whether or not a peer is allowed to connect to the instance. |
-| [`SetPeerAccessDefault`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::SetPeerAccessDefault) | Sets the default peer access settings for the instance. |
-| [`GetPeerAccessDefault`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::GetPeerAccessDefault) | Returns the default peer access settings for the instance. |
-| [`GetAllPeers`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::GetAllPeers) | Returns a collection of all peer access settings for the instance. |
+| [`AddPeer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::AddPeer) | Adds access settings for a peer to the instance. |
+| [`UpdatePeer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::UpdatePeer) | Updates the access settings for a peer on the instance. |
+| [`RemovePeer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::RemovePeer) | Removes access settings for a peer from the instance. |
+| [`RemoveAllPeers`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::RemoveAllPeers) | Removes all peer access settings from the instance. |
+| [`IsPeerAllowed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::IsPeerAllowed) | Returns whether or not a peer is allowed to connect to the instance. |
+| [`SetPeerAccessDefault`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::SetPeerAccessDefault) | Sets the default peer access settings for the instance. |
+| [`GetPeerAccessDefault`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::GetPeerAccessDefault) | Returns the default peer access settings for the instance. |
+| [`GetAllPeers`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::GetAllPeers) | Returns a collection of all peer access settings for the instance. |
