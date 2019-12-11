@@ -56,7 +56,7 @@
 
 | Name | Description |
 | --- | --- |
-| [`GetAccessManager`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetAccessManager) | Returns a reference to the AccessManager for the instance. |
+| [`GetAccessManager`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetAccessManager) | Returns a reference to the Access Manager for the instance. |
 | [`SetSecurityLevel`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::SetSecurityLevel) | Sets the security level for the instance. |
 | [`GetSecurityLevel`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetSecurityLevel) | Returns the current security level for the instance. |
 | [`GetSecurityParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetSecurityParameters) | Returns the current security parameters for the instance. |
