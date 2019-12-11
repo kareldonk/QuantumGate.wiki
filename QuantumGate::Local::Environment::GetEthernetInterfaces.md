@@ -15,4 +15,4 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. |
 
-Upon successful completion the result also contains a `QuantumGate::Vector` containing [`QuantumGate::EthernetInterface`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::EthernetInterface) objects with details about the Ethernet interfaces on the system.
+Upon successful completion the result also contains a `QuantumGate::Vector` containing [`QuantumGate::Local::Environment::EthernetInterface`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Environment::EthernetInterface) objects with details about the Ethernet interfaces on the system.
