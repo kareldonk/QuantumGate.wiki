@@ -15,4 +15,4 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. |
 
-Upon successful completion the result also contains a `QuantumGate::Vector` of `QuantumGate::IPFilter`s. See [`QuantumGate::IPFilter`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPFilter) for more details.
+Upon successful completion the result also contains a `QuantumGate::Vector` of `QuantumGate::Access::IPFilter`s. See [`QuantumGate::Access::IPFilter`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::IPFilter) for more details.
