@@ -10,7 +10,7 @@ Result<> UpdatePeer(PeerAccessSettings&& pas) noexcept;
 
 | Name | Description |
 | --- | --- |
-| `pas` | The access settings for the peer. See [`QuantumGate::PeerAccessSettings`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerAccessSettings) for more details. |
+| `pas` | The access settings for the peer. See [`QuantumGate::Access::PeerAccessSettings`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::PeerAccessSettings) for more details. |
 
 ### Return values
 
