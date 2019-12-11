@@ -10,7 +10,7 @@ Result<> SetIPReputation(const IPReputation& ip_rep) noexcept;
 
 | Name | Description |
 | --- | --- |
-| `ip_rep` | The IP reputation information. See [`QuantumGate::IPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPReputation) for more details. |
+| `ip_rep` | The IP reputation information. See [`QuantumGate::Access::IPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::IPReputation) for more details. |
 
 ### Return values
 
