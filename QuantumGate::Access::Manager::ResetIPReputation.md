@@ -1,16 +1,16 @@
-Resets the reputation score for an IP address to the maximum positive value (`QuantumGate::IPReputation::ScoreLimits::Maximum`). The local instance should already be maintaining the reputation of the given IP address or else the call will fail. You can use the [`SetIPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::AccessManager::SetIPReputation) function to add an IP address. QuantumGate automatically adds IP addresses and maintains their reputation as soon as a peer connects to the local instance.
+Resets the reputation score for an IP address to the maximum positive value (`QuantumGate::Access::IPReputation::ScoreLimits::Maximum`). The local instance should already be maintaining the reputation of the given IP address or else the call will fail. You can use the [`SetIPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::SetIPReputation) function to add an IP address. QuantumGate automatically adds IP addresses and maintains their reputation as soon as a peer connects to the local instance.
 
 ### Signature
 
-```cpp
-Result<> ResetIPReputation(const WChar* ip_str) noexcept;
-```
-```cpp
-Result<> ResetIPReputation(const String& ip_str) noexcept;
-```
-```cpp
-Result<> ResetIPReputation(const IPAddress& ip) noexcept;
-```
+1) ```cpp
+   Result<> ResetIPReputation(const WChar* ip_str) noexcept;
+   ```
+2) ```cpp
+   Result<> ResetIPReputation(const String& ip_str) noexcept;
+   ```
+3) ```cpp
+   Result<> ResetIPReputation(const IPAddress& ip) noexcept;
+   ```
 
 ### Parameters
 
