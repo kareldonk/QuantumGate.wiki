@@ -13,7 +13,7 @@ Result<> AddIPSubnetLimit(const IPAddress::Family af,
 | Name | Description |
 | --- | --- |
 | `af` | The address family for which to add the subnet limit. See [`QuantumGate::IPAddress::Family`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more details. |
-| `cidr_lbits` | The CIDR leading bits to use for the subnet e.g. "/24". |
+| `cidr_lbits` | The CIDR leading bits to use for the subnet e.g. `/24`. |
 | `max_con` | The maximum number of allowed connections. |
 
 ### Return values
