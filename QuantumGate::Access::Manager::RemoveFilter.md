@@ -11,7 +11,7 @@ Result<> RemoveFilter(const IPFilterID filterid, const IPFilterType type) noexce
 | Name | Description |
 | --- | --- |
 | `filterid` | The filter ID of the filter. This is returned when the filter is added. |
-| `type` | The type of the filter. See [`QuantumGate::IPFilterType`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for details. |
+| `type` | The type of the filter. See [`QuantumGate::Access::IPFilterType`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for details. |
 
 ### Return values
 
