@@ -1,4 +1,4 @@
-`QuantumGate::IPSubnetLimit` is a `struct` containing details about an IP subnet limit.
+`QuantumGate::Access::IPSubnetLimit` is a `struct` containing details about an IP subnet limit.
 
 ### Definition
 
