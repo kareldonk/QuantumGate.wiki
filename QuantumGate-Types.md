@@ -30,18 +30,18 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 
 | Name | Description |
 | --- | --- |
+| [`QuantumGate::Access::IPFilter`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::IPFilter) | Contains details about an IP filter used to configure access. |
+| [`QuantumGate::Access::IPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::IPReputation) | Contains details about the reputation of an IP address. |
+| [`QuantumGate::Access::IPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::IPSubnetLimit) | Contains details about an IP subnet limit used to configure access. |
+| [`QuantumGate::Access::PeerAccessSettings`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::PeerAccessSettings) | Contains access settings for a peer. |
 | [`QuantumGate::Algorithms`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Algorithms) | Contains sets of algorithms. |
 | [`QuantumGate::BinaryIPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::BinaryIPAddress) | Contains details about an IP address. |
 | [`QuantumGate::ConnectDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ConnectDetails) | Contains details about a connection to a peer. |
 | [`QuantumGate::ConnectParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ConnectParameters) | Contains parameters used to connect to another peer. |
 | [`QuantumGate::Extender::PeerEvent::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::PeerEvent::Result) | Contains the result of processing a peer event. |
-| [`QuantumGate::IPFilter`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPFilter) | Contains details about an IP filter used to configure access. |
-| [`QuantumGate::IPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPReputation) | Contains details about the reputation of an IP address. |
-| [`QuantumGate::IPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPSubnetLimit) | Contains details about an IP subnet limit used to configure access. |
 | [`QuantumGate::Local::Environment::EthernetInterface`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Environment::EthernetInterface) | Contains details about an Ethernet interface. |
 | [`QuantumGate::Local::Environment::IPAddressDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Environment::IPAddressDetails) | Contains details about an IP address. |
 | [`QuantumGate::Local::Environment::PublicIPAddressDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Environment::PublicIPAddressDetails) | Contains public details for an IP address. |
-| [`QuantumGate::PeerAccessSettings`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerAccessSettings) | Contains access settings for a peer. |
 | [`QuantumGate::Peer::Details`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::Details) | Contains details about a peer. |
 | [`QuantumGate::PeerKeys`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerKeys) | Contains a public and private key-pair for a peer. |
 | [`QuantumGate::PeerQueryParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerQueryParameters) | Used to query a QuantumGate instance for peers. |
