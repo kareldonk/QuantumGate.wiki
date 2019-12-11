@@ -1,4 +1,4 @@
-`QuantumGate::AccessManager` is a class that represents the Access Manager. Through the Access Manager it's possible to configure a number of different access and security settings, allowing you to control which peers on the QuantumGate network are allowed to connect to and communicate with your local instance. **By default the local instance is locked down as much as possible and you need to explicitly allow connections from IP address ranges and peers.**
+`QuantumGate::Access::Manager` is a class that represents the Access Manager. Through the Access Manager it's possible to configure a number of different access and security settings, allowing you to control which peers on the QuantumGate network are allowed to connect to and communicate with your local instance. **By default the local instance is locked down as much as possible and you need to explicitly allow connections from IP address ranges and peers.**
 
 A reference to the Access Manager of a QuantumGate instance can be retrieved through the [`
 QuantumGate::Local::GetAccessManager`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetAccessManager) function.
