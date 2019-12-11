@@ -1,4 +1,4 @@
-`QuantumGate::EthernetInterface` is a `struct` containing details about an Ethernet interface.
+`QuantumGate::Local::Environment::EthernetInterface` is a `struct` containing details about an Ethernet interface.
 
 ### Definition
 
