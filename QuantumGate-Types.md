@@ -214,6 +214,7 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 
 | Name | Description |
 | --- | --- |
+| `QuantumGate::Access::IPFilterID` | A typedef for `QuantumGate::UInt64`. |
 | `QuantumGate::Byte` | A typedef for `std::byte`. |
 | `QuantumGate::Char` | A typedef for `char`. |
 | `QuantumGate::UChar` | A typedef for `unsigned char`. |
@@ -230,6 +231,5 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | `QuantumGate::UInt64` | A typedef for `std::uint64_t`. |
 | `QuantumGate::RelayPort` | A typedef for `QuantumGate::UInt64`. |
 | `QuantumGate::RelayHop` | A typedef for `QuantumGate::UInt8`. |
-| `QuantumGate::IPFilterID` | A typedef for `QuantumGate::UInt64`. |
 | `QuantumGate::PeerLUID` | A typedef for `QuantumGate::UInt64`. |
 | `QuantumGate::Size` | A typedef for `std::size_t`. |
