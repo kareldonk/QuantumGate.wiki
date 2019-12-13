@@ -7,6 +7,9 @@
 | Name | Description |
 | --- | --- |
 | [`Constructor`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::Peer) | Constructs a `QuantumGate::Peer` object. |
+| `operator=` | Move assigns a value from another `Peer`. |
+| `operator bool` | Returns whether the object contains a valid peer. |
+| [`HasPeer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::HasPeer) | Returns whether the object contains a valid peer. |
 | [`GetDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetDetails) | Gets information about a peer such as the properties of the connection and IP addresses. |
 
 #### IDs
