@@ -1,4 +1,4 @@
-Gets a `QuantumGate::Peer` object representing a (connected) peer on the local instance. 
+Gets a `QuantumGate::Peer` object representing a (connected) peer on the local instance. Use the [`QueryPeers()`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::QueryPeers) member function to get the peers connected to the local instance.
 
 ### Signature
 
