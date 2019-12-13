@@ -1,4 +1,4 @@
-Gets information about the peer. 
+Gets information about the peer. This function is more efficient when you need to retrieve a number of different pieces of information about a peer at once. In that case use this function instead of the more specific member functions.
 
 ### Signature
 
