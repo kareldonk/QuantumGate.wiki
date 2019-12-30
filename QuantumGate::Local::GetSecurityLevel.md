@@ -1,4 +1,4 @@
-Returns the current security level for the instance.
+Returns the current [security level](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Security-Levels) for the instance.
 
 ### Signature
 
