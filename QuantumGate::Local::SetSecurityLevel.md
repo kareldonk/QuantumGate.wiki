@@ -1,4 +1,4 @@
-Sets the [security level](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Security-Levels) for the instance.
+Sets the security level for the instance. See [Security Levels](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Security-Levels) for more details on QuantumGate security levels.
 
 ### Signature
 
