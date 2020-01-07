@@ -31,7 +31,7 @@ if (!qg.GetAccessManager().AddIPFilter(L"180.98.92.52/32",
     !qg.GetAccessManager().AddIPFilter(L"13.58.12.74/32",
                                        QuantumGate::Access::IPFilterType::Allowed))
 {
-    std::wcout << L"Failed to add an IP filters\r\n";
+    std::wcout << L"Failed to add IP filters\r\n";
     return -1;
 }
 ```
