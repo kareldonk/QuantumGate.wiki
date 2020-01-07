@@ -82,7 +82,7 @@ std::wcout << L"Successfully made two hop relayed connection (peer LUID " << rcd
 
 ```
 
-The above code will cause peer A to ask peer B (the gateway) to establish a two hop relayed connection to peer C. Once peer B receives this request, if it does not already have a normal connection to peer C, it will first establish one to peer C, and then ask peer C to create a relayed connection. Peer A will then connect to peer C through peer B. QuantumGate then returns the [`QuantumGate::ConnectDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ConnectDetails) of the relayed connection. The LUID contained in it can be used by peer A to communicate with peer C through peer B.
+The above code will cause peer A to ask peer B (the gateway) to establish a two hop relayed connection to peer C. Once peer B receives this request, if it does not already have a normal connection to peer C, it will first establish one to peer C, and then ask peer C to create a relayed connection. Peer A will then connect to peer C through peer B. QuantumGate then returns the [`QuantumGate::ConnectDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ConnectDetails) of the relayed connection (the yellow one in the above image). The LUID contained in it can be used by peer A to communicate with peer C through peer B.
 
 Using the QuantumGateStartup example like in the [single hop relay tutorial](https://github.com/kareldonk/QuantumGate/wiki/How-to-create-a-single-hop-relay), the final code then becomes:
 
