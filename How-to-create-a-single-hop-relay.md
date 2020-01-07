@@ -1,3 +1,5 @@
+# Introduction
+
 This tutorial will explain how to create a single hop relay connection between two peers using QuantumGate. It's important to read the [basics about relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) first before you continue.
 
 The following image shows the kind of connection we're going to create.
@@ -6,7 +8,7 @@ The following image shows the kind of connection we're going to create.
 
 The following table shows the information for both peers.
 
-| Peer / Machine | IP Address | Port |
+| Peer / Machine | IP Address | TCP Port |
 | --- | --- | --- |
 | A | 3.134.84.22 | 999 |
 | B | 13.58.12.74 | 999 |
@@ -14,6 +16,8 @@ The following table shows the information for both peers.
 On both peers/machines we're going to be running a single instance of QuantumGate that will be configured to listen on TCP port `999` for incoming connections. 
 
 For a short example of how to start an instance of QuantumGate you can refer to the [QuantumGateStartup](https://github.com/kareldonk/QuantumGate/blob/master/Examples/QuantumGateStartup) example, and specifically the [`QuantumGateStartup.cpp`](https://github.com/kareldonk/QuantumGate/blob/master/Examples/QuantumGateStartup/QuantumGateStartup.cpp) file in that project. 
+
+# Configuration Requirements
 
 By default QuantumGate is configured to not allow relay connections so we'll need to enable relays on both peers. We do this by adding one line in the above mentioned example as follows:
 
@@ -82,6 +86,8 @@ if (!qg.GetAccessManager().AddIPFilter(L"3.134.84.22/32",
 ```
 
 Apart from configuring QuantumGate's security and access settings as shown above, it's important that you configure any firewall (for example the Windows Firewall) on both machines to allow accepting incoming TCP connections on port `999`.
+
+# Making the connection
 
 Now we're ready to connect peer A to peer B via a single hop relay. In the above example we'll be modifying the following code:
 
@@ -200,3 +206,48 @@ If you look at the output shown above, you'll see that QuantumGate is actually m
 After the first connection succeeds, QuantumGate then uses it to tunnel a second relayed connection. QuantumGate creates a relayed connection on randomly chosen port `10044460088979607967` and then makes the second connection using that port. The second connection receives the LUID `1218565228574192743`. In the image on top of this tutorial it's the yellow connection from peer A to peer B. You can also see that the endpoint of the relayed connection is `13.58.12.74:999:10044460088979607967:1`. This endpoint consists of the IP address, followed by the TCP port, followed by the relay port, followed by the number of hops (`1` in this case).
 
 From now on peer A can use the connection with LUID `1218565228574192743` to communicate with peer B via the single hop relay.
+
+# Bonus content
+
+We've seen above that we created a normal connection (the green one) from peer A to B with LUID `6368341040317666277`, through which we later tunneled a second connection (the yellow one) with LUID `1218565228574192743`. It's actually possible to go further than this and use the second connection as a tunnel for a third relayed connection from peer A to peer B. In fact, there are no limits for how deep the levels of tunneling can go, apart from the resources and latency you are willing to spend.
+
+If we wanted to create a third connection tunneling through the second one, here's the code we would have to use:
+
+```cpp
+QuantumGate::ConnectParameters cparams;
+cparams.PeerIPEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPAddress(L"13.58.12.74"), 999);
+cparams.Relay.Hops = 1;
+cparams.ReuseExistingConnection = false;
+cparams.Relay.GatewayPeer = QuantumGate::PeerLUID{ 1218565228574192743 };
+
+const auto cresult = qg.ConnectTo(std::move(cparams),
+    [](QuantumGate::PeerLUID pluid,
+       QuantumGate::Result<QuantumGate::ConnectDetails> cdresult) mutable noexcept
+    {
+        if (cdresult.Succeeded())
+        {
+            std::wcout << L"Relay connected (peer LUID " << pluid << L")\r\n";
+        }
+        else std::wcout << L"Relay connection failed (" << cdresult << L")\r\n";
+    }
+);
+
+if (!cresult)
+{
+    std::wcout << L"Failed to connect (" << cresult << L")\r\n";
+}
+```
+
+Note that we've just added 2 lines to the connection code:
+
+```cpp
+cparams.ReuseExistingConnection = false;
+```
+
+This tells QuantumGate not to use any existing 1 hop connections to the destination endpoint and create a new one. If this was set to `true`, which is the default, then QuantumGate would simply return the already existing 1 hop connection to peer B.
+
+```cpp
+cparams.Relay.GatewayPeer = QuantumGate::PeerLUID{ 1218565228574192743 };
+```
+
+This line tells QuantumGate to use the second 1 hop relayed connection with LUID `1218565228574192743` as the gateway connection through which to tunnel the third 1 hop relayed connection. 
