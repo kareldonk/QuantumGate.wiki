@@ -10,7 +10,7 @@ The following table shows the information for both peers.
 
 | Peer / Machine | IP Address | TCP Port |
 | --- | --- | --- |
-| A | 3.134.84.22 | 999 |
+| A | 3.134.84.222 | 999 |
 | B | 13.58.12.74 | 999 |
 
 On both peers/machines we're going to be running a single instance of QuantumGate that will be configured to listen on TCP port `999` for incoming connections. 
@@ -77,7 +77,7 @@ And on peer B we would need to do the following:
 
 ```cpp
 // Allow only peer A's IP address on peer B
-if (!qg.GetAccessManager().AddIPFilter(L"3.134.84.22/32",
+if (!qg.GetAccessManager().AddIPFilter(L"3.134.84.222/32",
                                        QuantumGate::Access::IPFilterType::Allowed))
 {
     std::wcout << L"Failed to add an IP filter\r\n";
