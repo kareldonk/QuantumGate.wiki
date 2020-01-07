@@ -18,7 +18,7 @@ On all peers/machines we're going to be running a single instance of QuantumGate
 
 # Configuration requirements
 
-The instances of QuantumGate running on all the peers need to be configured to allow relay connections and to accept connections from each other's IP addresses. For details on how to do this, refer to the [Configuration requirements](https://github.com/kareldonk/QuantumGate/wiki/How-to-create-a-single-hop-relay#configuration-requirements) section of the single hop relay tutorial.
+The instances of QuantumGate running on all the peers need to be configured to allow relay connections and to accept connections from each other's IP addresses. For details on how to do this, refer to the [configuration requirements](https://github.com/kareldonk/QuantumGate/wiki/How-to-create-a-single-hop-relay#configuration-requirements) section of the single hop relay tutorial.
 
 Specifically, peer A will need to be configured to allow connections from peer B's IP address. Peer B will need to be configured to allow connections from **both** peer A and peer C's IP addresses. And peer C will need to be configured to allow connections from peer B's IP address.
 
@@ -54,7 +54,7 @@ if (!cresult)
 
 The above overload of the [`QuantumGate::Local::ConnectTo`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::ConnectTo) function will block until the connection has succeeded or failed. There are other overloads that can be used to asynchronously try to establish a connection.
 
-Assuming the normal connection from peer A to B has succeeded, we can get the Locally Unique Identifier (LUID) of that connection, through which we'll try to make a relay connection to peer C. We do that as follows, continuing right below the above code:
+Assuming the normal connection from peer A to B has succeeded, we can get the Locally Unique Identifier (LUID) of that connection, through which we'll try to make a relayed connection to peer C. We do that as follows, continuing right below the above code:
 
 ```cpp
 const QuantumGate::ConnectDetails& cdetails = cresult.GetValue();
@@ -82,7 +82,7 @@ std::wcout << L"Successfully made two hop relayed connection (peer LUID " << rcd
 
 ```
 
-The above code will cause peer A to ask peer B (the gateway) to establish a two hop relayed connection to peer C. Once peer B receives this request, if it does not already have a normal connection to peer C, it will first establish one to peer C, and then ask peer C to create a relayed connection. Peer A will then connect to peer C through peer B. QuantumGate then returns the `Quantumgate::ConnectDetails` of the relayed connection. The LUID contained in it can be used by peer A to communicate with peer C through peer B.
+The above code will cause peer A to ask peer B (the gateway) to establish a two hop relayed connection to peer C. Once peer B receives this request, if it does not already have a normal connection to peer C, it will first establish one to peer C, and then ask peer C to create a relayed connection. Peer A will then connect to peer C through peer B. QuantumGate then returns the [`QuantumGate::ConnectDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ConnectDetails) of the relayed connection. The LUID contained in it can be used by peer A to communicate with peer C through peer B.
 
 Using the QuantumGateStartup example like in the [single hop relay tutorial](https://github.com/kareldonk/QuantumGate/wiki/How-to-create-a-single-hop-relay), the final code then becomes:
 
