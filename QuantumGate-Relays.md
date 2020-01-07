@@ -118,3 +118,10 @@ A few things to note:
     - D has to apply 2 levels of encryption to data that it forwards from E to C.
 
 So while you gain some more privacy in this second example, you deal with some additional complexity and processing overhead which could cause additional latency. This is a trade-off you'll have to make depending on your situation.
+
+## Tutorials
+
+Click on the following links for tutorials on how to create relayed connections using QuantumGate:
+
+- [How to create a single hop relay](https://github.com/kareldonk/QuantumGate/wiki/How-to-create-a-single-hop-relay)
+- [How to create a two hop relay](https://github.com/kareldonk/QuantumGate/wiki/How-to-create-a-two-hop-relay)
