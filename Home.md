@@ -7,3 +7,11 @@ Welcome to the QuantumGate wiki! If you're new you can start by reading a brief 
 ## Getting Started
 
 To get started you might want to take a look at the [various examples](https://github.com/kareldonk/QuantumGate/wiki/Examples) demonstrating QuantumGate's features and the use of the library and API.
+
+## Tutorials
+
+Following is a list of tutorials on how to use specific features of QuantumGate.
+
+### Relays
+
+- [How to create a single hop relay](https://github.com/kareldonk/QuantumGate/wiki/How-to-create-a-single-hop-relay)
