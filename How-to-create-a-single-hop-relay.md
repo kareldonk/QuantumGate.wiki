@@ -1,6 +1,6 @@
 # Introduction
 
-This tutorial will explain how to create a single hop relay connection between two peers using QuantumGate. It's important to read the [basics about relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) first before you continue.
+This tutorial will explain how to create a single hop relayed connection between two peers using QuantumGate. It's important to read the [basics about relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) first before you continue.
 
 The following image shows the kind of connection we're going to create.
 
@@ -19,7 +19,7 @@ For a short example of how to start an instance of QuantumGate you can refer to 
 
 # Configuration Requirements
 
-By default QuantumGate is configured to not allow relay connections so we'll need to enable relays on both peers. We do this by adding one line in the above mentioned example as follows:
+By default QuantumGate is configured to not allow relayed connections so we'll need to enable relays on both peers. We do this by adding one line in the above mentioned example as follows:
 
 ```cpp
 // Start extenders on startup
