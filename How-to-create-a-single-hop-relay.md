@@ -11,5 +11,186 @@ The following table shows the information for both peers.
 | A | 3.134.84.22 | 999 |
 | B | 13.58.12.74 | 999 |
 
-On both peers/machines we're going to be running a single instance of QuantumGate which will be configured to listen on TCP port `999` for incoming connections. Apart from configuring QuantumGate's security and access settings, it's important that you configure any firewall (for example the Windows Firewall) on both machines to allow accepting incoming TCP connections on port 999.
+On both peers/machines we're going to be running a single instance of QuantumGate that will be configured to listen on TCP port `999` for incoming connections. 
 
+For a short example of how to start an instance of QuantumGate you can refer to the QuantumGateStartup example, and specifically the [`QuantumGateStartup.cpp`](https://github.com/kareldonk/QuantumGate/blob/master/Examples/QuantumGateStartup/QuantumGateStartup.cpp) file in that project. 
+
+By default QuantumGate is configured to not allow relay connections so we'll need to enable relays on both peers. We do this by adding one line in the above mentioned example as follows:
+
+```cpp
+// Start extenders on startup
+params.EnableExtenders = true;
+
+// Add the following line on both machines to enable relays
+params.Relays.Enable = true;
+```
+
+Because QuantumGate is configured by default to be completely locked down, we'll have to explicitly allow the peers A and B to accept connections from each other. 
+
+First we disable the requirement for authentication to make things simpler for this tutorial. In the above mentioned example you'll find the following lines that do this:
+
+```cpp
+// For testing purposes we disable authentication requirement; when
+// authentication is required we would need to add peers to the instance
+// via QuantumGate::Local::GetAccessManager().AddPeer() including their
+// UUID and public key so that they can be authenticated when connecting
+params.RequireAuthentication = false;
+```
+
+Since we disabled authentication requirements, we'll need to configure QuantumGate to allow access to peers by default when they have not explicitly been added via the Access Manager. The following line does this:
+
+```cpp
+// For testing purposes we allow access by default
+qg.GetAccessManager().SetPeerAccessDefault(QuantumGate::Access::PeerAccessDefault::Allowed);
+```
+
+Next we need to explicitly allow the peers to accept connections from each other's IP addresses. This can be done, as in the example, by the following lines, which allow **ALL** IP addresses on both peers:
+
+```cpp
+// For testing purposes we allow all IP addresses to connect;
+// by default all IP Addresses are blocked
+if (!qg.GetAccessManager().AddIPFilter(L"0.0.0.0/0", QuantumGate::Access::IPFilterType::Allowed) ||
+    !qg.GetAccessManager().AddIPFilter(L"::/0", QuantumGate::Access::IPFilterType::Allowed))
+{
+    std::wcout << L"Failed to add an IP filter\r\n";
+    return -1;
+}
+```
+
+Depending on your use case this may not be desired, so we can configure QuantumGate on both peers to allow only each other's specific IP addresses. On peer A we would then need to do the following instead of the above:
+
+```cpp
+// Allow only peer B's IP address on peer A
+if (!qg.GetAccessManager().AddIPFilter(L"13.58.12.74/32", QuantumGate::Access::IPFilterType::Allowed))
+{
+    std::wcout << L"Failed to add an IP filter\r\n";
+    return -1;
+}
+```
+
+And on peer B we would need to do the following:
+
+```cpp
+// Allow only peer A's IP address on peer B
+if (!qg.GetAccessManager().AddIPFilter(L"3.134.84.22/32", QuantumGate::Access::IPFilterType::Allowed))
+{
+    std::wcout << L"Failed to add an IP filter\r\n";
+    return -1;
+}
+```
+
+Apart from configuring QuantumGate's security and access settings as shown above, it's important that you configure any firewall (for example the Windows Firewall) on both machines to allow accepting incoming TCP connections on port `999`.
+
+Now we're ready to connect peer A to peer B via a single hop relay. In the above example we'll be modifying the following code:
+
+```cpp
+const auto result = qg.Startup(params);
+if (result.Succeeded())
+{
+    std::wcout << L"Startup successful\r\nPress Enter to shut down";
+
+    std::wcin.ignore();
+
+    if (!qg.Shutdown())
+    {
+        std::wcout << L"Shutdown failed\r\n";
+    }
+}
+else
+{
+    std::wcout << L"Startup failed (" << result << L")\r\n";
+    return -1;
+}
+```
+
+After QuantumGate has successfully started, we'll try to connect to peer B from peer A. In the code on peer A we will add the following lines to try to connect to peer B:
+
+```cpp
+QuantumGate::ConnectParameters cparams;
+cparams.PeerIPEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPAddress(L"13.58.12.74"), 999);
+cparams.Relay.Hops = 1;
+
+const auto cresult = qg.ConnectTo(std::move(cparams),
+    [](QuantumGate::PeerLUID pluid, QuantumGate::Result<QuantumGate::ConnectDetails> cdresult) mutable noexcept
+    {
+        if (cdresult.Succeeded())
+        {
+            std::wcout << L"Relay connected (peer LUID " << pluid << L")";
+        }
+        else std::wcout << L"Relay connection failed" << cdresult;
+    }
+);
+
+if (!cresult)
+{
+    std::wcout << L"Failed to connect: " << cresult;
+}
+```
+
+The complete code then becomes:
+
+```cpp
+const auto result = qg.Startup(params);
+if (result.Succeeded())
+{
+    std::wcout << L"Startup successful\r\nPress Enter to shut down";
+
+    QuantumGate::ConnectParameters cparams;
+    cparams.PeerIPEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPAddress(L"13.58.12.74"), 999);
+    cparams.Relay.Hops = 1;
+
+    const auto cresult = qg.ConnectTo(std::move(cparams),
+        [](QuantumGate::PeerLUID pluid, QuantumGate::Result<QuantumGate::ConnectDetails> cdresult) mutable noexcept
+        {
+            if (cdresult.Succeeded())
+            {
+                std::wcout << L"Relay connected (peer LUID " << pluid << L")";
+            }
+            else std::wcout << L"Relay connection failed" << cdresult;
+        }
+    );
+
+    if (!cresult)
+    {
+        std::wcout << L"Failed to connect: " << cresult;
+    }
+
+    std::wcin.ignore();
+
+    if (!qg.Shutdown())
+    {
+        std::wcout << L"Shutdown failed\r\n";
+    }
+}
+else
+{
+    std::wcout << L"Startup failed (" << result << L")\r\n";
+    return -1;
+}
+```
+
+Running the program on peer A you will see output similar to the following in the QuantumGate console:
+
+```
+Startup successful
+Press Enter to shut down
+[07/01/2020 11:51:22] Connecting to peer 13.58.12.74:999 (Relayed)
+[07/01/2020 11:51:22] Connecting to peer 13.58.12.74:999
+[07/01/2020 11:51:22] Using peer LUID 6368341040317666277 as gateway for relay connection to peer 13.58.12.74:999
+[07/01/2020 11:51:22] Connected to peer 13.58.12.74:999 (LUID 6368341040317666277)
+[07/01/2020 11:51:23] No public key found to verify authentication signature from peer 13.58.12.74:999 (LUID 6368341040317666277) (UUID 9bfa9b63-878b-799f-8b0b-a997e8c92617)
+[07/01/2020 11:51:23] Peer 13.58.12.74:999 (LUID 6368341040317666277) with UUID 9bfa9b63-878b-799f-8b0b-a997e8c92617 is NOT authenticated
+[07/01/2020 11:51:23] Peer 13.58.12.74:999 (LUID 6368341040317666277) is ready
+[07/01/2020 11:51:23] Relay link on port 10044460088979607967 connected (local hop 1)
+[07/01/2020 11:51:23] Connected to peer 13.58.12.74:999:10044460088979607967:1 (LUID 1218565228574192743)
+[07/01/2020 11:51:24] No public key found to verify authentication signature from peer 13.58.12.74:999:10044460088979607967:1 (LUID 1218565228574192743) (UUID 9bfa9b63-878b-799f-8b0b-a997e8c92617)
+[07/01/2020 11:51:24] Peer 13.58.12.74:999:10044460088979607967:1 (LUID 1218565228574192743) with UUID 9bfa9b63-878b-799f-8b0b-a997e8c92617 is NOT authenticated
+[07/01/2020 11:51:24] Peer 13.58.12.74:999:10044460088979607967:1 (LUID 1218565228574192743) is ready
+Relay connected (peer LUID 1218565228574192743)
+```
+
+If you look at the output shown above, you'll see that QuantumGate is actually making 2 connections from peer A to peer B. First a normal connection is made from peer A to peer B and that connection receives the LUID `6368341040317666277`. In the image on top of this tutorial it's the green connection from peer A to peer B. 
+
+After the first connection succeeds, QuantumGate then uses it to tunnel a second relayed connection. QuantumGate creates a relayed connection on randomly chosen port `10044460088979607967` and then makes the second connection using that port. The second connection receives the LUID `1218565228574192743`. In the image on top of this tutorial it's the yellow connection from peer A to peer B. You can also see that the endpoint of the relayed connection is `13.58.12.74:999:10044460088979607967:1`. This endpoint consists of the IP address, followed by the TCP port, followed by the relay port, followed by the number of hops (`1` in this case).
+
+From now on peer A can use the connection with LUID `1218565228574192743` to communicate with peer B via the single hop relay.
