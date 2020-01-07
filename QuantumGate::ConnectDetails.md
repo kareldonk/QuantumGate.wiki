@@ -5,7 +5,7 @@
 ```cpp
 struct ConnectDetails
 {
-    PeerLUID peerLUID{ 0 };
+    PeerLUID PeerLUID{ 0 };
     PeerUUID PeerUUID;
     bool IsAuthenticated{ false };
     bool IsRelayed{ false };
