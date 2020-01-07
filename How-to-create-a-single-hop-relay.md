@@ -118,17 +118,19 @@ const auto cresult = qg.ConnectTo(std::move(cparams),
     {
         if (cdresult.Succeeded())
         {
-            std::wcout << L"Relay connected (peer LUID " << pluid << L")";
+            std::wcout << L"Relay connected (peer LUID " << pluid << L")\r\n";
         }
-        else std::wcout << L"Relay connection failed" << cdresult;
+        else std::wcout << L"Relay connection failed (" << cdresult << L")\r\n";
     }
 );
 
 if (!cresult)
 {
-    std::wcout << L"Failed to connect: " << cresult;
+    std::wcout << L"Failed to connect (" << cresult << L")\r\n";
 }
 ```
+
+See [`QuantumGate::Local::ConnectTo`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::ConnectTo) for more details about the connect function and the parameters used.
 
 The complete code then becomes:
 
@@ -148,15 +150,15 @@ if (result.Succeeded())
         {
             if (cdresult.Succeeded())
             {
-                std::wcout << L"Relay connected (peer LUID " << pluid << L")";
+                std::wcout << L"Relay connected (peer LUID " << pluid << L")\r\n";
             }
-            else std::wcout << L"Relay connection failed" << cdresult;
+            else std::wcout << L"Relay connection failed (" << cdresult << L")\r\n";
         }
     );
 
     if (!cresult)
     {
-        std::wcout << L"Failed to connect: " << cresult;
+        std::wcout << L"Failed to connect (" << cresult << L")\r\n";
     }
 
     std::wcin.ignore();
