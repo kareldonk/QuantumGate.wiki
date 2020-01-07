@@ -1,8 +1,8 @@
 # Introduction
 
-This tutorial will explain how to create a relay connection with two hops between two peers using QuantumGate. It's important to read the [basics about relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) first before you continue. This tutorial also builds upon the tutorial on [how to create a single hop relay](https://github.com/kareldonk/QuantumGate/wiki/How-to-create-a-single-hop-relay); make sure to try that one out first before you continue.
+This tutorial will explain how to create a relayed connection with two hops between two peers using QuantumGate. It's important to read the [basics about relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) first before you continue. This tutorial also builds upon the tutorial on [how to create a single hop relay](https://github.com/kareldonk/QuantumGate/wiki/How-to-create-a-single-hop-relay); make sure to try that one out first before you continue.
 
-In this tutorial we'll be making a relay connection between two peers using two hops. The same techniques can be used to create relays with more than two hops. The following image shows the kind of connection we're going to create.
+In this tutorial we'll be making a relayed connection between two peers using two hops. The same techniques can be used to create relays with more than two hops. The following image shows the kind of connection we're going to create.
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/relay_abc.jpg)
 
@@ -18,7 +18,7 @@ On all peers/machines we're going to be running a single instance of QuantumGate
 
 # Configuration requirements
 
-The instances of QuantumGate running on all the peers need to be configured to allow relay connections and to accept connections from each other's IP addresses. For details on how to do this, refer to the [configuration requirements](https://github.com/kareldonk/QuantumGate/wiki/How-to-create-a-single-hop-relay#configuration-requirements) section of the single hop relay tutorial.
+The instances of QuantumGate running on all the peers need to be configured to allow relayed connections and to accept connections from each other's IP addresses. For details on how to do this, refer to the [configuration requirements](https://github.com/kareldonk/QuantumGate/wiki/How-to-create-a-single-hop-relay#configuration-requirements) section of the single hop relay tutorial.
 
 Specifically, peer A will need to be configured to allow connections from peer B's IP address. Peer B will need to be configured to allow connections from **both** peer A and peer C's IP addresses. And peer C will need to be configured to allow connections from peer B's IP address.
 
