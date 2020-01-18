@@ -10,6 +10,7 @@ Certain often used callback function types are declared with `using` statements 
 | --- |
 | [`QuantumGate::ConnectCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ConnectCallback) |
 | [`QuantumGate::DisconnectCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::DisconnectCallback) |
+| [`QuantumGate::SendCallback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::SendCallback)|
 
 ### Extender
 
