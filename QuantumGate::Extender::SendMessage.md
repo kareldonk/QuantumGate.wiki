@@ -1,4 +1,4 @@
-Sends data to a peer on the network. This function attempts to send as much data as possible depending on the room available in the peer send buffer. If the peer send buffer is full the function call fails and can be retried. If some, or all, data has been sent, the function returns the size of the data in bytes that it was able to send. The rest of the data can then be sent in another call to the function.
+Sends data to a peer on the network. This function attempts to send as much data as possible depending on the room available in the peer send buffer. If the peer send buffer is full the function call fails and can be retried. If some, or all, data has been sent, the function returns the size of the data in bytes that it was able to send. The rest of the data can then be sent in another call to the function (after removing the data that was already sent from the buffer).
 
 ### Signature
 
