@@ -22,3 +22,4 @@ Following is a list of tutorials on how to use specific features of QuantumGate.
 #### TestApp
 
 - [Getting started with the QuantumGate TestApp](https://github.com/kareldonk/QuantumGate/wiki/Getting-started-with-the-QuantumGate-TestApp)
+- [Using the QuantumGate TestApp as a SOCKS5 Proxy](https://github.com/kareldonk/QuantumGate/wiki/Using-the-QuantumGate-TestApp-as-a-SOCKS5-Proxy)
