@@ -8,7 +8,7 @@ For the purposes of this guide we'll be using the TestApp on two computers and c
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/connection.jpg)
 
-We'll also assume that the mentioned computers are configured with the IP addresses shown below. You should use the actual IP addresses of the computers you're using to try this tutorial out.
+We'll also assume that the mentioned computers are configured with the IP addresses shown below. You should use the actual IP addresses of the computers you're using to try this tutorial out. If you're using two computers on the Internet make sure to use their public IP addresses and not the ones on the internal network (behind a NAT).
 
 | Peer / Computer | IP Address | TCP Port |
 | --- | --- | --- |
@@ -92,6 +92,8 @@ After the QuantumGate instance has successfully started it's possible to connect
 Specify the IP address, port and passphrase used by computer B and then click the 'OK' button. The TestApp will then try to connect to computer B. You can monitor the progress through the output in the console window. Once a connection has been successfully established it will appear in the 'Connected peers' list on the 'Main' tab in the TestApp.
 
 If you continue to get security related error messages in the console when connecting, you may also need to check the reputations of the IP addresses involved on each instance and make sure that they have a good reputation. This can be done by going into the 'Local' menu and then choosing the 'IPReputations' option. Then choose to reset the reputations if they are below acceptable levels. This can sometimes happen when trying to connect to instances multiple times that were initially not configured to accept connections from the IP addresses and peer identities you were using.
+
+Also make sure that computer B is configured to allow incoming connections on the port you are using ('999' in this example). Specifically check that the (Windows) firewall is configured to allow incoming connections to the TestApp on the port you are using.
 
 # Peer Information
 
