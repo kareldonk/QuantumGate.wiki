@@ -18,3 +18,7 @@ Following is a list of tutorials on how to use specific features of QuantumGate.
 
 - [How to create a single hop relay](https://github.com/kareldonk/QuantumGate/wiki/How-to-create-a-single-hop-relay)
 - [How to create a two hop relay](https://github.com/kareldonk/QuantumGate/wiki/How-to-create-a-two-hop-relay)
+
+#### TestApp
+
+- [Getting started with the QuantumGate TestApp](https://github.com/kareldonk/QuantumGate/wiki/Getting-started-with-the-QuantumGate-TestApp)
