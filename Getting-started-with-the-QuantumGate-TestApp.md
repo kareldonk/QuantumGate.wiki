@@ -93,7 +93,7 @@ Specify the IP address, port and passphrase used by computer B and then click th
 
 If you continue to get security related error messages in the console when connecting, you may also need to check the reputations of the IP addresses involved on each instance and make sure that they have a good reputation. This can be done by going into the 'Local' menu and then choosing the 'IPReputations' option. Then choose to reset the reputations if they are below acceptable levels. This can sometimes happen when trying to connect to instances multiple times that were initially not configured to accept connections from the IP addresses and peer identities you were using.
 
-Also make sure that computer B is configured to allow incoming connections on the port you are using ('999' in this example). Specifically check that the (Windows) firewall is configured to allow incoming connections to the TestApp on the port you are using.
+Also make sure that computer B is configured to allow incoming connections on the port you are using (`999` in this example). Specifically check that the (Windows) firewall is configured to allow incoming connections to the TestApp on the port you are using.
 
 # Peer Information
 
