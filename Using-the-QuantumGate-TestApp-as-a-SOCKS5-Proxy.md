@@ -54,6 +54,6 @@ When combining the above features and possibilities with the [relay functionalit
 
 # Conclusion
 
-Hopefully this tutorial has given you a glimpse of what's possible when using QuantumGate. Remember that the full source code for the [TestApp](https://github.com/kareldonk/QuantumGate/tree/master/Test/TestApp) and the [Sock5 Extender](https://github.com/kareldonk/QuantumGate/tree/master/Test/Socks5Extender) are available and you can use that as a basis to build your own applications on top of QuantumGate.
+Hopefully this tutorial has given you a glimpse of what's possible when using QuantumGate. Remember that the full source code for the [TestApp](https://github.com/kareldonk/QuantumGate/tree/master/Test/TestApp) and the [Socks5 Extender](https://github.com/kareldonk/QuantumGate/tree/master/Test/Socks5Extender) are available and you can use that as a basis to build your own applications on top of QuantumGate.
 
 The Socks5 Extender is built and used for testing purposes and is a very simply extender that was initially programmed in less than 5 days (easy since QuantumGate does most of the heavy lifting). As such, **the Socks5 Extender should NOT be used in production environments and security critical situations.**
