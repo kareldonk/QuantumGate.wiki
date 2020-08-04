@@ -1,4 +1,4 @@
-Gets a `QuantumGate::Peer` object representing a (connected) peer on the local instance. Use the [`QueryPeers()`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::QueryPeers) member function to get the peers connected to the local instance.
+Gets a [`QuantumGate::Peer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer) object representing a (connected) peer on the local instance. Use the [`QueryPeers()`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::QueryPeers) member function to get the peers connected to the local instance.
 
 ### Signature
 
@@ -20,4 +20,4 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 | --- | --- |
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::NotRunning` | The operation failed because the instance isn't running. |
-| `QuantumGate::ResultCode::PeerNotFound` | The operation failed because the peer wasn't found. |
+| `QuantumGate::ResultCode::PeerNotFound` | The operation failed because the peer wasn't found. The `PeerLUID` may be invalid or the peer may have been disconnected and removed in the mean time. |
