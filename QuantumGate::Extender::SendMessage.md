@@ -28,6 +28,7 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 | --- | --- |
 | `QuantumGate::ResultCode::Succeeded` | The operation succeeded. |
 | `QuantumGate::ResultCode::Failed` | The operation failed. |
+| `QuantumGate::ResultCode::FailedRetry` | The operation failed but can be retried. This can happen when the extender is not yet (fully) ready. |
 | `QuantumGate::ResultCode::OutOfMemory` | The operation failed because of a memory allocation failure. |
 | `QuantumGate::ResultCode::PeerNotFound` | The operation failed because the peer wasn't found. |
 | `QuantumGate::ResultCode::PeerNoExtender` | The operation failed because the peer doesn't have the extender running. |
