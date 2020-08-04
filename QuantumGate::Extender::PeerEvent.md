@@ -10,5 +10,6 @@
 | [`GetType`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::PeerEvent::GetType) | Returns the peer event type. |
 | [`GetPeerLUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::PeerEvent::GetPeerLUID) | Returns the Locally Unique Identifier of the peer causing the event. |
 | [`GetPeerUUID`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::PeerEvent::GetPeerUUID) | Returns the Universally Unique Identifier of the peer causing the event. |
+| [`GetPeer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::PeerEvent::GetPeer) | Returns the peer causing the event. |
 | [`GetMessageData`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::PeerEvent::GetMessageData) | Returns a pointer to the message data of the event. |
 
