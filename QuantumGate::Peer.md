@@ -27,6 +27,7 @@
 | --- | --- |
 | [`IsConnected`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::IsConnected) | Checks whether or not the peer is (still) connected to the local instance. |
 | [`GetConnectionType`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetConnectionType) | Gets the connection type. |
+| [`GetConnectionAlgorithms`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetConnectionAlgorithms) | Gets the algorithms used during the connection to the peer. |
 | [`GetConnectedTime`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetConnectedTime) | Gets the number of milliseconds that the peer has been connected. |
 | [`GetPeerProtocolVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetPeerProtocolVersion) | Gets the QuantumGate protocol version of the peer. |
 | [`IsAuthenticated`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::IsAuthenticated) | Checks whether or not the peer is authenticated. |
