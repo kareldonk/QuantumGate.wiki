@@ -42,6 +42,7 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | [`QuantumGate::Local::Environment::EthernetInterface`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Environment::EthernetInterface) | Contains details about an Ethernet interface. |
 | [`QuantumGate::Local::Environment::IPAddressDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Environment::IPAddressDetails) | Contains details about an IP address. |
 | [`QuantumGate::Local::Environment::PublicIPAddressDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Environment::PublicIPAddressDetails) | Contains public details for an IP address. |
+| [`QuantumGate::Peer::ConnectionAlgorithms`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::ConnectionAlgorithms) | Contains details about the algorithms used during a connection to a peer. |
 | [`QuantumGate::Peer::Details`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::Details) | Contains details about a peer. |
 | [`QuantumGate::PeerKeys`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerKeys) | Contains a public and private key-pair for a peer. |
 | [`QuantumGate::PeerQueryParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::PeerQueryParameters) | Used to query a QuantumGate instance for peers. |
