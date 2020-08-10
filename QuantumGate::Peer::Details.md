@@ -7,6 +7,7 @@ struct Details
 {
     PeerUUID PeerUUID;
     PeerConnectionType ConnectionType{ PeerConnectionType::Unknown };
+    ConnectionAlgorithms ConnectionAlgorithms;
     bool IsAuthenticated{ false };
     bool IsRelayed{ false };
     bool IsUsingGlobalSharedSecret{ false };
@@ -29,6 +30,7 @@ struct Details
 | --- | --- |
 | `PeerUUID ` | The Universally Unique Identifier of the peer on the QuantumGate network. |
 | `ConnectionType` | The connection type. See [QuantumGate Types](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more information. |
+| `ConnectionAlgorithms` | The algorithms used during the connection to the peer. See [`QuantumGate::Peer::ConnectionAlgorithms`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::ConnectionAlgorithms) for more information. |
 | `IsAuthenticated` | Indicates whether the peer is authenticated. |
 | `IsRelayed` | Indicates whether the connection to the peer is relayed. |
 | `IsUsingGlobalSharedSecret` | Indicates whether the connection to the peer is using a [global shared secret](https://github.com/kareldonk/QuantumGate/wiki/Global-Shared-Secret). |
