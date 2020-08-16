@@ -36,7 +36,6 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | [`QuantumGate::Access::PeerAccessSettings`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::PeerAccessSettings) | Contains access settings for a peer. |
 | [`QuantumGate::Algorithms`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Algorithms) | Contains sets of algorithms. |
 | [`QuantumGate::BinaryIPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::BinaryIPAddress) | Contains details about an IP address. |
-| [`QuantumGate::ConnectDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ConnectDetails) | Contains details about a connection to a peer. |
 | [`QuantumGate::ConnectParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ConnectParameters) | Contains parameters used to connect to another peer. |
 | [`QuantumGate::Extender::PeerEvent::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::PeerEvent::Result) | Contains the result of processing a peer event. |
 | [`QuantumGate::Local::Environment::EthernetInterface`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Environment::EthernetInterface) | Contains details about an Ethernet interface. |
