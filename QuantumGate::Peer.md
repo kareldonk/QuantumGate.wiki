@@ -30,9 +30,9 @@
 | [`GetConnectionAlgorithms`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetConnectionAlgorithms) | Gets the algorithms used during the connection to the peer. |
 | [`GetConnectedTime`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetConnectedTime) | Gets the number of milliseconds that the peer has been connected. |
 | [`GetPeerProtocolVersion`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetPeerProtocolVersion) | Gets the QuantumGate protocol version of the peer. |
-| [`IsAuthenticated`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::IsAuthenticated) | Checks whether or not the peer is authenticated. |
-| [`IsRelayed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::IsRelayed) | Checks whether or not the connection to the peer is relayed. |
-| [`IsUsingGlobalSharedSecret`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::IsUsingGlobalSharedSecret) | Checks whether or not a Global Shared Secret is used for the connection to the peer. |
+| [`GetAuthenticated`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetAuthenticated) | Checks whether or not the peer is authenticated. |
+| [`GetRelayed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetRelayed) | Checks whether or not the connection to the peer is relayed. |
+| [`GetUsingGlobalSharedSecret`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetUsingGlobalSharedSecret) | Checks whether or not a Global Shared Secret is used for the connection to the peer. |
 | [`GetLocalIPEndpoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetLocalIPEndpoint) | Gets the  local endpoint of the peer. |
 | [`GetPeerIPEndpoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetPeerIPEndpoint) | Gets the remote endpoint of the peer. |
 
