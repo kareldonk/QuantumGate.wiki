@@ -3,7 +3,7 @@ Returns whether or not a peer is allowed to connect to the instance.
 ### Signature
 
 ```cpp
-Result<bool> IsPeerAllowed(const PeerUUID& puuid) const noexcept;
+Result<bool> GetPeerAllowed(const PeerUUID& puuid) const noexcept;
 ```
 
 ### Parameters
