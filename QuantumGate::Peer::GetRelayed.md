@@ -3,7 +3,7 @@ Checks whether or not the connection to the peer is relayed.
 ### Signature
 
 ```cpp
-Result<bool> IsRelayed() const noexcept;
+Result<bool> GetRelayed() const noexcept;
 ```
 ### Return values
 
