@@ -8,7 +8,7 @@ Initiates a connection to a peer on the network.
             ConnectCallback&& function) noexcept;
    ```
 2) ```cpp
-    Result<ConnectDetails> ConnectTo(ConnectParameters&& params) noexcept;
+    Result<Peer> ConnectTo(ConnectParameters&& params) noexcept;
    ```
 
 For more information on the parameters and return values, see [`QuantumGate::Local::ConnectTo`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::ConnectTo).
