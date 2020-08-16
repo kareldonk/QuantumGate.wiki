@@ -3,13 +3,13 @@ Checks whether or not an IP address is allowed to connect to the instance. Wheth
 ### Signature
 
 1) ```cpp
-   Result<bool> IsIPAllowed(const WChar* ip_str, const CheckType check) const noexcept;
+   Result<bool> GetIPAllowed(const WChar* ip_str, const CheckType check) const noexcept;
    ```
 2) ```cpp
-   Result<bool> IsIPAllowed(const String& ip_str, const CheckType check) const noexcept;
+   Result<bool> GetIPAllowed(const String& ip_str, const CheckType check) const noexcept;
    ```
 3) ```cpp
-   Result<bool> IsIPAllowed(const IPAddress& ip, const CheckType check) const noexcept;
+   Result<bool> GetIPAllowed(const IPAddress& ip, const CheckType check) const noexcept;
    ```
 
 ### Parameters
