@@ -3,7 +3,7 @@ Checks whether or not the peer is authenticated.
 ### Signature
 
 ```cpp
-Result<bool> IsAuthenticated() const noexcept;
+Result<bool> GetAuthenticated() const noexcept;
 ```
 ### Return values
 
