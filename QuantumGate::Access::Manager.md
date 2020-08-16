@@ -9,7 +9,7 @@ QuantumGate::Local::GetAccessManager`](https://github.com/kareldonk/QuantumGate/
 
 | Name | Description |
 | --- | --- |
-| [`IsIPAllowed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::IsIPAllowed) | Checks whether or not an IP address is allowed to connect to the instance. |
+| [`GetIPAllowed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::GetIPAllowed) | Checks whether or not an IP address is allowed to connect to the instance. |
 
 #### IP Filters
 
@@ -53,7 +53,7 @@ By default no peers are allowed unless they have explicitly been added, and/or, 
 | [`UpdatePeer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::UpdatePeer) | Updates the access settings for a peer on the instance. |
 | [`RemovePeer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::RemovePeer) | Removes access settings for a peer from the instance. |
 | [`RemoveAllPeers`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::RemoveAllPeers) | Removes all peer access settings from the instance. |
-| [`IsPeerAllowed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::IsPeerAllowed) | Returns whether or not a peer is allowed to connect to the instance. |
+| [`GetPeerAllowed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::GetPeerAllowed) | Returns whether or not a peer is allowed to connect to the instance. |
 | [`SetPeerAccessDefault`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::SetPeerAccessDefault) | Sets the default peer access settings for the instance. |
 | [`GetPeerAccessDefault`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::GetPeerAccessDefault) | Returns the default peer access settings for the instance. |
 | [`GetAllPeers`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::GetAllPeers) | Returns a collection of all peer access settings for the instance. |
