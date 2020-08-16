@@ -3,7 +3,7 @@ Checks whether or not a [Global Shared Secret](https://github.com/kareldonk/Quan
 ### Signature
 
 ```cpp
-Result<bool> IsUsingGlobalSharedSecret() const noexcept;
+Result<bool> GetUsingGlobalSharedSecret() const noexcept;
 ```
 ### Return values
 
