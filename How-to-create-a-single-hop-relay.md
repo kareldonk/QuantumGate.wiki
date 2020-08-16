@@ -120,13 +120,13 @@ cparams.Relay.Hops = 1;
 
 const auto cresult = qg.ConnectTo(std::move(cparams),
     [](QuantumGate::PeerLUID pluid,
-       QuantumGate::Result<QuantumGate::ConnectDetails> cdresult) mutable noexcept
+       QuantumGate::Result<QuantumGate::Peer> presult) mutable noexcept
     {
-        if (cdresult.Succeeded())
+        if (presult.Succeeded())
         {
             std::wcout << L"Relay connected (peer LUID " << pluid << L")\r\n";
         }
-        else std::wcout << L"Relay connection failed (" << cdresult << L")\r\n";
+        else std::wcout << L"Relay connection failed (" << presult << L")\r\n";
     }
 );
 
@@ -152,13 +152,13 @@ if (result.Succeeded())
 
     const auto cresult = qg.ConnectTo(std::move(cparams),
         [](QuantumGate::PeerLUID pluid,
-           QuantumGate::Result<QuantumGate::ConnectDetails> cdresult) mutable noexcept
+           QuantumGate::Result<QuantumGate::Peer> presult) mutable noexcept
         {
-            if (cdresult.Succeeded())
+            if (presult.Succeeded())
             {
                 std::wcout << L"Relay connected (peer LUID " << pluid << L")\r\n";
             }
-            else std::wcout << L"Relay connection failed (" << cdresult << L")\r\n";
+            else std::wcout << L"Relay connection failed (" << presult << L")\r\n";
         }
     );
 
@@ -222,13 +222,13 @@ cparams.Relay.GatewayPeer = QuantumGate::PeerLUID{ 1218565228574192743 };
 
 const auto cresult = qg.ConnectTo(std::move(cparams),
     [](QuantumGate::PeerLUID pluid,
-       QuantumGate::Result<QuantumGate::ConnectDetails> cdresult) mutable noexcept
+       QuantumGate::Result<QuantumGate::Peer> presult) mutable noexcept
     {
-        if (cdresult.Succeeded())
+        if (presult.Succeeded())
         {
             std::wcout << L"Relay connected (peer LUID " << pluid << L")\r\n";
         }
-        else std::wcout << L"Relay connection failed (" << cdresult << L")\r\n";
+        else std::wcout << L"Relay connection failed (" << presult << L")\r\n";
     }
 );
 
