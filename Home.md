@@ -14,6 +14,10 @@ To get started you might want to take a look at the [various examples](https://g
 
 Following is a list of tutorials on how to use specific features of QuantumGate.
 
+#### Samples
+
+- [Building a Chat Application using the QuantumGate P2P Networking library](https://github.com/kareldonk/QuantumGate/wiki/Building-a-Chat-Application-using-the-QuantumGate-P2P-Networking-library)
+
 #### Relays
 
 - [How to create a single hop relay](https://github.com/kareldonk/QuantumGate/wiki/How-to-create-a-single-hop-relay)
