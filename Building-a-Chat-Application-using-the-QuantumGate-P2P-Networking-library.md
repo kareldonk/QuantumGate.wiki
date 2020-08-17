@@ -6,7 +6,7 @@ In this tutorial we'll take a look at a sample chat application that demonstrate
 
 # Creating the project
 
-For this chat application I've chosen to use the Microsoft C++/WinRT framework for the UI. You can [download the C++/WinRT extension](https://marketplace.visualstudio.com/items?itemName=CppWinRTTeam.cppwinrt101804264) for Visual Studio from the marketplace. The extension adds some additional C++ project templates in Visual Studio. For this article I used Visual Studio 2019, and chose the Blank App (C++/WinRT) template while creating a new solution.
+For this chat application I've chosen to use the Microsoft C++/WinRT framework for the UI. You can [download the C++/WinRT extension](https://marketplace.visualstudio.com/items?itemName=CppWinRTTeam.cppwinrt101804264) for Visual Studio from the marketplace. The extension adds some additional C++ project templates in Visual Studio. For this tutorial I used Visual Studio 2019, and chose the Blank App (C++/WinRT) template while creating a new solution.
 
 ![Screenshot](https://github.com/kareldonk/QuantumGate-ChatApp-Sample/blob/master/Screenshots/vsapptemplate.jpg)
 
@@ -14,11 +14,11 @@ After you've gone through the "Create a new project" wizard, you will also need 
 
 You'll now need to specify in the project properties (right click on the project name in Visual Studio and choose Properties) where the compiler can look for the QuantumGate header file and library files. This can be done in the VC++ Directories section as seen in the screenshot below. At the Include Directories you will need to add the `QuantumgateLib\API` subfolder that comes with QuantumGate so that the compiler will find the `QuantumGate.h` header file located there. And at the Library Directories you will need to specify the location of the `QuantumGate*.lib` files that you will link to. Note in the screenshot that variables have been used in the path for the Configuration and Platform subfolder names so that the compiler will choose the right one based on the configuration and platform you're compiling for.
 
-![Screenshot](https://github.com/kareldonk/QuantumGate-ChatApp-Sample/blob/master/Screenshots/vsset1.jpg)
+![Screenshot](https://github.com/kareldonk/QuantumGate-ChatApp-Sample/blob/master/Screenshots/vsset2.jpg)
 
 Since QuantumGate requires C++20 features as of this writing, you'll also need to configure your project to use the latest C++ features. This can be done under the C++ Language Standard option as seen in the below screenshot. You'll need to specify "Features from the latest C++ working draft (/std:c++latest)".
 
-![Screenshot](https://github.com/kareldonk/QuantumGate-ChatApp-Sample/blob/master/Screenshots/vsset2.jpg)
+![Screenshot](https://github.com/kareldonk/QuantumGate-ChatApp-Sample/blob/master/Screenshots/vsset1.jpg)
 
 Next you'll have to actually include the QuantumGate header and library files in your project. There are various ways of doing this, but in this project I've chosen to add it to the `pch.h` precompiled header file that Visual Studio generated for the project. You'll need to add the following piece of code in that file:
 
