@@ -8,22 +8,8 @@ Welcome to the QuantumGate wiki! If you're new you can start by reading a brief 
 
 ## Examples
 
-To get started you might want to take a look at the [various examples](https://github.com/kareldonk/QuantumGate/wiki/Examples) demonstrating QuantumGate's features and the use of the library and API.
+To get started you might want to take a look at the [various examples](https://github.com/kareldonk/QuantumGate/wiki/Examples) demonstrating QuantumGate's features and the use of the library and API. [Click here for more](https://github.com/kareldonk/QuantumGate/wiki/Examples).
 
 ## Tutorials
 
-Following is a list of tutorials on how to use specific features of QuantumGate.
-
-### Samples
-
-- [Building a Chat Application using the QuantumGate P2P Networking library](https://github.com/kareldonk/QuantumGate/wiki/Building-a-Chat-Application-using-the-QuantumGate-P2P-Networking-library)
-
-### Relays
-
-- [How to create a single hop relay](https://github.com/kareldonk/QuantumGate/wiki/How-to-create-a-single-hop-relay)
-- [How to create a two hop relay](https://github.com/kareldonk/QuantumGate/wiki/How-to-create-a-two-hop-relay)
-
-### TestApp
-
-- [Getting started with the QuantumGate TestApp](https://github.com/kareldonk/QuantumGate/wiki/Getting-started-with-the-QuantumGate-TestApp)
-- [Using the QuantumGate TestApp as a SOCKS5 Proxy](https://github.com/kareldonk/QuantumGate/wiki/Using-the-QuantumGate-TestApp-as-a-SOCKS5-Proxy)
+There are [various tutorials](https://github.com/kareldonk/QuantumGate/wiki/Tutorials) available that go into more detail in showing you how to use QuantumGate including sample applications. [Click here for more](https://github.com/kareldonk/QuantumGate/wiki/Tutorials).
