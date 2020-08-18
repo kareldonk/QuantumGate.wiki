@@ -1,4 +1,4 @@
-![QuantumGate](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/splash.jpg)
+![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/logo_whitebg.jpg)
 
 ## Welcome
 
