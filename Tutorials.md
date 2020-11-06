@@ -1,4 +1,4 @@
-Following is a list of tutorials on how to use specific features of QuantumGate.
+Following is a list of tutorials on how to use specific features of QuantumGate. More examples can be found on the [Examples page](https://github.com/kareldonk/QuantumGate/wiki/Examples).
 
 # Sample Applications
 
