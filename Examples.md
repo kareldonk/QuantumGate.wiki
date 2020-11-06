@@ -1,6 +1,6 @@
 ## Example Projects
 
-These example projects can be found in the [`Examples`](https://github.com/kareldonk/QuantumGate/tree/master/Examples) folder in the project root.
+These example projects can be found in the [`Examples`](https://github.com/kareldonk/QuantumGate/tree/master/Examples) folder in the project root. Tutorials can be found on the [Tutorials page](https://github.com/kareldonk/QuantumGate/wiki/Tutorials).
 
 | Name | Description |
 |------|-------------|
