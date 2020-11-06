@@ -162,9 +162,9 @@ QuantumGate::StartupParameters params;
 }
 ```
 
-This identity (the `UUID`, public key and private key) can be used for authentication purposes if we were to create it once and save it and distributing the `UUID` along with the public key to peers. But for this simple example we just create a new identity every time.
+This identity (the `UUID`, public key and private key) can be used for authentication purposes. If we were to create it once and save it, we could distribute **the `UUID` along with only the public key** to peers to uniquely identify the user (the private key should stay private). But for this simple example we just create a new identity every time.
 
-The we set the supported algorithms:
+Then we set the supported algorithms:
 
 ```cpp
 params.SupportedAlgorithms.Hash = {
