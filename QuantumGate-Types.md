@@ -75,6 +75,14 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | `QuantumGate::Access::PeerAccessDefault::Allowed` | Indicates that peers should be allowed access by default. |
 | `QuantumGate::Access::PeerAccessDefault::NotAllowed` | Indicates that peers should be denied access by default. |
 
+***
+
+### `QuantumGate::Local::ListenerType`
+| Value | Description |
+| --- | --- |
+| `QuantumGate::Local::ListenerType::TCP` | Specifies TCP listeners. |
+| `QuantumGate::Local::ListenerType::UDP` | Specifies UDP listeners. |
+
 
 ***
 
@@ -156,17 +164,20 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | `QuantumGate::ResultCode::TimedOut` |
 | `QuantumGate::ResultCode::Aborted` |
 | `QuantumGate::ResultCode::OutOfMemory` |
-| `QuantumGate::ResultCode::FailedListenerManagerStartup` |
+| `QuantumGate::ResultCode::FailedTCPListenerManagerStartup` |
 | `QuantumGate::ResultCode::FailedPeerManagerStartup` |
 | `QuantumGate::ResultCode::FailedRelayManagerStartup` |
 | `QuantumGate::ResultCode::FailedExtenderManagerStartup` | 
 | `QuantumGate::ResultCode::FailedKeyGenerationManagerStartup` | 
+| `QuantumGate::ResultCode::FailedUDPConnectionManagerStartup` | 
+| `QuantumGate::ResultCode::FailedUDPListenerManagerStartup` | 
 | `QuantumGate::ResultCode::NoPeersForRelay` |
 | `QuantumGate::ResultCode::PeerNotFound` |
 | `QuantumGate::ResultCode::PeerNotReady` | 
 | `QuantumGate::ResultCode::PeerNoExtender` |
 | `QuantumGate::ResultCode::PeerAlreadyExists` |
 | `QuantumGate::ResultCode::PeerSendBufferFull` |
+| `QuantumGate::ResultCode::PeerSuspended` |
 | `QuantumGate::ResultCode::AddressInvalid` |
 | `QuantumGate::ResultCode::AddressMaskInvalid` |
 | `QuantumGate::ResultCode::AddressNotFound` |
