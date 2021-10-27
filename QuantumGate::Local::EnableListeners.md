@@ -10,7 +10,7 @@ Result<> EnableListeners(const ListenerType type) noexcept;
 
 | Name | Description |
 | --- | --- |
-| `type` | The listener type to check for. See [`QuantumGate::Local::ListenerType`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for details. |
+| `type` | The listener type for which to enable listeners. See [`QuantumGate::Local::ListenerType`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for details. |
 
 ### Return values
 
