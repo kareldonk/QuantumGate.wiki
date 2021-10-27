@@ -1,4 +1,4 @@
-Returns the protocol for the endpoint.
+Returns the protocol of the endpoint.
 
 ### Signature
 
@@ -8,4 +8,4 @@ constexpr Protocol GetProtocol() const noexcept;
 
 ### Return values
 
-Returns the [`QuantumGate::IPEndpoint::Protocol`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for the endpoint.
+Returns the [`QuantumGate::IPEndpoint::Protocol`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) of the endpoint.
