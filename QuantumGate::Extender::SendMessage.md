@@ -34,4 +34,5 @@ Returns a [`QuantumGate::Result`](https://github.com/kareldonk/QuantumGate/wiki/
 | `QuantumGate::ResultCode::PeerNoExtender` | The operation failed because the peer doesn't have the extender running. |
 | `QuantumGate::ResultCode::PeerNotReady` | The operation failed because the peer wasn't ready (it may still be connecting or was disconnected). |
 | `QuantumGate::ResultCode::PeerSendBufferFull` | The operation failed because the send buffer for the peer is full. Retry sending later. |
+| `QuantumGate::ResultCode::PeerSuspended` | The operation failed because the connection to the peer is suspended. Retry sending later. |
 | `QuantumGate::ResultCode::NotRunning` | The operation failed because either the local instance or the extender isn't running. |
