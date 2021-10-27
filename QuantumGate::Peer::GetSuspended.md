@@ -1,8 +1,8 @@
 Checks whether or not the connection to the peer is (still) in the suspended state.
 
-Certain connections to peers (such as when using the UDP protocol or relayed connections where the UDP protocol is used on one or more hops) can enter a suspended state when the peer becomes unresponsive. This can happen when, for example, the peer loses access to the Internet. As soon as the local QuantumGate instance hears back from the peer the connection is put back in the active state.
+Certain connections to peers (such as when using the UDP protocol or [relayed connections](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) where the UDP protocol is used on one or more hops) can enter a suspended state when the peer becomes unresponsive. This can happen when, for example, the peer (temporarily) loses access to the Internet or switches networks (for example disconnecting from one WIFI network and connecting to another one). As soon as the local QuantumGate instance hears back from the peer the connection is put back in the active state.
 
-If the local QuantumGate instance does not hear from the peer within a specified interval (depending on the [security settings](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::SecurityParameters)), the connection eventually times out and the peer is disconnected.
+If the local QuantumGate instance does not hear from the peer within a specified interval (depending on the [security settings](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::SecurityParameters)), the suspended connection eventually times out and the peer is disconnected.
 
 ### Signature
 
