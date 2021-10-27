@@ -77,15 +77,6 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 
 ***
 
-### `QuantumGate::Local::ListenerType`
-| Value | Description |
-| --- | --- |
-| `QuantumGate::Local::ListenerType::TCP` | Specifies TCP listeners. |
-| `QuantumGate::Local::ListenerType::UDP` | Specifies UDP listeners. |
-
-
-***
-
 ### [`QuantumGate::Algorithm::Asymmetric`](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms)
 
 ***
@@ -142,6 +133,24 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | `QuantumGate::IPAddress::Family::Unspecified` | Indicates an unspecified address type. |
 | `QuantumGate::IPAddress::Family::IPv4` | Indicates an IP version 4 address. |
 | `QuantumGate::IPAddress::Family::IPv6` | Indicates an IP version 6 address. |
+
+***
+
+### `QuantumGate::IPEndpoint::Protocol`
+| Value | Description |
+| --- | --- |
+| `QuantumGate::IPEndpoint::Protocol::Unspecified` | Indicates an unspecified protocol. |
+| `QuantumGate::IPEndpoint::Protocol::ICMP` | Indicates an endpoint using the ICMP protocol. |
+| `QuantumGate::IPEndpoint::Protocol::TCP` | Indicates an endpoint using the TCP protocol. |
+| `QuantumGate::IPEndpoint::Protocol::UDP` | Indicates an endpoint using the UDP protocol. |
+
+***
+
+### `QuantumGate::Local::ListenerType`
+| Value | Description |
+| --- | --- |
+| `QuantumGate::Local::ListenerType::TCP` | Specifies TCP listeners. |
+| `QuantumGate::Local::ListenerType::UDP` | Specifies UDP listeners. |
 
 ***
 
