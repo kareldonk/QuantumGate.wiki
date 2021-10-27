@@ -15,8 +15,16 @@ struct StartupParameters
 
     struct
     {
-        bool Enable{ false };
-        Set<UInt16> TCPPorts{ 999 };
+        struct
+        {
+            bool Enable{ false };
+            Set<UInt16> Ports{ 999 };
+        } TCP;
+        struct
+        {
+            bool Enable{ false };
+            Set<UInt16> Ports{ 999 };
+        } UDP;
         bool EnableNATTraversal{ false };
     } Listeners;
 
@@ -40,8 +48,10 @@ struct StartupParameters
 | `SupportedAlgorithms` | The supported algorithms. You can add one (required) or more algorithms in the collection that you want the local instance to support. In order for peers to successfully connect to the local instance they will also need to support one or more of the same algorithms in each category. See [`QuantumGate::Algorithms`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Algorithms) for more details. |
 | `NumPreGeneratedKeysPerAlgorithm` | The number of key-pairs to generate in advance for each supported algorithm. Defaults to `5`. If `0` is specified, the Key Generation Manager is disabled and keys will be made on the fly as needed during [handshakes](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Handshake) and [key updates](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Key-Update) (which depending on the algorithm can introduce noticeable delays). |
 | `EnableExtenders` | Whether to enable extenders on startup. Defaults to `false`. |
-| `Listeners::Enable` | Whether to enable listening for incoming connections on startup. Defaults to `false`. |
-| `Listeners::TCPPorts` | Which TCP port(s) to listen on. Defaults to `999`. |
+| `Listeners::TCP::Enable` | Whether to enable listening for incoming TCP connections on startup. Defaults to `false`. |
+| `Listeners::TCP::Ports` | Which TCP port(s) to listen on. Defaults to `999`. More than one port can be specified. |
+| `Listeners::UDP::Enable` | Whether to enable listening for incoming UDP connections on startup. Defaults to `false`. |
+| `Listeners::UDP::Ports` | Which UDP port(s) to listen on. Defaults to `999`. More than one port can be specified. |
 | `Listeners::EnableNATTraversal` | Whether NAT traversal is enabled. Defaults to `false`. |
 | `Relays::Enable` | Whether to enable relays on startup.  Defaults to `false`. |
 | `Relays::IPv4ExcludedNetworksCIDRLeadingBits` | The CIDR leading bits of the IPv4 network address spaces of the source and destination endpoints to exclude from the relay link.  Defaults to `16`. See [QuantumGate Relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) for more details. |
