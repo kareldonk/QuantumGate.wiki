@@ -9,6 +9,8 @@ struct SecurityParameters
     {
         bool UseConditionalAcceptFunction{ true };
         std::chrono::seconds ConnectTimeout{ 0 };
+        std::chrono::seconds SuspendTimeout{ 60 };
+        std::chrono::seconds MaxSuspendDuration{ 60 };
         std::chrono::milliseconds MaxHandshakeDelay{ 0 };
         std::chrono::seconds MaxHandshakeDuration{ 0 };
         std::chrono::seconds IPReputationImprovementInterval{ 0 };
@@ -31,7 +33,8 @@ struct SecurityParameters
     struct
     {
         std::chrono::seconds ConnectTimeout{ 0 };
-        std::chrono::seconds GracePeriod{ 0 };	
+        std::chrono::seconds GracePeriod{ 0 };
+        std::chrono::seconds MaxSuspendDuration{ 60 };	
 
         struct
         {
@@ -39,6 +42,15 @@ struct SecurityParameters
             std::chrono::seconds Interval{ 0 };
         } IPConnectionAttempts;
     } Relay;
+
+    struct
+    {
+        Size ConnectCookieRequirementThreshold{ 10 };
+        std::chrono::seconds CookieExpirationInterval{ 120 };
+        std::chrono::milliseconds MaxMTUDiscoveryDelay{ 0 };
+        Size MaxNumDecoyMessages{ 0 };
+        std::chrono::milliseconds MaxDecoyMessageInterval{ 1000 };
+    } UDP;
 
     struct
     {
@@ -70,6 +82,8 @@ struct SecurityParameters
 | --- | --- |
 | `General::UseConditionalAcceptFunction` | Whether to use the conditional accept function before accepting connections. The conditional accept function allows QuantumGate to determine if it should accept a TCP/IP connection from a specific IP address **before the connection is accepted by the operating system**. If this option is disabled, the operating system accepts the connection, and QuantumGate can later close the connection when it determines that it doesn't want to accept it based on the security configuration. However, in this last case, the peer knows that the connection was initially established and then closed, and so it knows that somebody was listening. For more details see the [documentation on MSDN](https://docs.microsoft.com/en-us/windows/desktop/winsock/so-conditional-accept). |
 | `General::ConnectTimeout` | The maximum number of seconds to wait for a connection to be established. |
+| `General::SuspendTimeout` | The maximum number of seconds of inactivity after which a connection gets suspended (only for endpoints that support suspending connections). |
+| `General::MaxSuspendDuration` | The maximum number of seconds that a connection may be suspended before the peer is disconnected (only for endpoints that support suspending connections). |
 | `General::MaxHandshakeDelay` | The maximum number of milliseconds to delay a handshake. This should be smaller than the handshake duration. |
 | `General::MaxHandshakeDuration` | The maximum number of seconds a handshake may last after connecting before the peer is disconnected. This should be larger than the handshake delay. |
 | `General::IPReputationImprovementInterval` | The period of time in seconds after which the reputation of an IP address gets slightly improved. |
@@ -91,8 +105,19 @@ struct SecurityParameters
 | --- | --- |
 | `Relay::ConnectTimeout` | The maximum number of seconds to wait for a [relay](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) link to be established. |
 | `Relay::GracePeriod` | The number of seconds after a relay is closed to still silently accept messages for that relay link. |
+| `Relay::MaxSuspendDuration` | The maximum number of seconds that a relay link may be suspended before it is closed/removed. |
 | `Relay::IPConnectionAttempts::MaxPerInterval` | The maximum number of allowed relay connection attempts per interval before the IP address gets blocked |
 | `Relay::IPConnectionAttempts::Interval` | The period of time in seconds after which the relay connection attempts are reset to 0 for an IP address |
+
+#### UDP
+
+| Name | Description |
+| --- | --- |
+| `UDP::ConnectCookieRequirementThreshold` | The number of incoming connections that may be in the process of being established after which a cookie is required. |
+| `UDP::CookieExpirationInterval` | The number of seconds after which a cookie expires. |
+| `UDP::MaxMTUDiscoveryDelay` | The maximum number of milliseconds to wait before starting MTU discovery after connecting to a peer. |
+| `UDP::MaxNumDecoyMessages` | The maximum number of decoy messages to send during the connection handshake. |
+| `UDP::MaxDecoyMessageInterval` | The maximum time interval in milliseconds for sending decoy messages during the connection handshake. |
 
 #### Messages
 
