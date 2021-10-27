@@ -6,20 +6,21 @@ Constructs a `QuantumGate::IPEndpoint` object.
    IPEndpoint() noexcept;
    ```
 2) ```cpp
-   IPEndpoint(const IPAddress& ipaddr, const UInt16 port) noexcept;
+   IPEndpoint(const Protocol protocol, const IPAddress& ipaddr, const UInt16 port) noexcept;
    ```
 3) ```cpp
-   IPEndpoint(const IPAddress& ipaddr, const UInt16 port,
+   IPEndpoint(const Protocol protocol, const IPAddress& ipaddr, const UInt16 port,
        const RelayPort rport, const RelayHop hop) noexcept;
    ```
 4) ```cpp
-   IPEndpoint(const sockaddr_storage* addr);
+   IPEndpoint(const Protocol protocol, const sockaddr_storage* addr);
    ```
 
 ### Parameters
 
 | Name | Description |
 | --- | --- |
+| `protocol` | The protocol to use for the endpoint. See [`QuantumGate::IPEndpoint::Protocol`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for more details. |
 | `ipaddr` | The IP address of the endpoint. See [`QuantumGate::IPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress) for more details. |
 | `port` | The TCP/UDP port of the endpoint. |
 | `rport` | The relay port of the endpoint. |
