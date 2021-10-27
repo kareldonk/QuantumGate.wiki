@@ -129,6 +129,8 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | --- | --- |
 | `QuantumGate::Extender::PeerEvent::Type::Unknown` | Indicates an unknown event. |
 | `QuantumGate::Extender::PeerEvent::Type::Connected` | Indicates a connect event. |
+| `QuantumGate::Extender::PeerEvent::Type::Suspended` | Indicates a suspend event. |
+| `QuantumGate::Extender::PeerEvent::Type::Resumed` | Indicates a resume (from suspended) event. |
 | `QuantumGate::Extender::PeerEvent::Type::Disconnected` | Indicates a disconnect event. |
 | `QuantumGate::Extender::PeerEvent::Type::Message` | Indicates a message event. |
 
