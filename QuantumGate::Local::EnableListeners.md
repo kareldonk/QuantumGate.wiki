@@ -1,10 +1,16 @@
-Enables and starts the listeners for the instance. When the listeners are enabled the QuantumGate instance is able to listen for and accept incoming connections from peers.
+Enables and starts the specified listeners for the instance. When the listeners are enabled the QuantumGate instance is able to listen for and accept incoming connections from peers.
 
 ### Signature
 
 ```cpp
-Result<> EnableListeners() noexcept;
+Result<> EnableListeners(const ListenerType type) noexcept;
 ```
+
+### Parameters
+
+| Name | Description |
+| --- | --- |
+| `type` | The listener type to check for. See [`QuantumGate::Local::ListenerType`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Types) for details. |
 
 ### Return values
 
