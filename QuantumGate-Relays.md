@@ -44,7 +44,7 @@ On the QuantumGate network relayed connections are distinguished based on their 
 
 Because peers can serve multiple relayed connections over the same normal connection between each other ([multiplexing](https://en.wikipedia.org/wiki/Multiplexing)), they can use the Relay Port number to distinguish between relayed connections and route messages accordingly. The advantage of serving multiple relayed connections over a single normal connection is that it becomes more difficult to perform traffic analysis and to determine the real source and destination of the transmitted data, especially when multiple hops are involved.
 
-The source and destination endpoints of a relayed connection are displayed in the following format: [IP Address]:[TCP Port Number]:[Relay Port Number], e.g. `192.168.1.10:999:748383123929`.
+The source and destination endpoints of a relayed connection are displayed in the following format: [IP Address]:[TCP/UDP Port Number]:[Relay Port Number], e.g. `192.168.1.10:999:748383123929`.
 
 ## Example 1
 
