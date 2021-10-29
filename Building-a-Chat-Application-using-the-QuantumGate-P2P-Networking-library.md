@@ -186,14 +186,14 @@ params.SupportedAlgorithms.Compression = {
 
 Note that for each category of algorithms [we can add more](https://github.com/kareldonk/QuantumGate/wiki/Supported-Algorithms) and QuantumGate will select one based on what both peers support (there has to be some overlap). However in this code we only provide one for each category.
 
-We then tell QuantumGate to start listening for incoming connections on port `999` and immediately start any extenders that we have added.
+We then tell QuantumGate to start listening for incoming connections on TCP port `999` and immediately start any extenders that we have added.
 
 ```cpp
 // Listen for incoming connections on startup
-params.Listeners.Enable = true;
+params.Listeners.TCP.Enable = true;
 
 // Listen for incoming connections on these ports
-params.Listeners.TCPPorts = { 999 };
+params.Listeners.TCP.Ports = { 999 };
 
 // Start extenders on startup
 params.EnableExtenders = true;
