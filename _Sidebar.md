@@ -2,6 +2,7 @@
 
 ## Technical
 
+- [UDP Protocol](https://github.com/kareldonk/QuantumGate/wiki/UDP-Protocol)
 - [Relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays)
 - [Noise](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Noise)
 - [Handshake](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Handshake)
