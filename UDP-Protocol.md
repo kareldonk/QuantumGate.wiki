@@ -22,7 +22,7 @@ This support for IP/Network roaming can also add to the confusion when it comes 
 
 ## Support for long-lived connections with interruptions
 
-The ability to suspend and resume UDP connections by QuantumGate allows for maintaining long-lived connections that can span days or weeks **with interruptions in between**. The amount if time for which a UDP connection can be suspended is [configurable](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::SecurityParameters) in QuantumGate. This allows for the following example scenarios:
+The ability to suspend and resume UDP connections by QuantumGate allows for maintaining long-lived connections that can span days or weeks **with interruptions in between**. The amount of time for which a UDP connection can be suspended is [configurable](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::SecurityParameters) in QuantumGate. This allows for the following example scenarios:
 
 1. Putting a computer to sleep at night, wake up in the morning and continue using a connection to a VPN running QuantumGate without having to do a completely new handshake to establish the connection again.
 2. Losing Internet access for many hours due to connectivity issues with an ISP, and resuming established UDP connections as soon as connectivity with the ISP is restored.
