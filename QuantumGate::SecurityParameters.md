@@ -1,4 +1,4 @@
-`QuantumGate::SecurityParameters` is a `struct` used to change or retrieve the security settings of a QuantumGate instance.
+`QuantumGate::SecurityParameters` is a `struct` used to change or retrieve the security settings of a QuantumGate instance. Use the [`QuantumGate::Local::GetSecurityParameters()`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::GetSecurityParameters) function to get the current security parameters for the local instance, and (after changing them) use the [`QuantumGate::Local::SetSecurityLevel()`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::SetSecurityLevel) function to set the security parameters using the `QuantumGate::SecurityLevel::Custom` security level. For more information see [QuantumGate Security Levels](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Security-Levels).
 
 ### Definition
 
@@ -9,8 +9,8 @@ struct SecurityParameters
     {
         bool UseConditionalAcceptFunction{ true };
         std::chrono::seconds ConnectTimeout{ 0 };
-        std::chrono::seconds SuspendTimeout{ 60 };
-        std::chrono::seconds MaxSuspendDuration{ 60 };
+        std::chrono::seconds SuspendTimeout{ 0 };
+        std::chrono::seconds MaxSuspendDuration{ 0 };
         std::chrono::milliseconds MaxHandshakeDelay{ 0 };
         std::chrono::seconds MaxHandshakeDuration{ 0 };
         std::chrono::seconds IPReputationImprovementInterval{ 0 };
@@ -34,7 +34,7 @@ struct SecurityParameters
     {
         std::chrono::seconds ConnectTimeout{ 0 };
         std::chrono::seconds GracePeriod{ 0 };
-        std::chrono::seconds MaxSuspendDuration{ 60 };	
+        std::chrono::seconds MaxSuspendDuration{ 0 };	
 
         struct
         {
@@ -45,11 +45,11 @@ struct SecurityParameters
 
     struct
     {
-        Size ConnectCookieRequirementThreshold{ 10 };
-        std::chrono::seconds CookieExpirationInterval{ 120 };
+        Size ConnectCookieRequirementThreshold{ 0 };
+        std::chrono::seconds CookieExpirationInterval{ 0 };
         std::chrono::milliseconds MaxMTUDiscoveryDelay{ 0 };
         Size MaxNumDecoyMessages{ 0 };
-        std::chrono::milliseconds MaxDecoyMessageInterval{ 1000 };
+        std::chrono::milliseconds MaxDecoyMessageInterval{ 0 };
     } UDP;
 
     struct
