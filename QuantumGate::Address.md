@@ -8,8 +8,8 @@
 | `operator=` | Assigns a value from another `Address`. |
 | [`GetType`]() | Returns the the address type. |
 | [`GetFamily`]() | Returns the address family. |
-| [`GetIPAddress`]() | Returns the IP address. |
-| [`GetBTHAddress`]() | Returns the Bluetooth address. |
+| [`GetIPAddress`]() | Returns a reference to the contained IP address. |
+| [`GetBTHAddress`]() | Returns a reference to the contained Bluetooth address. |
 | [`GetString`]() | Returns the address in string format. |
 | [`GetHash`]() | Returns a hash of the address. |
 | [`TryParse`]() | Attempts to parse an address from a string. |
