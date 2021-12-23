@@ -54,8 +54,8 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 ### `QuantumGate::Access::CheckType`
 | Value | Description |
 | --- | --- |
+| `QuantumGate::Access::CheckType::AddressReputations` | Checks access based on the address reputation. |
 | `QuantumGate::Access::CheckType::IPFilters` | Checks access based on the configured IP filters. |
-| `QuantumGate::Access::CheckType::IPReputations` | Checks access based on the IP reputation. |
 | `QuantumGate::Access::CheckType::IPSubnetLimits` | Checks access based on the configured subnet limits. |
 | `QuantumGate::Access::CheckType::All` | Checks access based on all the above. |
 
@@ -151,6 +151,7 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | --- | --- |
 | `QuantumGate::Local::ListenerType::TCP` | Specifies TCP listeners. |
 | `QuantumGate::Local::ListenerType::UDP` | Specifies UDP listeners. |
+| `QuantumGate::Local::ListenerType::BTH` | Specifies BTH (Bluetooth) listeners. |
 
 ***
 
