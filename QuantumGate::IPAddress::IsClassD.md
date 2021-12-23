@@ -3,7 +3,7 @@ Checks whether the IP address is a class D address.
 ### Signature
 
 ```cpp
-constexpr const bool IsClassD() const noexcept;
+constexpr bool IsClassD() const noexcept;
 ```
 
 ### Return values
