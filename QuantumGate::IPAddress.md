@@ -9,6 +9,7 @@
 | [`GetBinary`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::GetBinary) | Returns the IP address in binary form. |
 | [`GetFamily`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::GetFamily) | Returns the address family. |
 | [`GetString`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::GetString) | Returns the IP address in string format. |
+| [`GetHash`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::GetHash) | Returns a hash of the IP address. |
 | `operator==`, `operator!=` | Compares the `IPAddress` to another. |
 | `operator<<` | Outputs the `IPAddress` to the stream. |
 | [`TryParse`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::IPAddress::TryParse) | Attempts to parse an IP address from a string. |
