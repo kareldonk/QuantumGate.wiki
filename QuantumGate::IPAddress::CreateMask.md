@@ -3,7 +3,7 @@ Creates an IP address mask given the CIDR leading bits.
 ### Signature
 
 ```cpp
-static constexpr const bool CreateMask(const IPAddress::Family af,
+static constexpr bool CreateMask(const IPAddress::Family af,
     UInt8 cidr_lbits, IPAddress& ipmask) noexcept;
 ```
 
