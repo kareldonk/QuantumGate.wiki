@@ -16,7 +16,7 @@ Checks whether the IP address is in a local address space. Local address spaces 
 ### Signature
 
 ```cpp
-constexpr const bool IsLocal() const noexcept;
+constexpr bool IsLocal() const noexcept;
 ```
 
 ### Return values
