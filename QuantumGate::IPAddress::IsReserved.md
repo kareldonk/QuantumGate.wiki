@@ -5,7 +5,7 @@ Checks whether the IP address is in a reserved address space. Reserved address s
 ### Signature
 
 ```cpp
-constexpr const bool IsReserved() const noexcept;
+constexpr bool IsReserved() const noexcept;
 ```
 
 ### Return values
