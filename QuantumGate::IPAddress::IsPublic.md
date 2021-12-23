@@ -3,7 +3,7 @@ Checks whether the IP address is in the public address space. An address is cons
 ### Signature
 
 ```cpp
-constexpr const bool IsPublic() const noexcept;
+constexpr bool IsPublic() const noexcept;
 ```
 
 ### Return values
