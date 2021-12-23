@@ -6,11 +6,11 @@ Constructs a `QuantumGate::IPEndpoint` object.
    constexpr IPEndpoint() noexcept;
    ```
 2) ```cpp
-   constexpr IPEndpoint(const Protocol protocol, const IPAddress& ipaddr, const UInt16 port) noexcept;
+   constexpr IPEndpoint(const Protocol protocol, const IPAddress& ipaddr, const UInt16 port);
    ```
 3) ```cpp
    constexpr IPEndpoint(const Protocol protocol, const IPAddress& ipaddr, const UInt16 port,
-       const RelayPort rport, const RelayHop hop) noexcept;
+       const RelayPort rport, const RelayHop hop);
    ```
 4) ```cpp
    IPEndpoint(const Protocol protocol, const sockaddr_storage* addr);
@@ -29,4 +29,4 @@ Constructs a `QuantumGate::IPEndpoint` object.
 
 ### Exceptions
 
-May throw a `std::invalid_argument` exception when the `addr` parameter is invalid.
+May throw a `std::invalid_argument` exception when the `protocol` or `addr` parameters are invalid.
