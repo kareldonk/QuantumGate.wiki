@@ -3,11 +3,11 @@ Attempts to parse an IP address mask from a string.
 ### Signature
 
 ```cpp
-static const bool TryParseMask(const IPAddress::Family af,
+static bool TryParseMask(const IPAddress::Family af,
     const WChar* mask_str, IPAddress& ipmask) noexcept;
 ```
 ```cpp
-static const bool TryParseMask(const IPAddress::Family af,
+static bool TryParseMask(const IPAddress::Family af,
     const String& mask_str, IPAddress& ipmask) noexcept;
 ```
 
