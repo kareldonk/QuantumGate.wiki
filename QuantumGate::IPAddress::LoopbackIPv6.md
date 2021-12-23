@@ -3,7 +3,7 @@ Returns the IPv6 loopback address.
 ### Signature
 
 ```cpp
-static constexpr const IPAddress LoopbackIPv6() noexcept;
+static constexpr IPAddress LoopbackIPv6() noexcept;
 ```
 
 ### Return values
