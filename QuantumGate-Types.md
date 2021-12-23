@@ -182,6 +182,7 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | `QuantumGate::ResultCode::FailedKeyGenerationManagerStartup` | 
 | `QuantumGate::ResultCode::FailedUDPConnectionManagerStartup` | 
 | `QuantumGate::ResultCode::FailedUDPListenerManagerStartup` | 
+| `QuantumGate::ResultCode::FailedBluetoothListenerManagerStartup` | 
 | `QuantumGate::ResultCode::NoPeersForRelay` |
 | `QuantumGate::ResultCode::PeerNotFound` |
 | `QuantumGate::ResultCode::PeerNotReady` | 
