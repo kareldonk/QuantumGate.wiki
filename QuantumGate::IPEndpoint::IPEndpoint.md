@@ -3,13 +3,13 @@ Constructs a `QuantumGate::IPEndpoint` object.
 ### Signature
 
 1) ```cpp
-   IPEndpoint() noexcept;
+   constexpr IPEndpoint() noexcept;
    ```
 2) ```cpp
-   IPEndpoint(const Protocol protocol, const IPAddress& ipaddr, const UInt16 port) noexcept;
+   constexpr IPEndpoint(const Protocol protocol, const IPAddress& ipaddr, const UInt16 port) noexcept;
    ```
 3) ```cpp
-   IPEndpoint(const Protocol protocol, const IPAddress& ipaddr, const UInt16 port,
+   constexpr IPEndpoint(const Protocol protocol, const IPAddress& ipaddr, const UInt16 port,
        const RelayPort rport, const RelayHop hop) noexcept;
    ```
 4) ```cpp
