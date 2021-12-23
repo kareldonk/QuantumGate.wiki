@@ -3,13 +3,13 @@ Attempts to parse an IP address from a string.
 ### Signature
 
 ```cpp
-static const bool TryParse(const WChar* ipaddr_str, IPAddress& ipaddr) noexcept;
+static bool TryParse(const WChar* ipaddr_str, IPAddress& ipaddr) noexcept;
 ```
 ```cpp
-static const bool TryParse(const String& ipaddr_str, IPAddress& ipaddr) noexcept;
+static bool TryParse(const String& ipaddr_str, IPAddress& ipaddr) noexcept;
 ```
 ```cpp
-static const bool TryParse(const BinaryIPAddress& bin_ipaddr, IPAddress& ipaddr) noexcept;
+static bool TryParse(const BinaryIPAddress& bin_ipaddr, IPAddress& ipaddr) noexcept;
 ```
 
 ### Parameters
