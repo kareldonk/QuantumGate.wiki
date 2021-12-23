@@ -3,7 +3,7 @@ Checks whether the IP address is a class E address.
 ### Signature
 
 ```cpp
-constexpr const bool IsClassE() const noexcept;
+constexpr bool IsClassE() const noexcept;
 ```
 
 ### Return values
