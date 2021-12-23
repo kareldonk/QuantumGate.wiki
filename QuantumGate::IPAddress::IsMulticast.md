@@ -6,7 +6,7 @@ Checks whether the IP address is in a multicast address space. Multicast address
 ### Signature
 
 ```cpp
-constexpr const bool IsMulticast() const noexcept;
+constexpr bool IsMulticast() const noexcept;
 ```
 
 ### Return values
