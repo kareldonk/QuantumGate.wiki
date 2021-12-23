@@ -18,7 +18,7 @@ explicit IPAddress(const sockaddr_storage* saddr);
 explicit IPAddress(const sockaddr* saddr);
 ```
 ```cpp
-explicit constexpr IPAddress(const BinaryIPAddress& bin_ipaddr);
+constexpr IPAddress(const BinaryIPAddress& bin_ipaddr);
 ```
 
 ### Parameters
