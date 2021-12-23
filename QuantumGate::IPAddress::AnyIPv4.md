@@ -3,7 +3,7 @@ Returns the IPv4 any address.
 ### Signature
 
 ```cpp
-static constexpr const IPAddress AnyIPv4() noexcept;
+static constexpr IPAddress AnyIPv4() noexcept;
 ```
 
 ### Return values
