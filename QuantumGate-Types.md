@@ -4,10 +4,14 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 
 | Name | Description |
 | --- | --- |
+| [`QuantumGate::Address`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Address) | Represents a network address. |
 | [`QuantumGate::Access::Manager`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager) | Represents the Access Manager through which various access settings of a QuantumGate instance can be configured. |
 | [`QuantumGate::Buffer`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Buffer) | Represents a buffer of data. |
+| [`QuantumGate::BTHAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::BTHAddress) | Represents a Bluetooth address. |
+| [`QuantumGate::BTHEndpoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::BTHEndpoint) | Represents a Bluetooth endpoint. |
 | [`QuantumGate::Callback`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Callback) | Represents a callback function. |
 | [`QuantumGate::Console`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Console) | Represents the console of a QuantumGate instance. |
+| [`QuantumGate::Endpoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Endpoint) | Represents a network endpoint. |
 | [`QuantumGate::Extender`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender) | Represents a QuantumGate extender. |
 | [`QuantumGate::Extender::PeerEvent`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::PeerEvent) | Represents a peer event for an extender. |
 | `QuantumGate::ExtenderUUID` | A typedef for `QuantumGate::UUID`. |
