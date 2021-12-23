@@ -3,7 +3,7 @@ Returns the address family.
 ### Signature
 
 ```cpp
-constexpr const IPAddress::Family GetFamily() const noexcept;
+constexpr IPAddress::Family GetFamily() const noexcept;
 ```
 
 ### Return values
