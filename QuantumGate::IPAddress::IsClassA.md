@@ -3,7 +3,7 @@ Checks whether the IP address is a class A address.
 ### Signature
 
 ```cpp
-constexpr const bool IsClassA() const noexcept;
+constexpr const IsClassA() const noexcept;
 ```
 
 ### Return values
