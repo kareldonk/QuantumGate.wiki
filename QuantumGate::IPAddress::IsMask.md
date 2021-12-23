@@ -3,7 +3,7 @@ Checks whether the IP address is a mask.
 ### Signature
 
 ```cpp
-constexpr const bool IsMask() const noexcept;
+constexpr bool IsMask() const noexcept;
 ```
 
 ### Return values
