@@ -56,6 +56,25 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 
 ## Enums
 
+### `QuantumGate::Address::Family`
+| Value | Description |
+| --- | --- |
+| `QuantumGate::Address::Family::Unspecified` | Indicates an unspecified address family. |
+| `QuantumGate::Address::Family::IPv4` | Indicates the IPv4 address family. |
+| `QuantumGate::Address::Family::IPv6` | Indicates the IPv6 address family. |
+| `QuantumGate::Address::Family::BTH` | Indicates the Bluetooth address family. |
+
+***
+
+### `QuantumGate::Address::Type`
+| Value | Description |
+| --- | --- |
+| `QuantumGate::Address::Type::Unspecified` | Indicates an unspecified address type. |
+| `QuantumGate::Address::Type::IP` | Indicates an IP address. |
+| `QuantumGate::Address::Type::BTH` | Indicates a Bluetooth address. |
+
+***
+
 ### `QuantumGate::Access::CheckType`
 | Value | Description |
 | --- | --- |
@@ -98,6 +117,22 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 
 ***
 
+### `QuantumGate::BTHAddress::Family`
+| Value | Description |
+| --- | --- |
+| `QuantumGate::BTHAddress::Family::Unspecified` | Indicates an unspecified address type. |
+| `QuantumGate::BTHAddress::Family::BTH` | Indicates Bluetooth address. |
+
+***
+
+### `QuantumGate::BTHEndpoint::Protocol`
+| Value | Description |
+| --- | --- |
+| `QuantumGate::BTHEndpoint::Protocol::Unspecified` | Indicates an unspecified protocol. |
+| `QuantumGate::BTHEndpoint::Protocol::RFCOMM` | Indicates an endpoint using the RFCOMM protocol. |
+
+***
+
 ### `QuantumGate::Console::MessageType`
 | Value | Description |
 | --- | --- |
@@ -117,6 +152,26 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | `QuantumGate::Console::Verbosity::Normal` | Errors, warnings and system messages are displayed. |
 | `QuantumGate::Console::Verbosity::Verbose` | Errors, warnings, system and info messages are displayed. |
 | `QuantumGate::Console::Verbosity::Debug` | Errors, warnings, system, info and debug messages are displayed. |
+
+***
+
+### `QuantumGate::Endpoint::Type`
+| Value | Description |
+| --- | --- |
+| `QuantumGate::Endpoint::Type::Unspecified` | Indicates an unspecified endpoint type. |
+| `QuantumGate::Endpoint::Type::IP` | Indicates an IP endpoint. |
+| `QuantumGate::Endpoint::Type::BTH` | Indicates a Bluetooth endpoint. |
+
+***
+
+### `QuantumGate::Endpoint::Protocol`
+| Value | Description |
+| --- | --- |
+| `QuantumGate::Endpoint::Protocol::Unspecified` | Indicates an unspecified protocol. |
+| `QuantumGate::Endpoint::Protocol::ICMP` | Indicates the ICMP protocol. |
+| `QuantumGate::Endpoint::Protocol::TCP` | Indicates the TCP protocol. |
+| `QuantumGate::Endpoint::Protocol::UDP` | Indicates the UDP protocol. |
+| `QuantumGate::Endpoint::Protocol::RFCOMM` | Indicates the RFCOMM Bluetooth protocol. |
 
 ***
 
