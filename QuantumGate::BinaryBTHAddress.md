@@ -8,7 +8,7 @@ struct BinaryBTHAddress
     BinaryBTHAddress::Family AddressFamily{ BinaryBTHAddress::Family::Unspecified};
     union
     {
-        Byte Bytes[8];
+        Byte Bytes[6];
         UInt64 UInt64s{ 0 };
     }
 };
