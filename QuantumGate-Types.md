@@ -165,15 +165,6 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 
 ***
 
-### `QuantumGate::Endpoint::Type`
-| Value | Description |
-| --- | --- |
-| `QuantumGate::Endpoint::Type::Unspecified` | Indicates an unspecified endpoint type. |
-| `QuantumGate::Endpoint::Type::IP` | Indicates an IP endpoint. |
-| `QuantumGate::Endpoint::Type::BTH` | Indicates a Bluetooth endpoint. |
-
-***
-
 ### `QuantumGate::Endpoint::Protocol`
 | Value | Description |
 | --- | --- |
@@ -182,6 +173,15 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | `QuantumGate::Endpoint::Protocol::TCP` | Indicates the TCP protocol. |
 | `QuantumGate::Endpoint::Protocol::UDP` | Indicates the UDP protocol. |
 | `QuantumGate::Endpoint::Protocol::RFCOMM` | Indicates the RFCOMM Bluetooth protocol. |
+
+***
+
+### `QuantumGate::Endpoint::Type`
+| Value | Description |
+| --- | --- |
+| `QuantumGate::Endpoint::Type::Unspecified` | Indicates an unspecified endpoint type. |
+| `QuantumGate::Endpoint::Type::IP` | Indicates an IP endpoint. |
+| `QuantumGate::Endpoint::Type::BTH` | Indicates a Bluetooth endpoint. |
 
 ***
 
