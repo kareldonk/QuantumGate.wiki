@@ -34,8 +34,8 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 
 | Name | Description |
 | --- | --- |
-| [`QuantumGate::Access::IPFilter`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::IPFilter) | Contains details about an IP filter used to configure access. |
 | [`QuantumGate::Access::AddressReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::AddressReputation) | Contains details about the reputation of an address. |
+| [`QuantumGate::Access::IPFilter`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::IPFilter) | Contains details about an IP filter used to configure access. |
 | [`QuantumGate::Access::IPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::IPSubnetLimit) | Contains details about an IP subnet limit used to configure access. |
 | [`QuantumGate::Access::PeerAccessSettings`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::PeerAccessSettings) | Contains access settings for a peer. |
 | [`QuantumGate::Algorithms`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Algorithms) | Contains sets of algorithms. |
