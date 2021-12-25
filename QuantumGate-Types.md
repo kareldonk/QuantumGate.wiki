@@ -155,6 +155,16 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 
 ***
 
+### `QuantumGate::Endpoint::AddressFamily`
+| Value | Description |
+| --- | --- |
+| `QuantumGate::Endpoint::AddressFamily::Unspecified` | Indicates an unspecified address family. |
+| `QuantumGate::Endpoint::AddressFamily::IPv4` | Indicates the IPv4 address family. |
+| `QuantumGate::Endpoint::AddressFamily::IPv6` | Indicates the IPv6 address family. |
+| `QuantumGate::Endpoint::AddressFamily::BTH` | Indicates the Bluetooth address family. |
+
+***
+
 ### `QuantumGate::Endpoint::Type`
 | Value | Description |
 | --- | --- |
