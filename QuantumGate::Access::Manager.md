@@ -32,16 +32,16 @@ By default there are no IP subnet limits.
 | [`RemoveIPSubnetLimit`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::RemoveIPSubnetLimit) | Removes an IP subnet limit from the instance. |
 | [`GetAllIPSubnetLimits`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::GetAllIPSubnetLimits) | Returns a collection of all IP subnet limits on the instance. |
 
-#### IP Reputations
+#### Address Reputations
 
-QuantumGate automatically adds IP addresses and maintains their reputation as soon as a peer connects to the local instance. Use these functions to add, set and retrieve reputations for IP addresses.
+QuantumGate automatically adds network addresses (IP addresses, Bluetooth addresses etc.) and maintains their reputation as soon as a peer connects to the local instance. Use these functions to add, set and retrieve reputations for addresses.
 
 | Name | Description |
 | --- | --- |
-| [`SetIPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::SetIPReputation) | Sets the reputation details for an IP address. |
-| [`ResetIPReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::ResetIPReputation) | Resets the reputation for an IP address to the maximum positive score. |
-| [`ResetAllIPReputations`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::ResetAllIPReputations) | Resets the reputations of all IP addresses to the maximum positive score. |
-| [`GetAllIPReputations`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::GetAllIPReputations) | Returns a collection of all IP reputations. |
+| [`SetAddressReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::SetAddressReputation) | Sets the reputation details for an address. |
+| [`ResetAddressReputation`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::ResetAddressReputation) | Resets the reputation for an address to the maximum positive score. |
+| [`ResetAllAddressReputations`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::ResetAllAddressReputations) | Resets the reputations of all addresses to the maximum positive score. |
+| [`GetAllAddressReputations`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Access::Manager::GetAllAddressReputations) | Returns a collection of all address reputations. |
 
 #### Peers
 
