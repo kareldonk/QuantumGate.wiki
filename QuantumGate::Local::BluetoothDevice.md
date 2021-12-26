@@ -23,7 +23,7 @@ struct BluetoothDevice
 
 | Name | Description |
 | --- | --- |
-| `Name` | The name of the Bluetooth device |
+| `Name` | The name of the Bluetooth device. |
 | `RemoteAddress` | The remote address of the device as a [`QuantumGate::BTHAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::BTHAddress).  |
 | `LocalAddress` | The optional local address of the device as a [`QuantumGate::BTHAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::BTHAddress). |
 | `ClassOfDevice` | The optional Bluetooth device class. |
