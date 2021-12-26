@@ -40,7 +40,7 @@ struct SecurityParameters
         {
             Size MaxPerInterval{ 0 };
             std::chrono::seconds Interval{ 0 };
-        } IPConnectionAttempts;
+        } ConnectionAttempts;
     } Relay;
 
     struct
