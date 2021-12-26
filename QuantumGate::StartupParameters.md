@@ -19,13 +19,22 @@ struct StartupParameters
         {
             bool Enable{ false };
             Set<UInt16> Ports{ 999 };
+            bool NATTraversal{ false };
         } TCP;
         struct
         {
             bool Enable{ false };
             Set<UInt16> Ports{ 999 };
+            bool NATTraversal{ false };
         } UDP;
-        bool EnableNATTraversal{ false };
+        struct
+        {
+            bool Enable{ false };
+            Set<UInt16> Ports{ 9 };
+            bool RequireAuthentication{ true };
+            bool Discoverable{ false };
+            std::optional<BluetoothServiceDetails> Service;
+        } BTH;
     } Listeners;
 
     struct
@@ -50,9 +59,15 @@ struct StartupParameters
 | `EnableExtenders` | Whether to enable extenders on startup. Defaults to `false`. |
 | `Listeners::TCP::Enable` | Whether to enable listening for incoming TCP connections on startup. Defaults to `false`. |
 | `Listeners::TCP::Ports` | Which TCP port(s) to listen on. Defaults to `999`. More than one port can be specified. |
+| `Listeners::TCP::NATTraversal` | Whether NAT traversal is enabled. Defaults to `false`. |
 | `Listeners::UDP::Enable` | Whether to enable listening for incoming UDP connections on startup. Defaults to `false`. |
 | `Listeners::UDP::Ports` | Which UDP port(s) to listen on. Defaults to `999`. More than one port can be specified. |
-| `Listeners::EnableNATTraversal` | Whether NAT traversal is enabled. Defaults to `false`. |
+| `Listeners::UDP::NATTraversal` | Whether NAT traversal is enabled. Defaults to `false`. |
+| `Listeners::BTH::Enable` | Whether to enable listening for incoming Bluetooth (BTH) connections on startup. Defaults to `false`. |
+| `Listeners::BTH::Ports` | Which Bluetooth port(s) to listen on. Defaults to `9`. More than one port can be specified in the range from `1` to `31`. |
+| `Listeners::BTH::RequireAuthentication` | Whether to require authentication for incoming Bluetooth connections. Defaults to `true`. When authentication is required, if a new device tries connecting to the local instance via Bluetooth then the operating system will prompt the user to first pair the devices. If pairing/authentication fails then connections are not accepted. |
+| `Listeners::BTH::Discoverable` | Whether to make the local device discoverable via Bluetooth when listening for incoming connections. Defaults to `false`. When set to `true` the local device will be found by other devices scanning for nearby Bluetooth devices. If the local device is not discoverable, other devices will need another way to find the Bluetooth address of the local device to be able to connect to it. |
+| `Listeners::BTH::Service` | The optional Bluetooth service details that should be used to advertise to other devices. See [`QuantumGate::BluetoothServiceDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::BluetoothServiceDetails) for more information. When this parameter is not specified, QuantumGate will use default values to advertise the QuantumGate Bluetooth service on the local device to other devices. |
 | `Relays::Enable` | Whether to enable relays on startup.  Defaults to `false`. |
 | `Relays::IPv4ExcludedNetworksCIDRLeadingBits` | The CIDR leading bits of the IPv4 network address spaces of the source and destination endpoints to exclude from the relay link.  Defaults to `16`. See [QuantumGate Relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) for more details. |
 | `Relays::IPv6ExcludedNetworksCIDRLeadingBits` | The CIDR leading bits of the IPv6 network address spaces of the source and destination endpoints to exclude from the relay link.  Defaults to `48`. See [QuantumGate Relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) for more details. |
