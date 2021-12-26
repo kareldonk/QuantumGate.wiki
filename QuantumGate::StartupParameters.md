@@ -20,6 +20,7 @@ struct StartupParameters
             bool Enable{ false };
             Set<UInt16> Ports{ 999 };
             bool NATTraversal{ false };
+            bool UseConditionalAcceptFunction{ true };
         } TCP;
         struct
         {
@@ -60,6 +61,7 @@ struct StartupParameters
 | `Listeners::TCP::Enable` | Whether to enable listening for incoming TCP connections on startup. Defaults to `false`. |
 | `Listeners::TCP::Ports` | Which TCP port(s) to listen on. Defaults to `999`. More than one port can be specified. |
 | `Listeners::TCP::NATTraversal` | Whether NAT traversal is enabled. Defaults to `false`. |
+| `Listeners::TCP::UseConditionalAcceptFunction` | Whether to use the conditional accept function before accepting connections. The conditional accept function allows QuantumGate to determine if it should accept a TCP/IP connection from a specific IP address **before the connection is accepted by the operating system**. If this option is disabled, the operating system accepts the connection, and QuantumGate can later close the connection when it determines that it doesn't want to accept it based on the security configuration. However, in this last case, the peer knows that the connection was initially established and then closed, and so it knows that somebody was listening. For more details see the [documentation on MSDN](https://docs.microsoft.com/en-us/windows/desktop/winsock/so-conditional-accept). |
 | `Listeners::UDP::Enable` | Whether to enable listening for incoming UDP connections on startup. Defaults to `false`. |
 | `Listeners::UDP::Ports` | Which UDP port(s) to listen on. Defaults to `999`. More than one port can be specified. |
 | `Listeners::UDP::NATTraversal` | Whether NAT traversal is enabled. Defaults to `false`. |
