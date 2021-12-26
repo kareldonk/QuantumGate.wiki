@@ -13,13 +13,13 @@ struct SecurityParameters
         std::chrono::seconds MaxSuspendDuration{ 0 };
         std::chrono::milliseconds MaxHandshakeDelay{ 0 };
         std::chrono::seconds MaxHandshakeDuration{ 0 };
-        std::chrono::seconds IPReputationImprovementInterval{ 0 };
+        std::chrono::seconds AddressReputationImprovementInterval{ 0 };
 
         struct
         {
             Size MaxPerInterval{ 0 };
             std::chrono::seconds Interval{ 0 };
-        } IPConnectionAttempts;
+        } ConnectionAttempts;
     } General;
 
     struct
@@ -86,9 +86,9 @@ struct SecurityParameters
 | `General::MaxSuspendDuration` | The maximum number of seconds that a connection may be in the suspended state before the peer is disconnected (only for endpoints that support suspending connections, such as those using the UDP protocol). |
 | `General::MaxHandshakeDelay` | The maximum number of milliseconds to delay a handshake. This should be smaller than the handshake duration. |
 | `General::MaxHandshakeDuration` | The maximum number of seconds a handshake may last after connecting before the peer is disconnected. This should be larger than the handshake delay. |
-| `General::IPReputationImprovementInterval` | The period of time in seconds after which the reputation of an IP address gets slightly improved. |
-| `General::IPConnectionAttempts::MaxPerInterval` | The maximum number of allowed connection attempts per interval before the IP address gets blocked. |
-| `General::IPConnectionAttempts::Interval` | The period of time in seconds after which the connection attempts are reset to 0 for an IP address. |
+| `General::AddressReputationImprovementInterval` | The period of time in seconds after which the reputation of an address gets slightly improved. |
+| `General::ConnectionAttempts::MaxPerInterval` | The maximum number of allowed connection attempts per interval before the peer gets blocked. |
+| `General::ConnectionAttempts::Interval` | The period of time in seconds after which the connection attempts are reset to 0 for a peer. |
 
 #### Key Update
 
@@ -106,8 +106,8 @@ struct SecurityParameters
 | `Relay::ConnectTimeout` | The maximum number of seconds to wait for a [relay](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays) link to be established. |
 | `Relay::GracePeriod` | The number of seconds after a relay is closed to still silently accept messages for that relay link. |
 | `Relay::MaxSuspendDuration` | The maximum number of seconds that a relay link may be suspended before it is closed/removed. |
-| `Relay::IPConnectionAttempts::MaxPerInterval` | The maximum number of allowed relay connection attempts per interval before the IP address gets blocked |
-| `Relay::IPConnectionAttempts::Interval` | The period of time in seconds after which the relay connection attempts are reset to 0 for an IP address |
+| `Relay::ConnectionAttempts::MaxPerInterval` | The maximum number of allowed relay connection attempts per interval before a peer gets blocked |
+| `Relay::ConnectionAttempts::Interval` | The period of time in seconds after which the relay connection attempts are reset to 0 for a peer |
 
 #### UDP
 
