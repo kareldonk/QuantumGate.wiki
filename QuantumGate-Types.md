@@ -41,6 +41,7 @@ Below is a listing of the types used in the QuantumGate API. To work with these 
 | [`QuantumGate::Algorithms`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Algorithms) | Contains sets of algorithms. |
 | [`QuantumGate::BinaryBTHAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::BinaryBTHAddress) | Contains details about a Bluetooth address. |
 | [`QuantumGate::BinaryIPAddress`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::BinaryIPAddress) | Contains details about an IP address. |
+| [`QuantumGate::BluetoothServiceDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::BluetoothServiceDetails) | Contains Bluetooth service details advertised by a local instance of QuantumGate. |
 | [`QuantumGate::ConnectParameters`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::ConnectParameters) | Contains parameters used to connect to another peer. |
 | [`QuantumGate::Extender::PeerEvent::Result`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Extender::PeerEvent::Result) | Contains the result of processing a peer event. |
 | [`QuantumGate::Local::Environment::AddressDetails`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Local::Environment::AddressDetails) | Contains details about an address. |
