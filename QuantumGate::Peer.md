@@ -34,8 +34,8 @@
 | [`GetRelayed`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetRelayed) | Checks whether or not the connection to the peer is relayed. |
 | [`GetSuspended`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetSuspended) | Checks whether or not the connection to the peer is suspended. |
 | [`GetUsingGlobalSharedSecret`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetUsingGlobalSharedSecret) | Checks whether or not a Global Shared Secret is used for the connection to the peer. |
-| [`GetLocalIPEndpoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetLocalIPEndpoint) | Gets the  local endpoint of the peer. |
-| [`GetPeerIPEndpoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetPeerIPEndpoint) | Gets the remote endpoint of the peer. |
+| [`GetLocalEndpoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetLocalEndpoint) | Gets the  local endpoint of the peer. |
+| [`GetPeerEndpoint`](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate::Peer::GetPeerEndpoint) | Gets the remote endpoint of the peer. |
 
 #### Data Transfer
 
