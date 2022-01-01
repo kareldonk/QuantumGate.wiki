@@ -115,8 +115,8 @@ After QuantumGate has successfully started, we'll try to connect to peer B from 
 
 ```cpp
 QuantumGate::ConnectParameters cparams;
-cparams.PeerIPEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPEndpoint::Protocol::TCP,
-                                                 QuantumGate::IPAddress(L"13.58.12.74"), 999);
+cparams.PeerEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPEndpoint::Protocol::TCP,
+                                               QuantumGate::IPAddress(L"13.58.12.74"), 999);
 cparams.Relay.Hops = 1;
 
 const auto cresult = qg.ConnectTo(std::move(cparams),
@@ -148,8 +148,8 @@ if (result.Succeeded())
     std::wcout << L"Startup successful\r\nPress Enter to shut down";
 
     QuantumGate::ConnectParameters cparams;
-    cparams.PeerIPEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPEndpoint::Protocol::TCP,
-                                                     QuantumGate::IPAddress(L"13.58.12.74"), 999);
+    cparams.PeerEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPEndpoint::Protocol::TCP,
+                                                   QuantumGate::IPAddress(L"13.58.12.74"), 999);
     cparams.Relay.Hops = 1;
 
     const auto cresult = qg.ConnectTo(std::move(cparams),
@@ -217,8 +217,8 @@ If we wanted to create a third connection tunneling through the second one, here
 
 ```cpp
 QuantumGate::ConnectParameters cparams;
-cparams.PeerIPEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPEndpoint::Protocol::TCP,
-                                                 QuantumGate::IPAddress(L"13.58.12.74"), 999);
+cparams.PeerEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPEndpoint::Protocol::TCP,
+                                               QuantumGate::IPAddress(L"13.58.12.74"), 999);
 cparams.Relay.Hops = 1;
 cparams.ReuseExistingConnection = false;
 cparams.Relay.GatewayPeer = QuantumGate::PeerLUID{ 1218565228574192743 };
