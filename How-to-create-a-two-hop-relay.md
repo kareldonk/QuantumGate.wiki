@@ -42,8 +42,8 @@ The first thing we'll need to do is establish a normal connection from peer A to
 
 ```cpp
 QuantumGate::ConnectParameters cparams;
-cparams.PeerIPEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPEndpoint::Protocol::TCP,
-                                                 QuantumGate::IPAddress(L"3.134.84.222"), 999);
+cparams.PeerEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPEndpoint::Protocol::TCP,
+                                               QuantumGate::IPAddress(L"3.134.84.222"), 999);
 
 const auto cresult = qg.ConnectTo(std::move(cparams));
 if (!cresult)
@@ -62,8 +62,8 @@ const QuantumGate::Peer& peer = cresult.GetValue();
 
 // Now we try to connect to peer C
 QuantumGate::ConnectParameters rcparams;
-rcparams.PeerIPEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPEndpoint::Protocol::TCP,
-                                                  QuantumGate::IPAddress(L"13.58.12.74"), 999);
+rcparams.PeerEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPEndpoint::Protocol::TCP,
+                                                QuantumGate::IPAddress(L"13.58.12.74"), 999);
 // Two hops
 rcparams.Relay.Hops = 2;
 // Connect through previous connection to peer B
@@ -95,8 +95,8 @@ if (result.Succeeded())
     std::wcout << L"Startup successful\r\nPress Enter to shut down\r\n";
 
     QuantumGate::ConnectParameters cparams;
-    cparams.PeerIPEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPEndpoint::Protocol::TCP,
-                                                     QuantumGate::IPAddress(L"3.134.84.222"), 999);
+    cparams.PeerEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPEndpoint::Protocol::TCP,
+                                                   QuantumGate::IPAddress(L"3.134.84.222"), 999);
 
     const auto cresult = qg.ConnectTo(std::move(cparams));
     if (!cresult)
@@ -109,8 +109,8 @@ if (result.Succeeded())
 
     // Now we try to connect to peer C
     QuantumGate::ConnectParameters rcparams;
-    rcparams.PeerIPEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPEndpoint::Protocol::TCP,
-                                                      QuantumGate::IPAddress(L"13.58.12.74"), 999);
+    rcparams.PeerEndpoint = QuantumGate::IPEndpoint(QuantumGate::IPEndpoint::Protocol::TCP,
+                                                    QuantumGate::IPAddress(L"13.58.12.74"), 999);
     // Two hops
     rcparams.Relay.Hops = 2;
     // Connect through previous connection to peer B
