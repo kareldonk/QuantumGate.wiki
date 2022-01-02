@@ -1,4 +1,4 @@
-Once a (TCP/IP, UDP, etc.) connection has been established between two peers, they start communicating using a specific format. The first part of communications between two peers involves the handshake, which can schematically be seen below.
+Once a (TCP/IP, UDP, Bluetooth etc.) connection has been established between two peers, they start communicating using a specific format. The first part of communications between two peers involves the handshake, which can schematically be seen below.
 
 ![](https://github.com/kareldonk/QuantumGate/blob/master/Graphics/Docs/handshake.jpg)
 
