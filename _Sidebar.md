@@ -15,9 +15,6 @@
 - [Key Exchange](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Key-Exchange)
 - [Message Transport](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Message-Transport)
 - [Message](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Message)
-
-### Other
-
 - [Relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays)
 - [Noise](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Noise)
 
