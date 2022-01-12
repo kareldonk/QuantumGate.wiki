@@ -8,7 +8,7 @@
 - [UDP Protocol](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-UDP-Protocol)
 - [Bluetooth Protocol](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Bluetooth-Protocol)
 
-### QuantumGate Main Protocol
+### Main Protocol
 
 - [Handshake](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Handshake)
 - [Key Update](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Key-Update)
