@@ -2,15 +2,23 @@
 
 ## Technical
 
+### Supported protocols
+
 - [UDP Protocol](https://github.com/kareldonk/QuantumGate/wiki/UDP-Protocol)
 - [Bluetooth Protocol](https://github.com/kareldonk/QuantumGate/wiki/Bluetooth-Protocol)
-- [Relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays)
-- [Noise](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Noise)
+
+### QuantumGate main protocol
+
 - [Handshake](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Handshake)
 - [Key Update](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Key-Update)
 - [Key Exchange](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Key-Exchange)
 - [Message Transport](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Message-Transport)
 - [Message](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Message)
+
+### Other
+
+- [Relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays)
+- [Noise](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Noise)
 
 ## Developers
 
