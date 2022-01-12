@@ -3,6 +3,7 @@
 ## Technical
 
 - [UDP Protocol](https://github.com/kareldonk/QuantumGate/wiki/UDP-Protocol)
+- [Bluetooth Protocol](https://github.com/kareldonk/QuantumGate/wiki/Bluetooth-Protocol)
 - [Relays](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Relays)
 - [Noise](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Noise)
 - [Handshake](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Handshake)
