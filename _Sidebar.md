@@ -4,9 +4,9 @@
 
 ### Supported Protocols
 
-- [TCP Protocol](https://github.com/kareldonk/QuantumGate/wiki/TCP-Protocol)
-- [UDP Protocol](https://github.com/kareldonk/QuantumGate/wiki/UDP-Protocol)
-- [Bluetooth Protocol](https://github.com/kareldonk/QuantumGate/wiki/Bluetooth-Protocol)
+- [TCP Protocol](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-TCP-Protocol)
+- [UDP Protocol](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-UDP-Protocol)
+- [Bluetooth Protocol](https://github.com/kareldonk/QuantumGate/wiki/QuantumGate-Bluetooth-Protocol)
 
 ### QuantumGate Main Protocol
 
